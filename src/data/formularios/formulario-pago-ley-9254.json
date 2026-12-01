@@ -1,0 +1,74 @@
+{
+  "slug": "formulario-pago-ley-9254",
+  "orden": 13,
+  "layout": "planilla",
+  "titulo": "Formulario de pago por Ley 9.254 — tratamiento de persona con discapacidad",
+  "descripcion": "Solicitud de licencia y/o pago por tratamiento de un hijo, cónyuge u otro familiar con discapacidad (Ley 9.254, ex Ley 5.806). Régimen de licencia por 90 días.",
+  "etiquetas": ["ley 9254", "ley 5806", "discapacidad", "hijo con discapacidad", "licencia 90 dias", "pago", "cud", "tratamiento"],
+  "aviso": "Requisitos para el régimen de licencia por 90 días: Certificado de Discapacidad (CUD) emitido por la Junta de Discapacidad de la Provincia, con vigencia que coincida con el período del tratamiento; certificado de trabajo del cónyuge donde conste que no percibe el beneficio; documentación que acredite el parentesco (acta de matrimonio actualizada, partida de nacimiento o sentencia judicial que designe tutor, curador o guardador); historia clínica certificada por SI.PRO.SA. o el Colegio de Psicólogos; y, si usás licencia, copia de la constancia del SESOP. Agregá también la constancia de ANSES.",
+  "campos": [
+    { "nombre": "fecha", "label": "Fecha", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Encabezado" },
+    { "nombre": "destinatario", "label": "Dirigida a", "tipo": "select", "obligatorio": true, "opciones": ["A la Sra. Ministra de Educación", "Al Sr. Ministro de Educación"], "default": "A la Sra. Ministra de Educación", "grupo": "Encabezado" },
+
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+    { "nombre": "telefono", "label": "Teléfono", "tipo": "text", "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "Tus datos" },
+    { "nombre": "domicilio", "label": "Domicilio", "tipo": "text", "misDatos": "domicilio", "grupo": "Tus datos" },
+    { "nombre": "email", "label": "Email", "tipo": "text", "validacion": "email", "inputMode": "email", "misDatos": "email", "grupo": "Tus datos" },
+
+    { "nombre": "persona", "label": "Tratamiento de", "tipo": "select", "obligatorio": true, "opciones": ["Hijo", "Cónyuge", "Otros"], "grupo": "Tratamiento" },
+    { "nombre": "lugar_tratamiento", "label": "El tratamiento es", "tipo": "select", "obligatorio": true, "opciones": ["Dentro de la Provincia", "Fuera de la Provincia"], "grupo": "Tratamiento" },
+    { "nombre": "tratamiento_desde", "label": "Inicio del tratamiento", "tipo": "date", "obligatorio": true, "grupo": "Tratamiento" },
+    { "nombre": "tratamiento_hasta", "label": "Fin del tratamiento", "tipo": "date", "obligatorio": true, "despuesDe": "tratamiento_desde", "grupo": "Tratamiento" },
+    { "nombre": "licencia_desde", "label": "Inicio de la licencia", "tipo": "date", "grupo": "Tratamiento" },
+    { "nombre": "licencia_hasta", "label": "Fin de la licencia", "tipo": "date", "despuesDe": "licencia_desde", "grupo": "Tratamiento" }
+  ],
+  "pdf": {
+    "membrete": "ministerio",
+    "subMembrete": "Dirección de Personal",
+    "bloques": [
+      { "tipo": "titulo", "texto": "FORMULARIO DE PAGO POR LEY Nº 9.254" },
+      { "tipo": "texto", "texto": "San Miguel de Tucumán, {{fecha|larga}}", "alinear": "right", "margen": [0, 0, 0, 14] },
+      { "tipo": "texto", "texto": "{{destinatario}}", "alinear": "left", "margen": [0, 0, 0, 4] },
+      { "tipo": "texto", "texto": "Su Despacho", "alinear": "left", "margen": [0, 0, 0, 14] },
+      { "tipo": "texto", "texto": "Quien suscribe, {{apellido}}, {{nombre}}, DNI {{dni}}, se dirige a Ud. a fin de solicitar licencia y/o pago por tratamiento de:", "sangria": true },
+      {
+        "tipo": "columnas",
+        "margen": [40, 2, 0, 6],
+        "columnas": [
+          [{ "tipo": "tildes", "campo": "persona", "opciones": ["Hijo", "Cónyuge", "Otros"] }],
+          [{ "tipo": "tildes", "campo": "lugar_tratamiento", "opciones": ["Dentro de la Provincia", "Fuera de la Provincia"] }]
+        ]
+      },
+      { "tipo": "texto", "texto": "Fecha de inicio y finalización del tratamiento: **{{tratamiento_desde}}** al **{{tratamiento_hasta}}**", "alinear": "left", "margen": [0, 0, 0, 2] },
+      { "tipo": "texto", "texto": "Fecha de inicio y finalización de la licencia: **{{licencia_desde}}** al **{{licencia_hasta}}**", "alinear": "left", "margen": [0, 0, 0, 2] },
+      { "tipo": "texto", "texto": "en virtud de lo dispuesto por la Ley Nº 9.254.", "alinear": "left", "margen": [0, 0, 0, 10] },
+      { "tipo": "texto", "texto": "A tal fin adjunto la siguiente documentación:" },
+      {
+        "tipo": "lista",
+        "sangria": 0,
+        "items": [
+          "a.- Certificado de Discapacidad emitido por la Junta de Discapacidad de la Provincia. El término de vigencia del mismo debe coincidir con el período en el que se realizó el tratamiento.",
+          "b.- Certificado del Trabajo del Cónyuge donde conste que no percibe el beneficio.",
+          "c.- Documentación autenticada que acredite el parentesco con la persona con discapacidad (acta de matrimonio actualizada y/o nacimiento, sentencia judicial que designe tutor, curador o guarda para adopción).",
+          "d.- La historia clínica del paciente y el pertinente pedido de estudios, internación, tratamiento a realizar en cada caso, indicando el profesional firmante, el tiempo aproximado de duración, debidamente certificada por la División de Registros y Matrículas del SI.PRO.SA. o el Colegio de Psicólogos de Tucumán, en su caso.",
+          "e.- En caso de uso de licencia, copia de la constancia del SESOP."
+        ]
+      },
+      { "tipo": "texto", "texto": "Sin otro particular saludo a Ud. atte.", "margen": [0, 4, 0, 30] },
+      {
+        "tipo": "lineas",
+        "margen": [230, 0, 0, 0],
+        "separacion": 9,
+        "filas": [
+          [{ "label": "Firma:", "valor": "" }],
+          [{ "label": "Aclaración:", "valor": "{{nombre}} {{apellido}}" }],
+          [{ "label": "Teléfono:", "valor": "{{telefono}}" }],
+          [{ "label": "Domicilio:", "valor": "{{domicilio}}" }],
+          [{ "label": "Email:", "valor": "{{email}}" }]
+        ]
+      }
+    ]
+  }
+}

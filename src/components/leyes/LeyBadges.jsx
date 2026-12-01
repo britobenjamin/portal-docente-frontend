@@ -5,7 +5,7 @@ export default function LeyBadges({ ley, conCategorias = true }) {
   return (
     <div className="flex flex-wrap gap-1.5">
       <Badge variant={ley.jurisdiccion === 'provincial' ? 'solid' : 'soft'}>{jurisdiccionLabel(ley.jurisdiccion)}</Badge>
-      <Badge>{tipoLabel(ley.tipo)}</Badge>
+      <Badge>{ley.acuerdo ? 'Decreto Acuerdo' : tipoLabel(ley.tipo)}</Badge>
       <Badge>{ley.anio}</Badge>
       {conCategorias &&
         ley.categorias.map((c) => (

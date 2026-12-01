@@ -25,8 +25,9 @@ function valoresIniciales(form, misDatos) {
     const clave = c.misDatos ?? c.nombre;
     if (misDatos[clave]) v[c.nombre] = misDatos[clave];
     else if (c.default === 'hoy') v[c.nombre] = hoyISO();
+    else if (c.default === 'anio') v[c.nombre] = hoyISO().slice(0, 4);
     else if (c.default !== undefined) v[c.nombre] = c.default;
-    else v[c.nombre] = c.tipo === 'checkbox' ? false : '';
+    else v[c.nombre] = c.tipo === 'checkbox' ? false : c.tipo === 'checks' ? [] : '';
   }
   return v;
 }
@@ -136,7 +137,7 @@ function Completar({ form }) {
 
   return (
     <div ref={topRef} className="container-page scroll-mt-24 py-8 sm:py-12">
-      <Link to="/formularios" className="mb-6 inline-flex items-center gap-2 font-medium text-ink/70 hover:text-ink">
+      <Link to="/formularios" className="mb-6 hidden items-center md:inline-flex gap-2 font-medium text-ink/70 hover:text-ink">
         <Icon name="arrowLeft" className="h-5 w-5" /> Volver a formularios
       </Link>
       <h1 className="text-2xl font-bold leading-tight sm:text-4xl">{form.titulo}</h1>
@@ -188,7 +189,7 @@ function Completar({ form }) {
                       />
                     </div>
                   ) : (
-                    <div key={c.nombre} className={c.tipo === 'textarea' || c.tipo === 'checkbox' ? 'sm:col-span-2' : ''}>
+                    <div key={c.nombre} className={['textarea', 'checkbox', 'checks'].includes(c.tipo) || c.ancho === 'completo' ? 'sm:col-span-2' : ''}>
                       <CampoDinamico
                         campo={c}
                         valor={valores[c.nombre]}

@@ -31,8 +31,9 @@ export function hoyISO() {
   return `${h.getFullYear()}-${p(h.getMonth() + 1)}-${p(h.getDate())}`;
 }
 
-function formatear(valor, filtro, nombre) {
-  if (valor === undefined || valor === null || String(valor).trim() === '') return VACIO;
+function formatear(valor, filtro, nombre, vacio = VACIO) {
+  if (Array.isArray(valor)) valor = valor.join(', ');
+  if (valor === undefined || valor === null || String(valor).trim() === '') return vacio;
   let v = String(valor).trim();
   if (ES_FECHA.test(v)) v = filtro === 'larga' ? fechaLarga(v) : fechaCorta(v);
   else if (nombre === 'cuil') v = formatearCuil(v);
@@ -40,10 +41,10 @@ function formatear(valor, filtro, nombre) {
   return v;
 }
 
-/** Reemplaza {{campo}} por su valor formateado. */
-export function rellenar(texto, valores) {
+/** Reemplaza {{campo}} por su valor formateado. `vacio`: qué poner si el campo está vacío. */
+export function rellenar(texto, valores, vacio = VACIO) {
   return texto.replace(/\{\{\s*([\w]+)(?:\|(\w+))?\s*\}\}/g, (_, nombre, filtro) =>
-    formatear(valores[nombre], filtro, nombre),
+    formatear(valores[nombre], filtro, nombre, vacio),
   );
 }
 
@@ -61,14 +62,26 @@ export function segmentos(texto) {
 /** Arma la nota completa (ya rellenada) a partir de la plantilla del formulario. */
 export function armarNota(plantilla, valores) {
   const r = (t) => segmentos(rellenar(t, valores));
+  const tieneValor = (campo) => {
+    const v = valores[campo];
+    return Array.isArray(v) ? v.length > 0 : String(v ?? '').trim() !== '';
+  };
+  // Un párrafo puede ser un texto, o { "texto", "si": "campo", "estilo" }:
+  //  - "si": se incluye solo si ese campo tiene valor.
+  //  - "estilo": "normal" (sangría, justificado), "titulo" (negrita), "cita" (cursiva con margen),
+  //    "item" (renglón de lista, sin sangría) o "plano" (sin sangría).
+  const parrafos = (lista) =>
+    (lista ?? [])
+      .filter((p) => typeof p === 'string' || !p.si || tieneValor(p.si))
+      .map((p) => (typeof p === 'string' ? { segs: r(p), estilo: 'normal' } : { segs: r(p.texto), estilo: p.estilo ?? 'normal' }));
   return {
     lugarFecha: plantilla.lugarFecha ? r(plantilla.lugarFecha) : null,
+    titulo: plantilla.titulo ? r(plantilla.titulo) : null,
     destinatario: (plantilla.destinatario ?? []).map(r),
-    // Un párrafo puede ser un texto, o { "texto": "...", "si": "campo" } para incluirlo solo si ese campo tiene valor.
-    parrafos: (plantilla.parrafos ?? [])
-      .filter((p) => typeof p === 'string' || !p.si || String(valores[p.si] ?? '').trim())
-      .map((p) => r(typeof p === 'string' ? p : p.texto)),
+    parrafos: parrafos(plantilla.parrafos),
     firma: (plantilla.firma ?? []).map(r),
+    // Párrafos después de la firma (ej: datos de la persona autorizada, documentación adjunta)
+    posFirma: parrafos(plantilla.posFirma),
   };
 }
 

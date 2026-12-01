@@ -1,0 +1,132 @@
+{
+  "slug": "f503-confeccion-legajo",
+  "orden": 11,
+  "layout": "planilla",
+  "titulo": "F-503 Confección de legajo",
+  "descripcion": "Formulario de la División Legajos (Dirección de Personal) para armar el legajo del agente, con la lista de documentación que presentás.",
+  "etiquetas": ["legajo", "f503", "f-503", "division legajos", "toma de posesion", "documentacion", "alta"],
+  "aviso": "Las firmas de División Legajos y el sello de recepción quedan en blanco: los completa la oficina al recibir la documentación.",
+  "campos": [
+    { "nombre": "fecha", "label": "Fecha", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "1 · Datos personales" },
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "1 · Datos personales" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "1 · Datos personales" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "1 · Datos personales" },
+    { "nombre": "cuil", "label": "CUIL", "tipo": "text", "obligatorio": true, "validacion": "cuil", "inputMode": "numeric", "misDatos": "cuil", "grupo": "1 · Datos personales" },
+    { "nombre": "email", "label": "Correo electrónico", "tipo": "text", "validacion": "email", "inputMode": "email", "misDatos": "email", "grupo": "1 · Datos personales" },
+    { "nombre": "telefono", "label": "Teléfono / celular", "tipo": "text", "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "1 · Datos personales" },
+
+    { "nombre": "calle", "label": "Calle", "tipo": "text", "obligatorio": true, "misDatos": "domicilio", "grupo": "2 · Domicilio" },
+    { "nombre": "numero", "label": "Número", "tipo": "text", "inputMode": "numeric", "grupo": "2 · Domicilio" },
+    { "nombre": "piso", "label": "Piso", "tipo": "text", "grupo": "2 · Domicilio" },
+    { "nombre": "depto", "label": "Depto.", "tipo": "text", "grupo": "2 · Domicilio" },
+    { "nombre": "manzana", "label": "Manzana", "tipo": "text", "grupo": "2 · Domicilio" },
+    { "nombre": "casa", "label": "Casa / lote", "tipo": "text", "grupo": "2 · Domicilio" },
+    { "nombre": "barrio", "label": "Barrio", "tipo": "text", "grupo": "2 · Domicilio" },
+    { "nombre": "codigo_postal", "label": "Cód. postal", "tipo": "text", "inputMode": "numeric", "grupo": "2 · Domicilio" },
+    { "nombre": "localidad", "label": "Localidad", "tipo": "text", "obligatorio": true, "misDatos": "localidad", "grupo": "2 · Domicilio" },
+    {
+      "nombre": "departamento",
+      "label": "Departamento",
+      "tipo": "select",
+      "obligatorio": true,
+      "opciones": ["Burruyacú", "Capital", "Chicligasta", "Cruz Alta", "Famaillá", "Graneros", "Juan Bautista Alberdi", "La Cocha", "Leales", "Lules", "Monteros", "Río Chico", "Simoca", "Tafí del Valle", "Tafí Viejo", "Trancas", "Yerba Buena"],
+      "grupo": "2 · Domicilio"
+    },
+
+    {
+      "nombre": "documentacion",
+      "label": "Documentación que presentás",
+      "tipo": "checks",
+      "obligatorio": true,
+      "ayuda": "Marcá todo lo que vas a entregar.",
+      "opciones": [
+        "Copia de DNI (anverso y reverso)",
+        "Copia de Acta de Nacimiento autenticada",
+        "Copia de Acta de Matrimonio autenticada (si corresponde)",
+        "Título Secundario (copia autenticada / legalizada)",
+        "Título Terciario (copia autenticada / legalizada)",
+        "Título Universitario (copia autenticada / legalizada)",
+        "Missio Canónica (para Maestro/Profesor de Religión)",
+        "Certificado de Antecedentes (expedido por Policía de Tucumán)",
+        "Certificado de Residencia (F.2000/A)",
+        "Certificado de Aptitud Física expedido por SESOP (o comprobante de turno)",
+        "Declaración Jurada (DDJJ) de Entierro y Luto",
+        "Constancia de CUIL (ANSES)",
+        "Copia de Certificado / Carnet de Afiliación al Subsidio de Salud",
+        "Copia de Propuesta de Junta de Clasificación (F-501)",
+        "Copia autenticada de Instrumento de Designación (Resolución / Decreto)",
+        "Copia autenticada de Acta de Toma de Posesión",
+        "Declaración Jurada (DDJJ) de Cargos para la Administración Pública",
+        "Declaración Jurada (DDJJ) para Licencia por Familiar Enfermo"
+      ],
+      "grupo": "3 · Documentación a presentar"
+    },
+    { "nombre": "turno_sesop", "label": "Fecha del turno para evaluación SESOP", "tipo": "date", "ayuda": "Si todavía no tenés el certificado de aptitud física.", "grupo": "3 · Documentación a presentar" },
+    { "nombre": "validez", "label": "El certificado tendrá validez hasta", "tipo": "date", "grupo": "3 · Documentación a presentar" }
+  ],
+  "pdf": {
+    "membrete": "ministerio",
+    "subMembrete": "Dirección de Personal • División Legajos (Avda. Salta 851)",
+    "derecha": ["FORMULARIO F-503", "Fecha: {{fecha}}"],
+    "bloques": [
+      { "tipo": "titulo", "texto": "FORMULARIO PARA CONFECCIÓN DE LEGAJO DEL AGENTE", "tam": 12 },
+      { "tipo": "seccion", "texto": "1. DATOS PERSONALES DEL AGENTE" },
+      {
+        "tipo": "casillas",
+        "filas": [
+          [{ "label": "APELLIDO", "valor": "{{apellido}}" }, { "label": "NOMBRES", "valor": "{{nombre}}" }],
+          [
+            { "label": "DNI N°", "valor": "{{dni}}", "ancho": 90 },
+            { "label": "CUIL N°", "valor": "{{cuil}}", "ancho": 100 },
+            { "label": "CORREO ELECTRÓNICO (E-MAIL)", "valor": "{{email}}" },
+            { "label": "TELÉFONO / CELULAR", "valor": "{{telefono}}", "ancho": 110 }
+          ]
+        ]
+      },
+      { "tipo": "seccion", "texto": "2. DATOS DE DOMICILIO" },
+      {
+        "tipo": "casillas",
+        "filas": [
+          [
+            { "label": "CALLE", "valor": "{{calle}}" },
+            { "label": "NÚMERO", "valor": "{{numero}}", "ancho": 50 },
+            { "label": "PISO", "valor": "{{piso}}", "ancho": 34 },
+            { "label": "DEPTO.", "valor": "{{depto}}", "ancho": 38 },
+            { "label": "MANZANA", "valor": "{{manzana}}", "ancho": 50 },
+            { "label": "CASA / LOTE", "valor": "{{casa}}", "ancho": 56 },
+            { "label": "CÓD. POSTAL", "valor": "{{codigo_postal}}", "ancho": 56 }
+          ],
+          [{ "label": "BARRIO", "valor": "{{barrio}}" }, { "label": "LOCALIDAD", "valor": "{{localidad}}" }, { "label": "DEPARTAMENTO", "valor": "{{departamento}}", "ancho": 130 }]
+        ]
+      },
+      { "tipo": "seccion", "texto": "3. DOCUMENTACIÓN A PRESENTAR (MARCAR SEGÚN CORRESPONDA)" },
+      {
+        "tipo": "tabla_tildes",
+        "campo": "documentacion",
+        "encabezado": "Detalle de Documentación Requerida",
+        "opciones": [
+          "Copia de DNI (anverso y reverso)",
+          "Copia de Acta de Nacimiento autenticada",
+          "Copia de Acta de Matrimonio autenticada (si corresponde)",
+          "Título Secundario (copia autenticada / legalizada)",
+          "Título Terciario (copia autenticada / legalizada)",
+          "Título Universitario (copia autenticada / legalizada)",
+          "Missio Canónica (para Maestro/Profesor de Religión)",
+          "Certificado de Antecedentes (expedido por Policía de Tucumán)",
+          "Certificado de Residencia (F.2000/A)",
+          "Certificado de Aptitud Física expedido por SESOP (o comprobante de turno)",
+          "Declaración Jurada (DDJJ) de Entierro y Luto",
+          "Constancia de CUIL (ANSES)",
+          "Copia de Certificado / Carnet de Afiliación al Subsidio de Salud",
+          "Copia de Propuesta de Junta de Clasificación (F-501)",
+          "Copia autenticada de Instrumento de Designación (Resolución / Decreto)",
+          "Copia autenticada de Acta de Toma de Posesión",
+          "Declaración Jurada (DDJJ) de Cargos para la Administración Pública",
+          "Declaración Jurada (DDJJ) para Licencia por Familiar Enfermo"
+        ]
+      },
+      { "tipo": "texto", "texto": "Turno para evaluación SESOP: **{{turno_sesop}}**  |  El presente certificado tendrá validez hasta el **{{validez}}** (fecha del turno para evaluación del SESOP).", "vacio": "____ / ____ / 20____", "tam": 8.5 },
+      { "tipo": "firmas", "alto": 44, "firmas": ["Firma y Aclaración del Agente", "Firma y Sello Depto. / División Legajos", "Recepción (Fecha y Sello)"] }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "afiliacion-atep-activos",
+  "orden": 17,
+  "layout": "planilla",
+  "titulo": "Solicitud de afiliación a ATEP — docentes en actividad",
+  "descripcion": "Ficha para afiliarte a ATEP (Personería Gremial Nº 518) y autorizar el descuento de la cuota sindical por planilla. Incluye el talón de cesión de haberes.",
+  "etiquetas": ["atep", "afiliacion", "afiliarse", "gremio", "sindicato", "cuota sindical", "cesion de haberes"],
+  "aviso": "La resolución de la Comisión Directiva y el alta de la cuota sindical quedan en blanco: los completa ATEP.",
+  "campos": [
+    { "nombre": "lugar", "label": "Lugar", "tipo": "text", "obligatorio": true, "default": "San Miguel de Tucumán", "grupo": "Solicitud" },
+    { "nombre": "fecha", "label": "Fecha", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Solicitud" },
+
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Datos personales" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Datos personales" },
+    { "nombre": "lugar_nacimiento", "label": "Lugar de nacimiento", "tipo": "text", "grupo": "Datos personales" },
+    { "nombre": "fecha_nacimiento", "label": "Fecha de nacimiento", "tipo": "date", "misDatos": "fecha_nacimiento", "grupo": "Datos personales" },
+    { "nombre": "nacionalidad", "label": "Nacionalidad", "tipo": "text", "default": "Argentina", "grupo": "Datos personales" },
+    { "nombre": "estado_civil", "label": "Estado civil", "tipo": "select", "opciones": ["Soltero/a", "Casado/a", "Divorciado/a", "Viudo/a", "Unión convivencial"], "grupo": "Datos personales" },
+    { "nombre": "dni", "label": "DNI / LC / LE", "tipo": "text", "obligatorio": true, "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Datos personales" },
+    { "nombre": "cuil", "label": "CUIL", "tipo": "text", "validacion": "cuil", "inputMode": "numeric", "misDatos": "cuil", "grupo": "Datos personales" },
+    { "nombre": "domicilio", "label": "Domicilio", "tipo": "text", "obligatorio": true, "misDatos": "domicilio", "grupo": "Datos personales" },
+    { "nombre": "localidad", "label": "Localidad", "tipo": "text", "obligatorio": true, "misDatos": "localidad", "grupo": "Datos personales" },
+    { "nombre": "departamento", "label": "Departamento", "tipo": "select", "opciones": ["Burruyacú", "Capital", "Chicligasta", "Cruz Alta", "Famaillá", "Graneros", "Juan Bautista Alberdi", "La Cocha", "Leales", "Lules", "Monteros", "Río Chico", "Simoca", "Tafí del Valle", "Tafí Viejo", "Trancas", "Yerba Buena"], "grupo": "Datos personales" },
+    { "nombre": "codigo_postal", "label": "Código postal", "tipo": "text", "inputMode": "numeric", "grupo": "Datos personales" },
+    { "nombre": "telefono", "label": "Teléfono", "tipo": "text", "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "Datos personales" },
+    { "nombre": "email", "label": "Mail", "tipo": "text", "validacion": "email", "inputMode": "email", "misDatos": "email", "grupo": "Datos personales" },
+
+    { "nombre": "escuela", "label": "Escuela / Colegio", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Datos laborales" },
+    { "nombre": "domicilio_escuela", "label": "Domicilio de la escuela", "tipo": "text", "grupo": "Datos laborales" },
+    { "nombre": "localidad_escuela", "label": "Localidad de la escuela", "tipo": "text", "grupo": "Datos laborales" },
+    { "nombre": "cargo", "label": "Cargo", "tipo": "text", "obligatorio": true, "misDatos": "cargo", "grupo": "Datos laborales" },
+    { "nombre": "caracter", "label": "Carácter", "tipo": "select", "opciones": ["Titular", "Interino", "Suplente"], "grupo": "Datos laborales" },
+    { "nombre": "reparticion", "label": "Repartición", "tipo": "text", "grupo": "Datos laborales" },
+    { "nombre": "boleta", "label": "Nº de boleta", "tipo": "text", "grupo": "Datos laborales" },
+    { "nombre": "legajo", "label": "Nº de legajo", "tipo": "text", "misDatos": "legajo", "grupo": "Datos laborales" }
+  ],
+  "pdf": {
+    "membrete": "atep",
+    "membreteLineas": ["PERSONERÍA GREMIAL Nº 518", "San Lorenzo 434 - Tel. 4213090 - 4227126 - (CP 4000) S.M. Tucumán", "email: atep@atep.com.ar - prensa@atep.com.ar"],
+    "margenes": [36, 20, 36, 14],
+    "bloques": [
+      { "tipo": "titulo", "texto": "SOLICITUD DE AFILIACIÓN", "tam": 11, "margen": [0, 0, 0, 6] },
+      { "tipo": "lineas", "tam": 8.5, "negrita": false, "filas": [[{ "label": "Lugar y Fecha:", "valor": "{{lugar}}, {{fecha|larga}}" }]] },
+      { "tipo": "texto", "tam": 8.5, "interlineado": 1.15, "margen": [0, 5, 0, 2], "texto": "Solicito mi afiliación a la **AGREMIACIÓN TUCUMANA DE EDUCADORES PROVINCIALES, Personería Gremial N° 518.** A ese efecto, **DECLARO** aceptar sus Estatutos, reglamentaciones, resoluciones internas vigentes y las que se dicten. En caso que así corresponda **AUTORIZO a ATEP** a que mediante descuento por planilla sobre mis haberes mensuales perciba el importe que por cuota sindical corresponda, constituyendo a la presente en formal cesión de haberes con dicho destino. A continuación, declaro bajo juramento mis datos personales que consigno:" },
+      {
+        "tipo": "lineas",
+        "tam": 8.5,
+        "separacion": 3,
+        "filas": [
+          [{ "label": "Apellido y Nombres:", "valor": "{{apellido}}, {{nombre}}" }],
+          [{ "label": "Lugar y Fecha de Nacimiento:", "valor": "{{lugar_nacimiento}} {{fecha_nacimiento}}" }],
+          [{ "label": "Nacionalidad:", "valor": "{{nacionalidad}}" }, { "label": "Estado Civil:", "valor": "{{estado_civil}}" }, { "label": "DNI-LC-LE:", "valor": "{{dni}}" }],
+          [{ "label": "Domicilio:", "valor": "{{domicilio}}" }, { "label": "Localidad:", "valor": "{{localidad}}", "ancho": 180 }],
+          [{ "label": "Departamento:", "valor": "{{departamento}}" }, { "label": "Código Postal:", "valor": "{{codigo_postal}}", "ancho": 110 }, { "label": "Teléfono:", "valor": "{{telefono}}" }],
+          [{ "label": "ESCUELA/COLEGIO:", "valor": "{{escuela}}" }],
+          [{ "label": "Domicilio Esc.:", "valor": "{{domicilio_escuela}}" }, { "label": "Localidad:", "valor": "{{localidad_escuela}}", "ancho": 180 }],
+          [{ "label": "CARGO:", "valor": "{{cargo}}" }, { "label": "CARÁCTER:", "valor": "{{caracter}}", "ancho": 180 }],
+          [{ "label": "REP.:", "valor": "{{reparticion}}", "ancho": 70 }, { "label": "Nº BOLETA:", "valor": "{{boleta}}" }, { "label": "Nº LEGAJO:", "valor": "{{legajo}}" }, { "label": "CUIL:", "valor": "{{cuil}}" }],
+          [{ "label": "Mail:", "valor": "{{email}}" }]
+        ]
+      },
+      { "tipo": "texto", "texto": "----Para constancia y en prueba de conformidad firmo la presente.-", "tam": 8, "margen": [0, 4, 0, 0] },
+      { "tipo": "firmas", "alto": 14, "alinear": "right", "firmas": ["Firma del Solicitante"] },
+      { "tipo": "texto", "cursiva": true, "tam": 8, "interlineado": 1.2, "texto": "////Tucumán, ...../......./.......- **RESOLUCIÓN DE ATEP:** Atento solicitud de afiliación suscrita por el/la Sr./a ........................................................................... cuyos datos de filiación, personales anteceden, la **COMISIÓN DIRECTIVA DE ATEP RESUELVE: ACEPTAR – RECHAZAR** dicha afiliación por aplicación del art. ........ del Estatuto de la Entidad.-" },
+      { "tipo": "texto", "cursiva": true, "tam": 8, "alinear": "right", "texto": "**Por Comisión Directiva de ATEP:** ............................................................\n(Sello Aclaratorio)" },
+      { "tipo": "corte" },
+      { "tipo": "texto", "tam": 8.5, "interlineado": 1.15, "texto": "-----SOLICITO mi afiliación a la Agremiación Tucumana de Educadores Provinciales a cuyos efectos, formulo expresa **CESIÓN DE HABERES** a aplicarse sobre mi sueldo mensual por el importe que corresponda a la cuota sindical de A.T.E.P. consignando con carácter de Declaración Jurada los siguientes datos:" },
+      {
+        "tipo": "lineas",
+        "tam": 8.5,
+        "negrita": false,
+        "separacion": 3,
+        "filas": [
+          [{ "label": "Apellidos y Nombres:", "valor": "{{apellido}}, {{nombre}}" }],
+          [{ "label": "DNI-LC-LE:", "valor": "{{dni}}" }, { "label": "CUIL N°", "valor": "{{cuil}}" }],
+          [{ "label": "ESCUELA/COLEGIO:", "valor": "{{escuela}}" }],
+          [{ "label": "CARGO:", "valor": "{{cargo}}" }, { "label": "CARÁCTER:", "valor": "{{caracter}}", "ancho": 180 }],
+          [{ "label": "REPARTICIÓN:", "valor": "{{reparticion}}", "ancho": 130 }, { "label": "Nº BOLETA:", "valor": "{{boleta}}" }, { "label": "Nº LEGAJO:", "valor": "{{legajo}}" }]
+        ]
+      },
+      { "tipo": "firmas", "alto": 14, "alinear": "right", "firmas": ["Firma del Solicitante"] },
+      { "tipo": "texto", "cursiva": true, "tam": 8, "texto": "S.M. DE TUCUMÁN, ......../ ............/ .........- Dese de ALTA el importe que por cuota sindical corresponda a la afiliación del Sr./Sra./Srta. ...................................................................., conforme los datos que anteceden.-" },
+      { "tipo": "firmas", "alto": 18, "alinear": "right", "firmas": ["Firma Autorizada"] }
+    ]
+  }
+}

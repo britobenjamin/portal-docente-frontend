@@ -1,0 +1,49 @@
+{
+  "slug": "f533-cambio-de-caracter",
+  "orden": 12,
+  "layout": "planilla",
+  "titulo": "F-533 Cambio de carácter",
+  "descripcion": "Solicitud al Ministro/a de Educación para cambiar el carácter de un cargo u horas cátedra (por ejemplo, de interino a titular), con la lista de documentación a adjuntar.",
+  "etiquetas": ["cambio de caracter", "f533", "f-533", "titularizacion", "interino", "titular", "expediente"],
+  "aviso": "Firma también tu superior jerárquico. Adjuntá: instrumento legal de la causal de la vacante, F-503, acta de cambio de carácter autenticada por el director, DDJJ de cargos, propuesta de Junta de Clasificación, fotocopia de la boleta de sueldo del cargo y parte de novedades docentes (3 originales).",
+  "campos": [
+    { "nombre": "fecha", "label": "Fecha", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Encabezado" },
+    { "nombre": "destinatario", "label": "Dirigida a", "tipo": "select", "obligatorio": true, "opciones": ["Al Sr. Ministro de Educación", "A la Sra. Ministra de Educación"], "default": "A la Sra. Ministra de Educación", "grupo": "Encabezado" },
+
+    { "nombre": "suscribe", "label": "Presentarme como", "tipo": "select", "obligatorio": true, "opciones": ["La que suscribe", "El que suscribe"], "default": "La que suscribe", "misDatos": "suscribe", "grupo": "Tus datos" },
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+    { "nombre": "domicilio", "label": "Domicilio (calle y número)", "tipo": "text", "obligatorio": true, "misDatos": "domicilio", "grupo": "Tus datos" },
+    { "nombre": "localidad", "label": "Localidad", "tipo": "text", "obligatorio": true, "misDatos": "localidad", "grupo": "Tus datos" },
+
+    { "nombre": "cargo_cambio", "label": "Cargo u horas cátedra en que pedís el cambio", "tipo": "text", "obligatorio": true, "placeholder": "Ej: Maestra de grado, turno mañana", "grupo": "Cambio de carácter" },
+    { "nombre": "establecimiento", "label": "Establecimiento", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Cambio de carácter" }
+  ],
+  "pdf": {
+    "membrete": "ministerio",
+    "derecha": ["F 533", "Cambio de Carácter"],
+    "bloques": [
+      { "tipo": "texto", "texto": "San Miguel de Tucumán, {{fecha|larga}}", "alinear": "right", "margen": [0, 6, 0, 18] },
+      { "tipo": "texto", "texto": "{{destinatario}}\nS / D", "alinear": "left", "margen": [0, 0, 0, 18] },
+      { "tipo": "texto", "texto": "{{suscribe}} {{apellido}}, {{nombre}}, DNI {{dni}}, con domicilio en {{domicilio}}, localidad {{localidad}}, se dirige a Ud. a fin de solicitar el cambio de carácter en: **{{cargo_cambio}}** del Establecimiento **{{establecimiento}}**.", "sangria": true, "tam": 11, "interlineado": 1.5 },
+      { "tipo": "texto", "texto": "Sin otro particular, saludo a Ud. atte.", "sangria": true, "tam": 11, "margen": [0, 4, 0, 14] },
+      { "tipo": "texto", "texto": "**Se adjunta:**", "tam": 10 },
+      {
+        "tipo": "lista",
+        "items": [
+          "• Instrumento legal que acredita la causal de la vacante.",
+          "• Formulario F.503.",
+          "• Acta de cambio de carácter autenticada por el Director del Establecimiento.",
+          "• DDJJ de cargos públicos y privados.",
+          "• Propuesta de Junta de Clasificación.",
+          "• Fotocopia de boleta de sueldo del cargo en el que solicita cambio de carácter.",
+          "• Parte de novedades docentes (tres (3) originales)."
+        ]
+      },
+      { "tipo": "firmas", "alto": 50, "firmas": ["Firma del Sup. Jerárquico", "Firma del Interesado"] },
+      { "tipo": "texto", "texto": "Detalle de la documentación que se adjuntará en el circuito del expediente:", "tam": 8.5, "margen": [0, 10, 0, 3] },
+      { "tipo": "lista", "tam": 8.5, "items": ["• Formulario F.504.", "• Imputación Presupuestaria F.505.", "• Dirección de Asuntos Jurídicos."] }
+    ]
+  }
+}

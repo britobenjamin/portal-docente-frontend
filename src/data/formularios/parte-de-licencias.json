@@ -1,0 +1,109 @@
+{
+  "slug": "parte-de-licencias",
+  "orden": 4,
+  "layout": "planilla",
+  "titulo": "Parte de licencias",
+  "descripcion": "Parte de licencia o inasistencia: datos del agente, plazas afectadas, fechas, código/artículo y horas a cumplir por día. Tiene carácter de declaración jurada.",
+  "etiquetas": ["parte de licencia", "licencia", "inasistencia", "plazas", "idplaza", "division licencias", "codigo", "articulo"],
+  "aviso": "La recepción (firma y sello del Director) y todo el bloque \"Información a llenar por División Licencias\" quedan en blanco.",
+  "campos": [
+    { "nombre": "cue", "label": "CUE del establecimiento", "tipo": "text", "inputMode": "numeric", "grupo": "Establecimiento y agente" },
+    { "nombre": "establecimiento", "label": "Nombre del establecimiento", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Establecimiento y agente" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Establecimiento y agente" },
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Establecimiento y agente" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Establecimiento y agente" },
+    { "nombre": "legajo", "label": "Nro. de legajo", "tipo": "text", "misDatos": "legajo", "grupo": "Establecimiento y agente" },
+
+    {
+      "nombre": "plazas",
+      "label": "Plaza",
+      "tipo": "lista",
+      "min": 1,
+      "max": 16,
+      "grupo": "Plazas afectadas (todas las del establecimiento)",
+      "textoAgregar": "Agregar otra plaza",
+      "subcampos": [
+        { "nombre": "idplaza", "label": "IDPLAZA", "tipo": "text", "obligatorio": true, "inputMode": "numeric" },
+        { "nombre": "turno", "label": "Turno", "tipo": "text", "placeholder": "Ej: Mañana" },
+        { "nombre": "curso", "label": "Curso / división", "tipo": "text", "placeholder": "Ej: 3° B" }
+      ]
+    },
+
+    { "nombre": "fecha_inicio", "label": "Fecha de inicio", "tipo": "date", "obligatorio": true, "grupo": "Licencia / inasistencia" },
+    { "nombre": "fecha_fin", "label": "Fecha de fin", "tipo": "date", "obligatorio": true, "despuesDe": "fecha_inicio", "grupo": "Licencia / inasistencia" },
+    { "nombre": "codigo", "label": "Código", "tipo": "text", "grupo": "Licencia / inasistencia" },
+    { "nombre": "articulo", "label": "Artículo", "tipo": "text", "placeholder": "Ej: 51 F", "grupo": "Licencia / inasistencia" },
+
+    { "nombre": "lun", "label": "Lunes (horas)", "tipo": "number", "grupo": "Cantidad de obligaciones a cumplir" },
+    { "nombre": "mar", "label": "Martes (horas)", "tipo": "number", "grupo": "Cantidad de obligaciones a cumplir" },
+    { "nombre": "mie", "label": "Miércoles (horas)", "tipo": "number", "grupo": "Cantidad de obligaciones a cumplir" },
+    { "nombre": "jue", "label": "Jueves (horas)", "tipo": "number", "grupo": "Cantidad de obligaciones a cumplir" },
+    { "nombre": "vie", "label": "Viernes (horas)", "tipo": "number", "grupo": "Cantidad de obligaciones a cumplir" }
+  ],
+  "pdf": {
+    "margenes": [32, 26, 32, 22],
+    "bloques": [
+      { "tipo": "titulo", "texto": "PARTE DE LICENCIAS", "margen": [0, 0, 0, 6] },
+      { "tipo": "seccion", "texto": "INFORMACIÓN A LLENAR POR EL ESTABLECIMIENTO" },
+      {
+        "tipo": "casillas",
+        "filas": [
+          [{ "label": "CUE", "valor": "{{cue}}", "ancho": 110 }, { "label": "Nombre del Establecimiento", "valor": "{{establecimiento}}" }],
+          [{ "label": "DNI", "valor": "{{dni}}", "ancho": 110 }, { "label": "Apellido y Nombre", "valor": "{{apellido}}, {{nombre}}" }, { "label": "Nro. de Legajo", "valor": "{{legajo}}", "ancho": 110 }]
+        ]
+      },
+      { "tipo": "texto", "texto": "**Plazas Afectadas:** (todas las que sean del Establecimiento)", "tam": 8.5, "margen": [0, 2, 0, 2] },
+      {
+        "tipo": "tabla_lista",
+        "campo": "plazas",
+        "filas": 16,
+        "porFila": 2,
+        "numerar": "IDPLAZA",
+        "columnas": [
+          { "label": "IDPLAZA", "sub": "idplaza", "alinear": "center" },
+          { "label": "TURNO", "sub": "turno", "alinear": "center" },
+          { "label": "CURSO/DIV", "sub": "curso", "alinear": "center" }
+        ]
+      },
+      {
+        "tipo": "columnas",
+        "columnas": [
+          [
+            { "tipo": "texto", "texto": "**INICIO / FIN DE LICENCIA / INASIST.**", "tam": 8, "margen": [0, 2, 0, 2] },
+            { "tipo": "lineas", "tam": 9, "separacion": 4, "filas": [[{ "label": "Fecha de inicio:", "valor": "{{fecha_inicio}}" }], [{ "label": "Fecha de fin:", "valor": "{{fecha_fin}}" }], [{ "label": "Código:", "valor": "{{codigo}}" }, { "label": "Art.:", "valor": "{{articulo}}" }]] }
+          ],
+          [
+            { "tipo": "texto", "texto": "**FECHA DE RECEPCIÓN**", "tam": 8, "alinear": "center", "margen": [0, 2, 0, 46] },
+            { "tipo": "texto", "texto": "Fecha de Recepción de la documentación en el establecimiento (Firma y sello del Director)", "tam": 7, "alinear": "center" }
+          ],
+          [
+            { "tipo": "texto", "texto": "**CANTIDAD DE OBLIGACIONES A CUMPLIR**", "tam": 8, "margen": [0, 2, 0, 2] },
+            { "tipo": "lineas", "tam": 9, "separacion": 3, "filas": [[{ "label": "Lunes:", "valor": "{{lun}} horas" }], [{ "label": "Martes:", "valor": "{{mar}} horas" }], [{ "label": "Miércoles:", "valor": "{{mie}} horas" }], [{ "label": "Jueves:", "valor": "{{jue}} horas" }], [{ "label": "Viernes:", "valor": "{{vie}} horas" }]] },
+            { "tipo": "texto", "texto": "La cantidad de obligaciones a cumplir deben ser detalladas en TODOS los casos", "tam": 6.5, "margen": [0, 3, 0, 0] }
+          ]
+        ]
+      },
+      { "tipo": "firmas", "alto": 26, "firmas": ["Conformidad del Agente"] },
+      { "tipo": "seccion", "texto": "INFORMACIÓN A LLENAR POR DIVISIÓN LICENCIAS" },
+      { "tipo": "texto", "texto": "Las siguientes observaciones implican inasistencias injustificadas:", "tam": 8, "negrita": true },
+      {
+        "tipo": "tildes",
+        "campo": "_observaciones",
+        "tam": 7.5,
+        "opciones": [
+          "Documentación presentada fuera de término (Dcto 505/14 Art 54 Inc. b): Fecha de presentación ___/___/_____",
+          "El certificado no corresponde al centro asistencial más cercano al domicilio del agente (Dcto 1543/1 Art 3 Inc. b): Centro Asistencial ______________________________ Domicilio ______________________________",
+          "Falta sello del centro asistencial (Dcto 1543/1 Art 3 Inc. b)",
+          "Sin código de inasistencia de SESOP (Dcto 1543/1 Art 3 Inc. a): Día de comienzo del certificado ___/___/_____, Cantidad de días____ Día de solicitud del código ___/___/_____, Cantidad de días____",
+          "Documentación presuntamente adulterada. Campo presuntamente adulterado: ________________________________________________",
+          "Otros: __________________________________________________________________________________"
+        ]
+      },
+      { "tipo": "texto", "texto": "Para constancia de lo antes observado firma el responsable de la presentación de las licencias del establecimiento", "tam": 7.5 },
+      { "tipo": "firmas", "alto": 22, "firmas": ["Firma del responsable del establecimiento", "Aclaración del responsable del establecimiento"] },
+      { "tipo": "texto", "texto": "Observaciones: ______________________________________________________________________________________________", "tam": 8, "margen": [0, 0, 0, 0] },
+      { "tipo": "firmas", "alto": 22, "alinear": "right", "firmas": ["Fecha / Firma y Sello Licencias"] },
+      { "tipo": "texto", "texto": "**El presente documento tiene carácter de Declaración Jurada**", "tam": 8.5, "alinear": "center", "margen": [0, 0, 0, 0] }
+    ]
+  }
+}

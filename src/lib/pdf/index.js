@@ -4,10 +4,17 @@
 import { armarNota } from '../plantilla.js';
 import { definicionNota } from './layouts/nota.js';
 import { definicionDdjjCargos } from './layouts/ddjjCargos.js';
+import { definicionDdjjFamiliar } from './layouts/ddjjFamiliar.js';
+import { definicionCertificacionServicios } from './layouts/certificacionServicios.js';
+import { definicionPlanilla } from './layouts/planilla.js';
 
 const LAYOUTS = {
-  nota: (form, valores) => definicionNota(armarNota(form.plantilla, valores), { titulo: form.titulo }),
+  nota: (form, valores) =>
+    definicionNota(armarNota(form.plantilla, valores), { titulo: form.titulo, compacta: Boolean(form.plantilla.compacta) }),
   'ddjj-cargos': (form, valores) => definicionDdjjCargos(valores, { titulo: form.titulo }),
+  'ddjj-familiar': (form, valores) => definicionDdjjFamiliar(valores, { titulo: form.titulo }),
+  'certificacion-servicios': (form, valores) => definicionCertificacionServicios(valores, { titulo: form.titulo }),
+  planilla: (form, valores) => definicionPlanilla(form, valores),
 };
 
 export const layoutDe = (form) => form.layout ?? 'nota';

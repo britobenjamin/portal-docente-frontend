@@ -25,13 +25,13 @@ export default function LeyCard({ ley }) {
               href={ley.pdf_url}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-outline px-3"
+              className="btn-outline gap-1.5 whitespace-nowrap px-2.5 text-sm"
               aria-label={`Ver PDF de ${nombreNorma(ley)} (se abre en otra pestaña)`}
             >
-              <Icon name="eye" /> Ver
+              <Icon name="eye" className="h-[18px] w-[18px] shrink-0" /> Ver
             </a>
-            <a href={ley.pdf_download_url} className="btn-primary px-3" download aria-label={`Descargar PDF de ${nombreNorma(ley)}`}>
-              <Icon name="download" /> <span>Descargar PDF</span>
+            <a href={ley.pdf_download_url} className="btn-primary gap-1.5 whitespace-nowrap px-2.5 text-sm" download aria-label={`Descargar PDF de ${nombreNorma(ley)}`}>
+              <Icon name="download" className="h-[18px] w-[18px] shrink-0" /> <span>Descargar PDF</span>
             </a>
           </>
         ) : (

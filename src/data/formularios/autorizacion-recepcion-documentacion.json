@@ -1,0 +1,35 @@
+{
+  "slug": "autorizacion-recepcion-documentacion",
+  "orden": 15,
+  "titulo": "Autorización para recepción de documentación",
+  "descripcion": "Nota para autorizar a otra persona a recibir o retirar documentación de tu situación administrativa y docente en tu nombre.",
+  "etiquetas": ["autorizacion", "poder", "retiro", "documentacion", "representacion", "tercero"],
+  "aviso": "La persona autorizada firma al pie de la nota y presenta su DNI.",
+  "campos": [
+    { "nombre": "lugar", "label": "Lugar", "tipo": "text", "obligatorio": true, "default": "San Miguel de Tucumán", "grupo": "Encabezado" },
+    { "nombre": "fecha_nota", "label": "Fecha de la nota", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Encabezado" },
+
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+
+    { "nombre": "autorizado", "label": "Apellido y nombre de la persona autorizada", "tipo": "text", "obligatorio": true, "grupo": "Persona autorizada" },
+    { "nombre": "autorizado_dni", "label": "DNI de la persona autorizada", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "grupo": "Persona autorizada" }
+  ],
+  "plantilla": {
+    "lugarFecha": "{{lugar}}, {{fecha_nota|larga}}.",
+    "destinatario": ["A LA AUTORIDAD COMPETENTE", "S / D"],
+    "parrafos": [
+      "Quien suscribe, {{apellido}}, {{nombre}}, DNI N.º {{dni}}, docente, se dirige a usted a fin de **AUTORIZAR** al/la Sr./Sra. {{autorizado}}, DNI N.º {{autorizado_dni}}, para que, en mi nombre y representación, proceda a realizar la recepción y/o retiro de documentación correspondiente a mi situación administrativa y docente ante esa dependencia.",
+      "A tal efecto, solicito se tenga por acreditada la presente autorización, facultando a la persona designada a suscribir las constancias de recepción que resulten pertinentes.",
+      "Sin otro particular, saludo a usted con distinguida consideración."
+    ],
+    "firma": ["{{nombre}} {{apellido}}", "DNI {{dni}}"],
+    "posFirma": [
+      { "texto": "DATOS DE LA PERSONA AUTORIZADA", "estilo": "titulo" },
+      { "texto": "Apellido y nombre: {{autorizado}}", "estilo": "plano" },
+      { "texto": "DNI: {{autorizado_dni}}", "estilo": "plano" },
+      { "texto": "Firma: ………………………………………………", "estilo": "plano" }
+    ]
+  }
+}

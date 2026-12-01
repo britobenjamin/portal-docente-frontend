@@ -2,8 +2,10 @@ import { useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import Fuse from 'fuse.js';
 import { useApi } from './useApi.js';
+import { seccionDeNorma } from '../lib/format.js';
 
 export const FILTROS = ['jurisdiccion', 'tipo', 'categoria', 'nivel', 'anio'];
+export const POR_PAGINA = 10;
 
 const quitarPuntos = (s) => String(s).replace(/[.\s]/g, '');
 
@@ -55,7 +57,7 @@ export function useLeyes() {
     lista = lista.filter(
       (l) =>
         (!filtros.jurisdiccion || l.jurisdiccion === filtros.jurisdiccion) &&
-        (!filtros.tipo || l.tipo === filtros.tipo) &&
+        (!filtros.tipo || seccionDeNorma(l) === filtros.tipo) &&
         (!filtros.anio || String(l.anio) === filtros.anio) &&
         (!filtros.categoria || l.categorias.some((c) => String(c.id) === filtros.categoria)) &&
         (!filtros.nivel || l.niveles.some((n) => String(n.id) === filtros.nivel)),
@@ -76,23 +78,40 @@ export function useLeyes() {
 
   const anios = useMemo(() => [...new Set(leyes.map((l) => l.anio))].sort((a, b) => b - a), [leyes]);
 
+  // Paginación: POR_PAGINA normas por página, la página actual vive en la URL (?pagina=2).
+  const totalPaginas = Math.max(1, Math.ceil(resultados.length / POR_PAGINA));
+  const pagina = Math.min(Math.max(1, Number(params.get('pagina')) || 1), totalPaginas);
+  const desde = (pagina - 1) * POR_PAGINA;
+  const visibles = resultados.slice(desde, desde + POR_PAGINA);
+
+  // Cualquier cambio de búsqueda, filtro u orden vuelve a la página 1.
   const setParam = (key, value) => {
     setParams(
       (prev) => {
         const next = new URLSearchParams(prev);
         if (value) next.set(key, value);
         else next.delete(key);
+        next.delete('pagina');
         return next;
       },
       { replace: true },
     );
   };
 
+  /** Cambiar de página sí queda en el historial: "atrás" vuelve a la página anterior. */
+  const irAPagina = (n) =>
+    setParams((prev) => {
+      const next = new URLSearchParams(prev);
+      if (n > 1) next.set('pagina', String(n));
+      else next.delete('pagina');
+      return next;
+    });
+
   const limpiarFiltros = () =>
     setParams(
       (prev) => {
         const next = new URLSearchParams(prev);
-        FILTROS.forEach((k) => next.delete(k));
+        [...FILTROS, 'pagina'].forEach((k) => next.delete(k));
         return next;
       },
       { replace: true },
@@ -103,7 +122,7 @@ export function useLeyes() {
     setParams(
       (prev) => {
         const next = new URLSearchParams(prev);
-        [...FILTROS, 'q'].forEach((k) => next.delete(k));
+        [...FILTROS, 'q', 'pagina'].forEach((k) => next.delete(k));
         return next;
       },
       { replace: true },
@@ -116,8 +135,14 @@ export function useLeyes() {
     error,
     despertando,
     reintentar,
-    total: leyes.length,
+    // Dentro de una sección (Leyes, Decretos...) el total es el de esa sección.
+    total: filtros.tipo ? leyes.filter((l) => seccionDeNorma(l) === filtros.tipo).length : leyes.length,
     resultados,
+    visibles,
+    pagina,
+    totalPaginas,
+    desde,
+    irAPagina,
     anios,
     q,
     orden,

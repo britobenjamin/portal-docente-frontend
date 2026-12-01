@@ -1,0 +1,34 @@
+{
+  "slug": "certificacion-prestacion-servicios",
+  "orden": 10,
+  "layout": "certificacion-servicios",
+  "titulo": "Certificación de prestación de servicios",
+  "descripcion": "Planilla de concepto y asistencia anual. Completás tus datos y los de la escuela; la apreciación del calificador, la asistencia y la notificación las completa y firma la escuela.",
+  "etiquetas": ["certificacion de servicios", "concepto", "calificacion", "asistencia", "prestacion de servicios", "boleta"],
+  "aviso": "Las secciones \"Apreciación del calificador\", \"Asistencia\" y \"Notificación\" quedan en blanco: las completan y firman el calificador y su superior.",
+  "campos": [
+    { "nombre": "anio", "label": "Año", "tipo": "text", "inputMode": "numeric", "obligatorio": true, "default": "anio", "grupo": "Datos del docente" },
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Datos del docente" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Datos del docente" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Datos del docente" },
+    { "nombre": "cuil", "label": "CUIL", "tipo": "text", "validacion": "cuil", "inputMode": "numeric", "placeholder": "27-12345678-9", "misDatos": "cuil", "grupo": "Datos del docente" },
+    { "nombre": "legajo", "label": "Legajo", "tipo": "text", "misDatos": "legajo", "grupo": "Datos del docente" },
+    { "nombre": "boleta", "label": "N° de Boleta", "tipo": "text", "grupo": "Datos del docente" },
+
+    { "nombre": "escuela", "label": "Escuela", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Datos de la escuela" },
+    { "nombre": "cue", "label": "CUE", "tipo": "text", "inputMode": "numeric", "grupo": "Datos de la escuela" },
+    { "nombre": "domicilio_escuela", "label": "Domicilio de la escuela", "tipo": "text", "grupo": "Datos de la escuela" },
+    { "nombre": "localidad_escuela", "label": "Localidad", "tipo": "text", "grupo": "Datos de la escuela" },
+    { "nombre": "categoria", "label": "Categoría", "tipo": "text", "placeholder": "Ej: 1ª", "grupo": "Datos de la escuela" },
+    { "nombre": "modalidad", "label": "Modalidad", "tipo": "text", "placeholder": "Ej: Común", "grupo": "Datos de la escuela" },
+    { "nombre": "zona_ubicacion", "label": "Zona de ubicación", "tipo": "text", "grupo": "Datos de la escuela" },
+    { "nombre": "zona_supervision", "label": "Zona de supervisión", "tipo": "text", "grupo": "Datos de la escuela" },
+
+    { "nombre": "cargo", "label": "Cargo que desempeña", "tipo": "text", "obligatorio": true, "misDatos": "cargo", "grupo": "Información del interesado" },
+    { "nombre": "caracter", "label": "Carácter", "tipo": "select", "obligatorio": true, "opciones": ["Titular", "Interino", "Suplente"], "grupo": "Información del interesado" },
+    { "nombre": "fecha_toma_posesion", "label": "Fecha de toma de posesión", "tipo": "date", "grupo": "Información del interesado" },
+    { "nombre": "fecha_cese", "label": "Fecha de cese", "tipo": "date", "despuesDe": "fecha_toma_posesion", "ayuda": "Solo si ya cesaste en el cargo.", "grupo": "Información del interesado" },
+    { "nombre": "servicios_anteriores", "label": "Servicios anteriores reconocidos", "tipo": "text", "grupo": "Información del interesado" },
+    { "nombre": "otros_cargos", "label": "Otros cargos", "tipo": "text", "grupo": "Información del interesado" }
+  ]
+}

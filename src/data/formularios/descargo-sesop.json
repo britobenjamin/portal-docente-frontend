@@ -1,0 +1,36 @@
+{
+  "slug": "descargo-sesop",
+  "orden": 7,
+  "titulo": "Descargo por falta de código SESOP",
+  "descripcion": "Nota a la dirección para presentar el certificado médico de una licencia y dejar constancia de que no pudiste sacar el código del SESOP porque el sistema estaba caído.",
+  "etiquetas": ["sesop", "codigo", "certificado medico", "licencia", "descargo", "sistema caido"],
+  "aviso": "Adjuntá el certificado médico de la licencia.",
+  "campos": [
+    { "nombre": "lugar", "label": "Lugar", "tipo": "text", "obligatorio": true, "default": "San Miguel de Tucumán", "grupo": "Encabezado" },
+    { "nombre": "fecha_nota", "label": "Fecha de la nota", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Encabezado" },
+    { "nombre": "destinatario", "label": "Dirigida a", "tipo": "select", "obligatorio": true, "opciones": ["A la Sra. Directora", "Al Sr. Director"], "default": "A la Sra. Directora", "grupo": "Encabezado" },
+    { "nombre": "escuela", "label": "Escuela", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "placeholder": "Ej: N° 123 \"Gral. Belgrano\"", "grupo": "Encabezado" },
+    { "nombre": "director", "label": "Nombre del director/a", "tipo": "text", "grupo": "Encabezado" },
+
+    { "nombre": "suscribe", "label": "Presentarme como", "tipo": "select", "obligatorio": true, "opciones": ["La que suscribe", "El que suscribe"], "default": "La que suscribe", "misDatos": "suscribe", "grupo": "Tus datos" },
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+    { "nombre": "cargo", "label": "Docente de (cargo o materia)", "tipo": "text", "obligatorio": true, "misDatos": "cargo", "placeholder": "Ej: grado / Lengua", "grupo": "Tus datos" },
+    { "nombre": "localidad_escuela", "label": "Localidad de la escuela", "tipo": "text", "obligatorio": true, "grupo": "Tus datos" },
+
+    { "nombre": "articulo", "label": "Artículo de la licencia", "tipo": "text", "obligatorio": true, "placeholder": "Ej: 18", "grupo": "Licencia" }
+  ],
+  "plantilla": {
+    "lugarFecha": "{{lugar}}, {{fecha_nota|larga}}",
+    "destinatario": ["{{destinatario}} de la", "Escuela {{escuela}}", "{{director}}", "S / D"],
+    "parrafos": [
+      { "texto": "**REF/** Presentación de Lic. por Art. {{articulo}} y descargo por Código de SESOP.", "estilo": "plano" },
+      "{{suscribe}} {{apellido}}, {{nombre}}, DNI {{dni}}, en su carácter de docente de {{cargo}} de la Escuela {{escuela}} de la localidad de {{localidad_escuela}}, tiene el agrado de dirigirse a Ud. a los efectos de presentar el Certificado Médico por Lic. Art. {{articulo}}.",
+      "Asimismo, hace constar que no pudo sacar el Código de SESOP correspondiente a su licencia ya que el sistema se encontraba caído, lo que impidió dicho trámite.",
+      "Por lo expresado, solicita se tenga en cuenta la presente como descargo por la falta del Código, a fin de destrabar esta situación que es ajena a su responsabilidad.",
+      "Sin otro particular, saluda a Ud. muy atentamente."
+    ],
+    "firma": ["{{nombre}} {{apellido}}", "DNI {{dni}}"]
+  }
+}

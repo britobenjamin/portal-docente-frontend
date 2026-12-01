@@ -33,6 +33,45 @@ export default function CampoDinamico({ campo, valor, error, onChange, onBlur })
     );
   }
 
+  // Varias casillas para tildar (ej: documentación que presenta). Valor = lista de opciones marcadas.
+  if (campo.tipo === 'checks') {
+    const marcadas = Array.isArray(valor) ? valor : [];
+    const alternar = (o) => onChange(marcadas.includes(o) ? marcadas.filter((x) => x !== o) : [...marcadas, o]);
+    return (
+      <fieldset aria-describedby={error ? errId : campo.ayuda ? `${id}-ayuda` : undefined}>
+        <legend className="label">
+          {campo.label}
+          {campo.obligatorio ? <span className="text-red-700"> *</span> : <span className="font-normal text-ink/60"> (opcional)</span>}
+        </legend>
+        {campo.ayuda && !error && (
+          <p id={`${id}-ayuda`} className="-mt-1 mb-2 text-sm text-ink/60">
+            {campo.ayuda}
+          </p>
+        )}
+        <div className={`flex flex-col gap-2 ${campo.enLinea ? 'sm:flex-row sm:flex-wrap' : ''}`}>
+          {campo.opciones.map((o, i) => (
+            <label
+              key={o}
+              htmlFor={`${id}-${i}`}
+              className="flex min-h-[44px] cursor-pointer items-start gap-3 rounded-xl border border-primary/40 px-3 py-2.5 has-[:checked]:border-primary-dark has-[:checked]:bg-primary-light/50"
+            >
+              <input
+                id={`${id}-${i}`}
+                type="checkbox"
+                checked={marcadas.includes(o)}
+                onChange={() => alternar(o)}
+                onBlur={onBlur}
+                className="mt-0.5 h-5 w-5 shrink-0 accent-primary-dark"
+              />
+              <span className="text-[15px] leading-snug">{o}</span>
+            </label>
+          ))}
+        </div>
+        {error && <p id={errId} className="mt-1.5 text-sm font-medium text-red-700">{error}</p>}
+      </fieldset>
+    );
+  }
+
   let control;
   if (campo.tipo === 'select') {
     control = (

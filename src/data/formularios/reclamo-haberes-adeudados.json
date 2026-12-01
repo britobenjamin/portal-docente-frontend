@@ -1,0 +1,38 @@
+{
+  "slug": "reclamo-haberes-adeudados",
+  "orden": 14,
+  "titulo": "Reclamo de haberes adeudados",
+  "descripcion": "Nota al director de la escuela para reclamar haberes adeudados, indicando el concepto y el período. El director la eleva a Novedades Salariales.",
+  "etiquetas": ["reclamo", "haberes", "sueldo", "adeudado", "novedades salariales", "formulario 518"],
+  "aviso": "Presentá la nota POR DUPLICADO junto con: nota de elevación del directivo a Novedades Salariales firmada y sellada (por duplicado), Formulario 518 firmado por vos, acta de toma de posesión (fotocopia autenticada), acta de reconversión o de cese si corresponde (fotocopia autenticada) y la última boleta de sueldo o la del período reclamado. No se recibe documentación incompleta, con tachaduras, borrones o enmiendas.",
+  "campos": [
+    { "nombre": "lugar", "label": "Lugar", "tipo": "text", "obligatorio": true, "default": "San Miguel de Tucumán", "grupo": "Encabezado" },
+    { "nombre": "fecha_nota", "label": "Fecha de la nota", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Encabezado" },
+    { "nombre": "destinatario", "label": "Dirigida a", "tipo": "select", "obligatorio": true, "opciones": ["A la Sra. Directora", "Al Sr. Director"], "default": "A la Sra. Directora", "grupo": "Encabezado" },
+    { "nombre": "escuela", "label": "Escuela", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Encabezado" },
+
+    { "nombre": "suscribe", "label": "Presentarme como", "tipo": "select", "obligatorio": true, "opciones": ["La que suscribe", "El que suscribe"], "default": "La que suscribe", "misDatos": "suscribe", "grupo": "Tus datos" },
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+    { "nombre": "cuil", "label": "CUIL", "tipo": "text", "validacion": "cuil", "inputMode": "numeric", "misDatos": "cuil", "grupo": "Tus datos" },
+    { "nombre": "legajo", "label": "Legajo", "tipo": "text", "misDatos": "legajo", "grupo": "Tus datos" },
+    { "nombre": "cargo", "label": "Cargo / horas cátedra", "tipo": "text", "obligatorio": true, "misDatos": "cargo", "grupo": "Tus datos" },
+
+    { "nombre": "concepto", "label": "Qué se adeuda", "tipo": "text", "obligatorio": true, "placeholder": "Ej: haberes del cargo de maestra de grado suplente", "grupo": "Reclamo" },
+    { "nombre": "periodo", "label": "Período reclamado", "tipo": "text", "obligatorio": true, "placeholder": "Ej: marzo a mayo de 2026", "grupo": "Reclamo" }
+  ],
+  "plantilla": {
+    "lugarFecha": "{{lugar}}, {{fecha_nota|larga}}",
+    "destinatario": ["{{destinatario}} de la", "{{escuela}}", "S / D"],
+    "parrafos": [
+      "{{suscribe}} {{apellido}}, {{nombre}}, DNI Nº {{dni}}, CUIL {{cuil}}, legajo Nº {{legajo}}, en mi carácter de {{cargo}} de este establecimiento, se dirige a Ud. a fin de presentar formal reclamo por los haberes adeudados en concepto de {{concepto}}, correspondientes al período {{periodo}}.",
+      "Por ello, solicito a Ud. tenga a bien elevar el presente reclamo a la Dirección de Novedades Salariales, junto con la documentación que se acompaña, para que se proceda a la liquidación y pago de lo adeudado.",
+      "Sin otro particular, saludo a Ud. atentamente."
+    ],
+    "firma": ["{{nombre}} {{apellido}}", "DNI {{dni}}"],
+    "posFirma": [
+      { "texto": "**Se adjunta:** Formulario 518 firmado; acta de toma de posesión (fotocopia autenticada); acta de reconversión o de cese, si corresponde (fotocopia autenticada); boleta de sueldo.", "estilo": "plano" }
+    ]
+  }
+}

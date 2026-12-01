@@ -1,15 +1,17 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useLeyes } from '../hooks/useLeyes.js';
 import { useTitle } from '../hooks/useTitle.js';
 import LeyCard from '../components/leyes/LeyCard.jsx';
 import LeyesFiltros from '../components/leyes/LeyesFiltros.jsx';
 import Icon from '../components/ui/Icon.jsx';
+import Paginador from '../components/ui/Paginador.jsx';
 import { CardSkeleton, EmptyState, ErrorBox } from '../components/ui/Estados.jsx';
-import { ORDENES } from '../lib/format.js';
+import { ORDENES, seccionPorTipo } from '../lib/format.js';
 
 export default function Leyes() {
-  useTitle('Leyes docentes');
   const L = useLeyes();
+  const seccion = seccionPorTipo(L.filtros.tipo);
+  useTitle(seccion?.titulo ?? 'Normativa docente');
   const [panelAbierto, setPanelAbierto] = useState(false);
 
   // Texto del buscador: se escribe local y se pasa a la URL con un pequeño retraso.
@@ -23,6 +25,16 @@ export default function Leyes() {
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [texto]);
+
+  // Al cambiar de página, volver arriba para empezar a leer desde la primera norma.
+  const primerRender = useRef(true);
+  useEffect(() => {
+    if (primerRender.current) {
+      primerRender.current = false;
+      return;
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [L.pagina]);
 
   // Bloquea el scroll del fondo con el panel de filtros abierto (celular)
   useEffect(() => {
@@ -43,8 +55,10 @@ export default function Leyes() {
   return (
     <div className="container-page py-8 sm:py-12">
       <header className="mb-6">
-        <h1 className="text-3xl font-bold sm:text-4xl">Leyes docentes</h1>
-        <p className="mt-2 text-ink/70">Normativa vigente de la Provincia de Tucumán y de Nación.</p>
+        <h1 className="text-3xl font-bold sm:text-4xl">{seccion?.titulo ?? 'Normativa docente'}</h1>
+        <p className="mt-2 text-ink/70">
+          {seccion ? `${seccion.descripcion}. ` : ''}Del Digesto del Sistema Educativo de Tucumán.
+        </p>
       </header>
 
       {/* Buscador + orden */}
@@ -123,6 +137,8 @@ export default function Leyes() {
                 {L.resultados.length === L.total
                   ? `${L.total} ${L.total === 1 ? 'norma' : 'normas'}`
                   : `${L.resultados.length} de ${L.total} normas`}
+                {L.totalPaginas > 1 &&
+                  ` · mostrando ${L.desde + 1}–${L.desde + L.visibles.length}`}
               </p>
               {L.resultados.length === 0 ? (
                 <EmptyState
@@ -136,18 +152,21 @@ export default function Leyes() {
                         L.limpiarTodo();
                       }}
                     >
-                      Ver todas las leyes
+                      Ver toda la normativa
                     </button>
                   }
                 >
                   Probá con otras palabras o sacá algún filtro.
                 </EmptyState>
               ) : (
-                <div className="grid gap-5 md:grid-cols-2">
-                  {L.resultados.map((ley) => (
-                    <LeyCard key={ley.id} ley={ley} />
-                  ))}
-                </div>
+                <>
+                  <div className="grid gap-5 md:grid-cols-2">
+                    {L.visibles.map((ley) => (
+                      <LeyCard key={ley.id} ley={ley} />
+                    ))}
+                  </div>
+                  <Paginador pagina={L.pagina} total={L.totalPaginas} onChange={L.irAPagina} />
+                </>
               )}
             </>
           )}

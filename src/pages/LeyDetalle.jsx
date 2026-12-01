@@ -6,7 +6,7 @@ import Icon from '../components/ui/Icon.jsx';
 import Badge from '../components/ui/Badge.jsx';
 import LeyBadges from '../components/leyes/LeyBadges.jsx';
 import PdfViewer from '../components/leyes/PdfViewer.jsx';
-import { jurisdiccionLabel, nombreNorma, tipoLabel } from '../lib/format.js';
+import { fechaLarga, jurisdiccionLabel, nombreNorma, tipoLabel } from '../lib/format.js';
 import NotFound from './NotFound.jsx';
 
 function Dato({ label, children }) {
@@ -34,7 +34,7 @@ export default function LeyDetalle() {
 
   return (
     <div className="container-page py-8 sm:py-12">
-      <Link to="/leyes" className="mb-6 inline-flex items-center gap-2 font-medium text-ink/70 hover:text-ink">
+      <Link to="/leyes" className="mb-6 hidden items-center md:inline-flex gap-2 font-medium text-ink/70 hover:text-ink">
         <Icon name="arrowLeft" className="h-5 w-5" /> Volver a leyes
       </Link>
 
@@ -62,7 +62,12 @@ export default function LeyDetalle() {
               <Dato label="Tipo">{tipoLabel(ley.tipo)}</Dato>
               <Dato label="Número">{ley.numero}</Dato>
               <Dato label="Jurisdicción">{jurisdiccionLabel(ley.jurisdiccion)}</Dato>
-              <Dato label="Año">{ley.anio}</Dato>
+              <Dato label={ley.fecha ? 'Fecha' : 'Año'}>{ley.fecha ? fechaLarga(ley.fecha) : ley.anio}</Dato>
+              {ley.digesto_paginas && (
+                <div className="col-span-2">
+                  <Dato label="Digesto 2015">Págs. {ley.digesto_paginas}</Dato>
+                </div>
+              )}
               <div className="col-span-2">
                 <Dato label="Niveles">{ley.niveles.map((n) => n.nombre).join(', ') || '—'}</Dato>
               </div>

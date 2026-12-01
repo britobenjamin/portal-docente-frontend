@@ -1,0 +1,57 @@
+{
+  "slug": "declaracion-jurada-familiar-enfermo",
+  "orden": 9,
+  "layout": "ddjj-familiar",
+  "titulo": "Declaración jurada para licencia por familiar enfermo",
+  "descripcion": "DDJJ de tu núcleo familiar (padres, cónyuge, hijos/as y hermanos/as) que pide la Dirección de Personal para otorgar licencias por familiar enfermo. Se imprime, se firma y se presenta.",
+  "etiquetas": ["declaracion jurada", "ddjj", "familiar enfermo", "licencia", "grupo familiar", "direccion de personal"],
+  "aviso": "El recuadro \"Recepción\" queda en blanco: lo firma y sella la Dirección de Personal.",
+  "campos": [
+    { "nombre": "apellido", "label": "Apellido", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Datos del agente" },
+    { "nombre": "nombre", "label": "Nombres", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Datos del agente" },
+    { "nombre": "cuil", "label": "CUIL", "tipo": "text", "obligatorio": true, "validacion": "cuil", "inputMode": "numeric", "placeholder": "27-12345678-9", "misDatos": "cuil", "grupo": "Datos del agente" },
+    { "nombre": "email", "label": "E-mail", "tipo": "text", "validacion": "email", "inputMode": "email", "misDatos": "email", "grupo": "Datos del agente" },
+    { "nombre": "telefono", "label": "Teléfono", "tipo": "text", "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "Datos del agente" },
+    { "nombre": "cargo", "label": "Cargo que desempeña", "tipo": "text", "obligatorio": true, "misDatos": "cargo", "placeholder": "Ej: Maestra de grado", "grupo": "Datos del agente" },
+    { "nombre": "establecimiento", "label": "Establecimiento / Organismo", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "placeholder": "Ej: Escuela N° 123 \"Gral. Belgrano\"", "grupo": "Datos del agente" },
+
+    { "nombre": "calle", "label": "Calle", "tipo": "text", "obligatorio": true, "misDatos": "domicilio", "grupo": "Datos de domicilio" },
+    { "nombre": "numero", "label": "Número", "tipo": "text", "inputMode": "numeric", "grupo": "Datos de domicilio" },
+    { "nombre": "piso", "label": "Piso", "tipo": "text", "grupo": "Datos de domicilio" },
+    { "nombre": "depto", "label": "Depto.", "tipo": "text", "grupo": "Datos de domicilio" },
+    { "nombre": "manzana", "label": "Manzana", "tipo": "text", "grupo": "Datos de domicilio" },
+    { "nombre": "casa", "label": "Casa", "tipo": "text", "grupo": "Datos de domicilio" },
+    { "nombre": "localidad", "label": "Localidad", "tipo": "text", "obligatorio": true, "misDatos": "localidad", "grupo": "Datos de domicilio" },
+    {
+      "nombre": "departamento",
+      "label": "Departamento",
+      "tipo": "select",
+      "obligatorio": true,
+      "opciones": ["Burruyacú", "Capital", "Chicligasta", "Cruz Alta", "Famaillá", "Graneros", "Juan Bautista Alberdi", "La Cocha", "Leales", "Lules", "Monteros", "Río Chico", "Simoca", "Tafí del Valle", "Tafí Viejo", "Trancas", "Yerba Buena"],
+      "grupo": "Datos de domicilio"
+    },
+    { "nombre": "codigo_postal", "label": "Cód. Postal", "tipo": "text", "inputMode": "numeric", "grupo": "Datos de domicilio" },
+
+    {
+      "nombre": "familiares",
+      "label": "Familiar",
+      "tipo": "lista",
+      "obligatorio": true,
+      "min": 1,
+      "max": 12,
+      "grupo": "Datos de familiares",
+      "ayuda": "Núcleo familiar: padres, madres, cónyuge, hijos/as y hermanos/as.",
+      "textoAgregar": "Agregar otro familiar",
+      "subcampos": [
+        { "nombre": "apellido_nombre", "label": "Apellido y nombre", "tipo": "text", "obligatorio": true },
+        { "nombre": "dni", "label": "DNI", "tipo": "text", "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos" },
+        { "nombre": "edad", "label": "Edad", "tipo": "number" },
+        { "nombre": "parentesco", "label": "Parentesco", "tipo": "select", "obligatorio": true, "opciones": ["Madre", "Padre", "Cónyuge", "Hijo/a", "Hermano/a", "Otro"] },
+        { "nombre": "domicilio", "label": "Domicilio", "tipo": "text", "placeholder": "Si vive con vos, podés dejarlo vacío" }
+      ]
+    },
+
+    { "nombre": "fecha", "label": "Fecha", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Declaración" },
+    { "nombre": "acepto", "label": "Declaro bajo juramento, a los efectos de las licencias en caso de Familiar Enfermo, que los datos consignados son correctos al momento de la declaración", "tipo": "checkbox", "obligatorio": true, "grupo": "Declaración" }
+  ]
+}

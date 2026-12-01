@@ -1,0 +1,35 @@
+{
+  "slug": "solicitud-incumbencias",
+  "orden": 16,
+  "titulo": "Solicitud de información por incumbencias",
+  "descripcion": "Nota a la Junta de Clasificación para que te informe las incumbencias de una asignatura en relación con tu título docente.",
+  "etiquetas": ["incumbencias", "asignatura", "titulo docente", "junta de clasificacion", "materia"],
+  "aviso": "Adjuntá fotocopia del título docente.",
+  "campos": [
+    { "nombre": "lugar", "label": "Lugar", "tipo": "text", "obligatorio": true, "default": "San Miguel de Tucumán", "grupo": "Encabezado" },
+    { "nombre": "fecha_nota", "label": "Fecha de la nota", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Encabezado" },
+    { "nombre": "presidenta", "label": "Presidente/a de la Junta de Clasificación", "tipo": "text", "default": "Sandra Alas", "ayuda": "Cambialo si la Junta tiene otra autoridad.", "grupo": "Encabezado" },
+
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+    { "nombre": "email", "label": "Correo electrónico", "tipo": "text", "obligatorio": true, "validacion": "email", "inputMode": "email", "misDatos": "email", "grupo": "Tus datos" },
+    { "nombre": "telefono", "label": "Teléfono de contacto", "tipo": "text", "obligatorio": true, "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "Tus datos" },
+    { "nombre": "legajo", "label": "Legajo", "tipo": "text", "misDatos": "legajo", "grupo": "Tus datos" },
+    { "nombre": "domicilio", "label": "Domicilio (calle y número)", "tipo": "text", "obligatorio": true, "misDatos": "domicilio", "grupo": "Tus datos" },
+    { "nombre": "localidad", "label": "Localidad", "tipo": "text", "obligatorio": true, "misDatos": "localidad", "grupo": "Tus datos" },
+
+    { "nombre": "asignatura", "label": "Asignatura", "tipo": "text", "obligatorio": true, "placeholder": "Ej: Historia", "grupo": "Consulta" }
+  ],
+  "plantilla": {
+    "lugarFecha": "{{lugar}}, {{fecha_nota|larga}}",
+    "destinatario": ["A la Sra. Presidenta de la Junta de Clasificación", "{{presidenta}}", "S / D"],
+    "parrafos": [
+      { "texto": "**Asunto:** Solicitud de incumbencias de asignatura", "estilo": "plano" },
+      "Quien suscribe, {{apellido}}, {{nombre}}, DNI N.º {{dni}}, correo electrónico {{email}}, teléfono de contacto {{telefono}}, legajo N.º {{legajo}} y domicilio en {{domicilio}}, {{localidad}}, se dirige a usted respetuosamente a fin de solicitar que tenga a bien informar las incumbencias correspondientes a la asignatura {{asignatura}}, en relación con mi título docente.",
+      "Sin otro particular, y agradeciendo desde ya su atención y colaboración, saludo a usted muy atentamente."
+    ],
+    "firma": ["{{nombre}} {{apellido}}", "DNI {{dni}}"],
+    "posFirma": [{ "texto": "**Documentación adjunta:** Fotocopia del título docente.", "estilo": "plano" }]
+  }
+}

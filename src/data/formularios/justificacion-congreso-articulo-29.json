@@ -1,0 +1,31 @@
+{
+  "slug": "justificacion-congreso-articulo-29",
+  "orden": 3,
+  "titulo": "Justificación por congreso — Art. 29",
+  "descripcion": "Nota a la dirección para justificar la inasistencia por participar en un congreso (Artículo 29). Después se adjunta la constancia de participación.",
+  "etiquetas": ["congreso", "jornada", "capacitacion", "inasistencia", "articulo 29", "justificacion"],
+  "aviso": "Recordá adjuntar la constancia o certificado de participación en el congreso.",
+  "campos": [
+    { "nombre": "lugar", "label": "Lugar", "tipo": "text", "obligatorio": true, "default": "San Miguel de Tucumán", "grupo": "Encabezado" },
+    { "nombre": "fecha_nota", "label": "Fecha de la nota", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Encabezado" },
+    { "nombre": "escuela", "label": "Escuela", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Encabezado" },
+
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+
+    { "nombre": "dias", "label": "Días de la inasistencia", "tipo": "text", "obligatorio": true, "placeholder": "Ej: 20 y 21 de octubre", "grupo": "Congreso" },
+    { "nombre": "congreso", "label": "Nombre del congreso", "tipo": "text", "placeholder": "Ej: Congreso Provincial de Educación 2026", "grupo": "Congreso" }
+  ],
+  "plantilla": {
+    "lugarFecha": "{{lugar}}, {{fecha_nota|larga}}",
+    "destinatario": ["A la Dirección de la Escuela {{escuela}}", "S / D"],
+    "parrafos": [
+      "Me dirijo a usted a fin de solicitar que se justifique mi inasistencia a la escuela los días {{dias}} del corriente año, en el marco de lo establecido por el Artículo 29, debido a mi participación en un Congreso.",
+      { "texto": "El congreso en el que participé es: {{congreso}}.", "si": "congreso" },
+      "La presente solicitud tiene como finalidad dejar debidamente acreditado el motivo de mi ausencia, para lo cual adjuntaré la documentación correspondiente que certifique mi participación en dicho evento.",
+      "Sin otro particular, saludo a usted atentamente."
+    ],
+    "firma": ["{{nombre}} {{apellido}}", "DNI {{dni}}"]
+  }
+}

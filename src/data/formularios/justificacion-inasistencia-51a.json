@@ -1,0 +1,37 @@
+{
+  "slug": "justificacion-inasistencia-51a",
+  "orden": 2,
+  "titulo": "Justificación de inasistencia — Art. 51 \"A\"",
+  "descripcion": "Nota para justificar una inasistencia por fenómenos meteorológicos o casos de fuerza mayor que impidieron llegar a la escuela (Régimen de Licencias, artículo 51 \"A\").",
+  "etiquetas": ["inasistencia", "falta", "fuerza mayor", "lluvia", "tormenta", "fenomenos meteorologicos", "51 A", "justificacion"],
+  "campos": [
+    { "nombre": "lugar", "label": "Lugar", "tipo": "text", "obligatorio": true, "default": "San Miguel de Tucumán", "grupo": "Encabezado" },
+    { "nombre": "fecha_nota", "label": "Fecha de la nota", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Encabezado" },
+    { "nombre": "destinatario", "label": "Dirigida a", "tipo": "select", "obligatorio": true, "opciones": ["A la Sra. Directora", "Al Sr. Director"], "default": "A la Sra. Directora", "grupo": "Encabezado" },
+    { "nombre": "escuela", "label": "Escuela / Institución", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Encabezado" },
+
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+    { "nombre": "cuil", "label": "CUIL", "tipo": "text", "validacion": "cuil", "inputMode": "numeric", "placeholder": "27-12345678-9", "misDatos": "cuil", "grupo": "Tus datos" },
+    { "nombre": "telefono", "label": "Teléfono", "tipo": "text", "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "Tus datos" },
+    { "nombre": "email", "label": "Correo", "tipo": "text", "validacion": "email", "inputMode": "email", "misDatos": "email", "grupo": "Tus datos" },
+
+    { "nombre": "fecha_inasistencia", "label": "Día de la inasistencia", "tipo": "date", "obligatorio": true, "grupo": "Inasistencia" },
+    { "nombre": "turno", "label": "Turno/s", "tipo": "text", "obligatorio": true, "placeholder": "Ej: mañana", "grupo": "Inasistencia" },
+    { "nombre": "cargo", "label": "Cargo / horas cátedra", "tipo": "text", "obligatorio": true, "misDatos": "cargo", "placeholder": "Ej: Maestra de grado / 6 hs de Matemática", "grupo": "Inasistencia" },
+    { "nombre": "motivo", "label": "Motivo / detalle de lo sucedido", "tipo": "textarea", "obligatorio": true, "placeholder": "Ej: Por la crecida del río quedó cortado el camino de acceso a la escuela.", "grupo": "Inasistencia" }
+  ],
+  "plantilla": {
+    "lugarFecha": "{{lugar}}, {{fecha_nota|larga}}",
+    "destinatario": ["{{destinatario}}", "de la Escuela / Institución: {{escuela}}", "S. / D.:"],
+    "titulo": "NOTA DE JUSTIFICACIÓN DE INASISTENCIA – ART. 51 A",
+    "parrafos": [
+      "Me dirijo a Usted a fin de solicitar que se justifique mi inasistencia correspondiente al día {{fecha_inasistencia}}, en el/los turno/s {{turno}}, en el cargo / horas cátedra de {{cargo}}, en virtud de lo establecido en el Art. 51 A del Régimen de Licencias, por fenómenos meteorológicos y casos de fuerza mayor, que impidieron mi asistencia y/o traslado a la Institución.",
+      { "texto": "**Motivo / detalle de lo sucedido:** {{motivo}}", "estilo": "plano" },
+      "Sin otro particular, solicito se dé curso a la presente justificación.",
+      "Saludo a Usted atentamente."
+    ],
+    "firma": ["{{apellido}}, {{nombre}}", "D.N.I. N° {{dni}} — CUIL {{cuil}}", "{{telefono}} / {{email}}"]
+  }
+}

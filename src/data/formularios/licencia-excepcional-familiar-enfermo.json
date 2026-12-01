@@ -1,0 +1,66 @@
+{
+  "slug": "licencia-excepcional-familiar-enfermo",
+  "orden": 5,
+  "titulo": "Licencia excepcional por atención de familiar enfermo",
+  "descripcion": "Nota para pedir licencia paga por atención de familiar enfermo más allá del tope anual (hasta el alta médica o el fin del tratamiento), invocando la Ley 26.485, la OC-31/25 de la Corte IDH y tu condición de cuidadora única.",
+  "etiquetas": ["licencia", "familiar enfermo", "cuidado", "cuidadora", "ley 26485", "oc-31/25", "excepcional", "decreto 505/14"],
+  "aviso": "Este modelo invoca la Ley 26.485 de protección integral de las mujeres y está redactado para docentes mujeres que son la única cuidadora del familiar. Adjuntá la documentación médica del familiar y la Declaración Jurada de familiares.",
+  "campos": [
+    { "nombre": "escuela", "label": "Escuela", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Destinatario" },
+
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "nacionalidad", "label": "Nacionalidad", "tipo": "text", "obligatorio": true, "default": "argentina", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+    { "nombre": "domicilio", "label": "Domicilio real (calle y número)", "tipo": "text", "obligatorio": true, "misDatos": "domicilio", "grupo": "Tus datos" },
+    { "nombre": "localidad", "label": "Ciudad", "tipo": "text", "obligatorio": true, "misDatos": "localidad", "default": "San Miguel de Tucumán", "grupo": "Tus datos" },
+    { "nombre": "telefono", "label": "Celular / WhatsApp", "tipo": "text", "obligatorio": true, "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "Tus datos" },
+
+    { "nombre": "parentesco", "label": "Parentesco", "tipo": "select", "obligatorio": true, "opciones": ["esposo", "esposa", "hijo", "hija", "padre", "madre", "hermano", "hermana"], "default": "esposo", "ayuda": "Se usa en la nota como \"mi esposo\", \"mi hija\", etc.", "grupo": "Familiar enfermo" },
+    { "nombre": "familiar_nombre", "label": "Nombre y apellido del familiar", "tipo": "text", "obligatorio": true, "grupo": "Familiar enfermo" },
+    { "nombre": "familiar_dni", "label": "DNI del familiar", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "grupo": "Familiar enfermo" },
+    { "nombre": "enfermedad", "label": "Enfermedad y gravedad del cuadro", "tipo": "textarea", "obligatorio": true, "placeholder": "Ej: un accidente cerebrovascular con secuelas motoras graves", "grupo": "Familiar enfermo" },
+    { "nombre": "fecha_nota", "label": "Fecha de la nota", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Familiar enfermo" }
+  ],
+  "plantilla": {
+    "compacta": true,
+    "lugarFecha": "San Miguel de Tucumán, {{fecha_nota|larga}}",
+    "destinatario": ["AL/A LA SEÑOR/A DIRECTOR/A DE LA ESCUELA {{escuela}}", "Y POR SU INTERMEDIO A LA DIRECCIÓN GENERAL DE PERSONAL DEL MINISTERIO DE EDUCACIÓN DE TUCUMÁN", "S / D"],
+    "titulo": "SOLICITA LICENCIA EXCEPCIONAL POR ATENCIÓN DE FAMILIAR ENFERMO HASTA EL ALTA MÉDICA O FINALIZACIÓN DE TRATAMIENTO. INVOCA LEY 26.485 - PRINCIPIO DE CONVENCIONALIDAD, AMPARO INTERAMERICANO (OC-31/25) Y CONDICIÓN DE CUIDADORA ÚNICA.",
+    "parrafos": [
+      { "texto": "**Objeto:** Solicita Otorgamiento Ampliado de Licencia Paga por Razones Humanitarias y de Fuerza Mayor.", "estilo": "plano" },
+      { "texto": "De mi mayor consideración:", "estilo": "plano" },
+      "{{nombre}} {{apellido}}, {{nacionalidad}}, mayor de edad, DNI Nº {{dni}}, con domicilio real en {{domicilio}}, de la ciudad de {{localidad}}, celular y WhatsApp Nº {{telefono}}, tiene el agrado de dirigirse a Usted, en mi carácter de personal docente dependiente de este Ministerio, a los fines de solicitar formalmente el otorgamiento y/o prórroga excepcional de la Licencia por Atención de Familiar Enfermo con goce íntegro de haberes por todo el tiempo que demande la curación o la finalización del tratamiento médico de mi {{parentesco}}, {{familiar_nombre}}, DNI N° {{familiar_dni}}, superando el tope ordinario anual previsto en la reglamentación local (Decreto Nº 505/14 y modif. Decreto Nº 3147/1-13).",
+      "La presente solicitud se funda en una situación de extrema necesidad, fuerza mayor y razones humanitarias, configurada por los siguientes presupuestos de hecho y de derecho:",
+
+      { "texto": "1. Acreditación del Estado de Salud y Condición de Única Cuidadora:", "estilo": "titulo" },
+      "Conforme surge de la documentación médica adjunta y de la Declaración Jurada, mi {{parentesco}} padece {{enfermedad}}, requiriendo de manera ineludible e impostergable asistencia permanente para sus necesidades básicas y cuidado continuo. Asimismo, dejo constancia bajo juramento de que soy la única persona que integra el núcleo familiar con capacidad de brindar el cuidado requerido, no existiendo otros familiares directos que puedan relevarme en esta tarea vital. Una limitación estricta de días me obligaría a escoger entre el desamparo absoluto de la salud de mi {{parentesco}} o la pérdida de mi sustento alimentario.",
+      "Este padecimiento psicológico que vengo sufriendo por la enfermedad de mi {{parentesco}} y la imposibilidad que fija el ordenamiento jurídico interno en cuanto al escaso otorgamiento de licencia para el cuidado de familiar enfermo constituye una clara violación a la Protección Integral de la Mujer y el Derecho al Cuidado de un Familiar Enfermo.",
+      "La presente solicitud excede el límite ordinario de los 10 días anuales debido a la extrema vulnerabilidad de la situación. La misma se fundamenta de manera concurrente en las siguientes normativas jerárquicas:",
+
+      { "texto": "1. Ley Nacional Nº 26.485 (Protección Integral a las Mujeres):", "estilo": "titulo" },
+      "En concordancia con los compromisos internacionales del Estado (Convención de Belém do Pará), esta ley garantiza el derecho a una vida libre de violencias y el acceso integral a medidas de protección y asistencia. Las secuelas, el proceso de estabilización psicofísica y el tratamiento derivado de la situación de violencia sufrida exigen mi presencia y cuidado directo y continuo, configurando una situación que el Estado debe amparar de forma prioritaria, evitando la desprotección de la víctima y la afectación de mis derechos laborales.",
+      { "texto": "ARTÍCULO 3º — Derechos Protegidos. Esta ley garantiza todos los derechos reconocidos por la Convención para la Eliminación de todas las Formas de Discriminación contra la Mujer, la Convención Interamericana para Prevenir, Sancionar y Erradicar la Violencia contra la Mujer, la Convención sobre los Derechos de los Niños y la Ley 26.061 de Protección Integral de los derechos de las Niñas, Niños y Adolescentes y, en especial, los referidos a: c) La integridad física, psicológica, sexual, económica o patrimonial;", "estilo": "cita" },
+      { "texto": "ARTÍCULO 4º — Definición. Se entiende por violencia contra las mujeres toda conducta, acción u omisión, que de manera directa o indirecta, tanto en el ámbito público como en el privado, basada en una relación desigual de poder, afecte su vida, libertad, dignidad, integridad física, psicológica, sexual, económica o patrimonial, como así también su seguridad personal. Quedan comprendidas las perpetradas desde el Estado o por sus agentes.", "estilo": "cita" },
+      { "texto": "ARTÍCULO 5º — Tipos. Quedan especialmente comprendidos en la definición del artículo precedente, los siguientes tipos de violencia contra la mujer: 2.- Psicológica: La que causa daño emocional y disminución de la autoestima o perjudica y perturba el pleno desarrollo personal o que busca degradar o controlar sus acciones, comportamientos, creencias y decisiones, mediante amenaza, acoso, hostigamiento, restricción, humillación, deshonra, descrédito, manipulación aislamiento. Incluye también la culpabilización, vigilancia constante, exigencia de obediencia sumisión, coerción verbal, persecución, insulto, indiferencia, abandono, celos excesivos, chantaje, ridiculización, explotación y limitación del derecho de circulación o cualquier otro medio que cause perjuicio a su salud psicológica y a la autodeterminación. 4.- Económica y patrimonial: La que se dirige a ocasionar un menoscabo en los recursos económicos o patrimoniales de la mujer, a través de: c) La limitación de los recursos económicos destinados a satisfacer sus necesidades o privación de los medios indispensables para vivir una vida digna;", "estilo": "cita" },
+      { "texto": "ARTÍCULO 6º — Modalidades. A los efectos de esta ley se entiende por modalidades las formas en que se manifiestan los distintos tipos de violencia contra las mujeres en los diferentes ámbitos, quedando especialmente comprendidas las siguientes: b) Violencia institucional contra las mujeres: aquella realizada por las/los funcionarias/os, profesionales, personal y agentes pertenecientes a cualquier órgano, ente o institución pública, que tenga como fin retardar, obstaculizar o impedir que las mujeres tengan acceso a las políticas públicas y ejerzan los derechos previstos en esta ley. Quedan comprendidas, además, las que se ejercen en los partidos políticos, sindicatos, organizaciones empresariales, deportivas y de la sociedad civil;", "estilo": "cita" },
+
+      { "texto": "2. Fundamento Convencional y Constitucional (Opinión Consultiva OC-31/25 de la Corte IDH):", "estilo": "titulo" },
+      "**El Derecho al Cuidado como Derecho Humano:** Conforme a la jurisprudencia y los tratados internacionales con jerarquía constitucional (Art. 75 inc. 22 CN), el derecho al cuidado es un derecho fundamental. El Estado debe garantizar las condiciones para que las trabajadoras con responsabilidades familiares directas no se vean obligadas a desatender la salud de quienes dependen de ellas, promoviendo la corresponsabilidad y la protección de la salud familiar.",
+      "Hago expresa invocación de la Opinión Consultiva OC-31/25 de la Corte Interamericana de Derechos Humanos, la cual fija con carácter vinculante para la República Argentina y la Provincia de Tucumán que el Cuidado es un Derecho Humano Autónomo. La Corte IDH determinó expresamente que:",
+      { "texto": "• **Dimensión de recibir cuidados:** Las personas que atraviesan una enfermedad son titulares de un derecho exigible a ser cuidadas, dependiendo de ello su existencia y dignidad humana.", "estilo": "item" },
+      { "texto": "• **Dimensión de brindar cuidados:** El Estado debe garantizar que quien cuida no lo haga a costa de sus ingresos, su salud o su protección laboral. El agotamiento o la desprotección económica de las personas cuidadoras constituye una vulneración directa a los derechos humanos.", "estilo": "item" },
+      "Por imperio del Artículo 75 inciso 22 de la Constitución Nacional, el Tratado de San José de Costa Rica y las interpretaciones de la Corte IDH poseen jerarquía superior a las leyes locales. Las autoridades administrativas locales tienen la obligación jurídica de ejercer el control de convencionalidad, lo que implica desplazar cualquier tope reglamentario interno (como el límite de 10 días del régimen local) toda vez que su aplicación literal frustre o violente el derecho humano al cuidado y a la vida de un ciudadano.",
+
+      { "texto": "3. El Principio de Razonabilidad y Progresividad:", "estilo": "titulo" },
+      "Un límite temporal de 10 días está pensado para patologías agudas y de breve evolución. Pretender aplicar dicho tope ante una patología grave y de largo tratamiento, cuando se ha demostrado la inexistencia de otros cuidadores alternativos, deviene en un acto de arbitrariedad manifiesta que desprotege la salud de un tercero indefenso y discrimina indirectamente a la mujer trabajadora, sobre quien recae históricamente la carga de los cuidados.",
+
+      "Por todo lo expuesto, solicito de esta autoridad:",
+      { "texto": "1. Tenga por formulada la solicitud de licencia ampliada y por acreditado el cuadro médico mediante las certificaciones acompañadas.", "estilo": "item" },
+      { "texto": "2. Tenga por acreditada mi condición de cuidadora única e insustituible de mi {{parentesco}}.", "estilo": "item" },
+      { "texto": "3. Disponga la flexibilización del tope reglamentario en virtud de los estándares fijados por la ley 26.485 y Corte IDH en la OC-31/25, concediendo la licencia paga por todo el término que el estado de salud de mi {{parentesco}} lo requiera.", "estilo": "item" },
+      "A la espera de una resolución que tutele los derechos humanos en juego, saludo a Usted atentamente."
+    ],
+    "firma": ["{{nombre}} {{apellido}}", "DNI {{dni}}"]
+  }
+}

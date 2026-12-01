@@ -1,5 +1,5 @@
 import { useApi } from '../../hooks/useApi.js';
-import { JURISDICCIONES, TIPOS } from '../../lib/format.js';
+import { JURISDICCIONES, SECCIONES_NORMAS } from '../../lib/format.js';
 
 function Campo({ id, label, value, onChange, opciones, todos = 'Todos' }) {
   return (
@@ -37,7 +37,13 @@ export default function LeyesFiltros({ filtros, setParam, anios, filtrosActivos,
         onChange={(v) => setParam('jurisdiccion', v)}
         opciones={JURISDICCIONES}
       />
-      <Campo id="f-tipo" label="Tipo" value={filtros.tipo} onChange={(v) => setParam('tipo', v)} opciones={TIPOS} />
+      <Campo
+        id="f-tipo"
+        label="Tipo"
+        value={filtros.tipo}
+        onChange={(v) => setParam('tipo', v)}
+        opciones={SECCIONES_NORMAS.map((s) => ({ value: s.tipo, label: s.titulo }))}
+      />
       <Campo
         id="f-categoria"
         label="Categoría"

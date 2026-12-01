@@ -8,6 +8,10 @@
     "nombre": "Concursos"
   },
   {
+    "id": 9,
+    "nombre": "Convivencia y evaluación"
+  },
+  {
     "id": 5,
     "nombre": "Estatuto"
   },
@@ -20,7 +24,11 @@
     "nombre": "Licencias"
   },
   {
-    "id": 9,
+    "id": 10,
+    "nombre": "Organización escolar"
+  },
+  {
+    "id": 11,
     "nombre": "Otros"
   },
   {

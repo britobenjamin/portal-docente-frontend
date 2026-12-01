@@ -1,146 +1,27 @@
 [
   {
-    "id": 4,
-    "slug": "titularizacion-de-docentes-interinos",
+    "id": 1,
+    "slug": "ley-3470",
     "jurisdiccion": "provincial",
-    "tipo": "resolucion",
-    "numero": "3001/5",
-    "titulo": "[EJEMPLO] Titularización de Docentes Interinos",
-    "resumen": "Fija el procedimiento y los requisitos para la titularización de docentes interinos con antigüedad en el cargo.",
+    "tipo": "estatuto",
+    "acuerdo": false,
+    "numero": "3470",
+    "titulo": "Estatuto del Docente de Tucumán",
+    "resumen": "El Estatuto del Docente de Tucumán (texto consolidado por Ley 8.240). Establece los deberes, derechos, carrera, ingreso, ascensos, traslados, régimen disciplinario y estructura salarial de los docentes que dependen del Gobierno de la Provincia.",
     "palabras_clave": [
-      "titularizacion",
-      "interinos",
-      "antiguedad",
-      "cargo titular"
+      "estatuto docente",
+      "derechos",
+      "deberes",
+      "carrera docente",
+      "estabilidad",
+      "disciplina",
+      "8240"
     ],
-    "anio": 2022,
-    "pdf_url": "/demo/leyes/titularizacion-de-docentes-interinos-4d913be9.pdf",
-    "pdf_download_url": "/demo/leyes/titularizacion-de-docentes-interinos-4d913be9.pdf",
-    "pdf_thumb_url": null,
-    "estado": "vigente",
-    "derogada_por": null,
-    "categorias": [
-      {
-        "id": 6,
-        "nombre": "Titularizaciones"
-      }
-    ],
-    "niveles": [
-      {
-        "id": 1,
-        "nombre": "Inicial"
-      },
-      {
-        "id": 2,
-        "nombre": "Primario"
-      },
-      {
-        "id": 3,
-        "nombre": "Secundario"
-      }
-    ],
-    "creado_en": "2026-11-10T17:10:26.000Z",
-    "actualizado_en": "2026-11-10T17:10:26.000Z"
-  },
-  {
-    "id": 3,
-    "slug": "reglamento-de-juntas-de-clasificacion",
-    "jurisdiccion": "provincial",
-    "tipo": "decreto",
-    "numero": "2001/3",
-    "titulo": "[EJEMPLO] Reglamento de Juntas de Clasificación",
-    "resumen": "Reglamenta el funcionamiento de las Juntas de Clasificación, la valoración de antecedentes y la confección de listados de orden de mérito.",
-    "palabras_clave": [
-      "junta de clasificacion",
-      "puntaje",
-      "antecedentes",
-      "orden de merito",
-      "listados"
-    ],
-    "anio": 2015,
-    "pdf_url": "/demo/leyes/reglamento-de-juntas-de-clasificacion-c33097cc.pdf",
-    "pdf_download_url": "/demo/leyes/reglamento-de-juntas-de-clasificacion-c33097cc.pdf",
-    "pdf_thumb_url": null,
-    "estado": "vigente",
-    "derogada_por": null,
-    "categorias": [
-      {
-        "id": 7,
-        "nombre": "Calificaciones"
-      },
-      {
-        "id": 4,
-        "nombre": "Concursos"
-      }
-    ],
-    "niveles": [
-      {
-        "id": 2,
-        "nombre": "Primario"
-      },
-      {
-        "id": 3,
-        "nombre": "Secundario"
-      }
-    ],
-    "creado_en": "2026-11-10T17:10:26.000Z",
-    "actualizado_en": "2026-11-10T17:10:26.000Z"
-  },
-  {
-    "id": 2,
-    "slug": "regimen-de-licencias-docentes",
-    "jurisdiccion": "provincial",
-    "tipo": "ley",
-    "numero": "1002",
-    "titulo": "[EJEMPLO] Régimen de Licencias Docentes",
-    "resumen": "Establece las licencias ordinarias y extraordinarias: enfermedad, maternidad, paternidad, estudio, cuidado de familiar y actividad gremial.",
-    "palabras_clave": [
-      "licencia",
-      "enfermedad",
-      "maternidad",
-      "paternidad",
-      "estudio",
-      "familiar enfermo",
-      "art 40"
-    ],
-    "anio": 2010,
-    "pdf_url": "/demo/leyes/regimen-de-licencias-docentes-7a27d373.pdf",
-    "pdf_download_url": "/demo/leyes/regimen-de-licencias-docentes-7a27d373.pdf",
-    "pdf_thumb_url": null,
-    "estado": "vigente",
-    "derogada_por": null,
-    "categorias": [
-      {
-        "id": 1,
-        "nombre": "Licencias"
-      }
-    ],
-    "niveles": [
-      {
-        "id": 5,
-        "nombre": "Todos los niveles"
-      }
-    ],
-    "creado_en": "2026-11-10T17:10:26.000Z",
-    "actualizado_en": "2026-11-10T17:10:26.000Z"
-  },
-  {
-    "id": 6,
-    "slug": "ley-de-educacion-nacional",
-    "jurisdiccion": "nacional",
-    "tipo": "ley",
-    "numero": "90.001",
-    "titulo": "[EJEMPLO] Ley de Educación Nacional",
-    "resumen": "Regula el ejercicio del derecho de enseñar y aprender, la estructura del sistema educativo y los derechos y obligaciones de los docentes.",
-    "palabras_clave": [
-      "educacion nacional",
-      "sistema educativo",
-      "obligatoriedad",
-      "derechos docentes"
-    ],
-    "anio": 2006,
-    "pdf_url": "/demo/leyes/ley-de-educacion-nacional-0cfc0c62.pdf",
-    "pdf_download_url": "/demo/leyes/ley-de-educacion-nacional-0cfc0c62.pdf",
+    "anio": 1967,
+    "fecha": "1967-07-12",
+    "digesto_paginas": "23 a 48",
+    "pdf_url": "/digesto/ley-3470.pdf",
+    "pdf_download_url": "/digesto/ley-3470.pdf",
     "pdf_thumb_url": null,
     "estado": "vigente",
     "derogada_por": null,
@@ -150,8 +31,12 @@
         "nombre": "Estatuto"
       },
       {
-        "id": 9,
-        "nombre": "Otros"
+        "id": 4,
+        "nombre": "Concursos"
+      },
+      {
+        "id": 8,
+        "nombre": "Traslados"
       }
     ],
     "niveles": [
@@ -160,27 +45,29 @@
         "nombre": "Todos los niveles"
       }
     ],
-    "creado_en": "2026-11-10T17:10:26.000Z",
-    "actualizado_en": "2026-11-10T17:10:26.000Z"
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
   },
   {
-    "id": 7,
-    "slug": "fondo-nacional-de-incentivo-docente",
-    "jurisdiccion": "nacional",
+    "id": 2,
+    "slug": "ley-3780",
+    "jurisdiccion": "provincial",
     "tipo": "ley",
-    "numero": "90.002",
-    "titulo": "[EJEMPLO] Fondo Nacional de Incentivo Docente",
-    "resumen": "Crea un fondo para el mejoramiento de la remuneración de los docentes de todo el país.",
+    "acuerdo": false,
+    "numero": "3780",
+    "titulo": "Escalafón por antigüedad en la docencia compatible con el beneficio por desempeño de un cargo administrativo",
+    "resumen": "Establece que el escalafón por antigüedad en la docencia es compatible con el beneficio similar que corresponde por el desempeño de un cargo administrativo en la provincia.",
     "palabras_clave": [
-      "fonid",
-      "incentivo",
-      "salario",
-      "remuneracion",
-      "fondo"
+      "antigüedad",
+      "escalafón",
+      "cargo administrativo",
+      "compatibilidad"
     ],
-    "anio": 1998,
-    "pdf_url": "/demo/leyes/fondo-nacional-de-incentivo-docente-f8be2a6e.pdf",
-    "pdf_download_url": "/demo/leyes/fondo-nacional-de-incentivo-docente-f8be2a6e.pdf",
+    "anio": 1972,
+    "fecha": "1972-01-14",
+    "digesto_paginas": "49",
+    "pdf_url": "/digesto/ley-3780.pdf",
+    "pdf_download_url": "/digesto/ley-3780.pdf",
     "pdf_thumb_url": null,
     "estado": "vigente",
     "derogada_por": null,
@@ -196,27 +83,381 @@
         "nombre": "Todos los niveles"
       }
     ],
-    "creado_en": "2026-11-10T17:10:26.000Z",
-    "actualizado_en": "2026-11-10T17:10:26.000Z"
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
   },
   {
-    "id": 1,
-    "slug": "estatuto-del-docente-de-la-provincia",
+    "id": 3,
+    "slug": "ley-4537",
     "jurisdiccion": "provincial",
-    "tipo": "estatuto",
-    "numero": "1001",
-    "titulo": "[EJEMPLO] Estatuto del Docente de la Provincia",
-    "resumen": "Regula los derechos y deberes del personal docente, el ingreso a la carrera, la estabilidad, los ascensos, traslados y el régimen disciplinario.",
+    "tipo": "ley",
+    "acuerdo": false,
+    "numero": "4537",
+    "titulo": "Ley de Procedimiento Administrativo",
+    "resumen": "Ley de Procedimiento Administrativo de la Provincia: regula cómo deben tramitarse las actuaciones ante la Administración Pública provincial (centralizada y descentralizada). Se aplica de forma supletoria a los procedimientos especiales, como recursos, plazos y notificaciones.",
     "palabras_clave": [
-      "estatuto",
-      "derechos",
-      "deberes",
-      "carrera docente",
-      "estabilidad"
+      "procedimiento administrativo",
+      "recursos",
+      "expediente",
+      "plazos",
+      "notificaciones"
     ],
-    "anio": 1985,
-    "pdf_url": "/demo/leyes/estatuto-del-docente-de-la-provincia-fc1a5fe8.pdf",
-    "pdf_download_url": "/demo/leyes/estatuto-del-docente-de-la-provincia-fc1a5fe8.pdf",
+    "anio": 1976,
+    "fecha": "1976-09-03",
+    "digesto_paginas": "50 a 64",
+    "pdf_url": "/digesto/ley-4537.pdf",
+    "pdf_download_url": "/digesto/ley-4537.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 11,
+        "nombre": "Otros"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 4,
+    "slug": "ley-5473",
+    "jurisdiccion": "provincial",
+    "tipo": "ley",
+    "acuerdo": false,
+    "numero": "5473",
+    "titulo": "Estatuto del Empleado Público",
+    "resumen": "Estatuto del Empleado Público provincial: regula el régimen laboral del personal permanente y no permanente del Poder Ejecutivo de Tucumán. Se aplica a los docentes de forma supletoria en lo que su propio régimen no prevé.",
+    "palabras_clave": [
+      "empleado público",
+      "administración pública",
+      "régimen laboral",
+      "asignaciones familiares"
+    ],
+    "anio": 1983,
+    "fecha": "1983-03-25",
+    "digesto_paginas": "65 a 78",
+    "pdf_url": "/digesto/ley-5473.pdf",
+    "pdf_download_url": "/digesto/ley-5473.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 5,
+        "nombre": "Estatuto"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 5,
+    "slug": "ley-5806",
+    "jurisdiccion": "provincial",
+    "tipo": "ley",
+    "acuerdo": false,
+    "numero": "5806",
+    "titulo": "Régimen de licencias para agentes públicos con hijo o cónyuge discapacitado y asignación especial para su atención",
+    "resumen": "Régimen de licencias especiales y asignación para agentes públicos —incluidos los docentes— con hijo o cónyuge con discapacidad, para su atención y tratamiento. Está reglamentada por el Decreto 2622/14 (MGEyJ).",
+    "palabras_clave": [
+      "discapacidad",
+      "hijo discapacitado",
+      "cónyuge",
+      "licencia especial",
+      "asignación especial"
+    ],
+    "anio": 1986,
+    "fecha": "1986-11-28",
+    "digesto_paginas": "79 a 80",
+    "pdf_url": "/digesto/ley-5806.pdf",
+    "pdf_download_url": "/digesto/ley-5806.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 1,
+        "nombre": "Licencias"
+      },
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 6,
+    "slug": "ley-24049",
+    "jurisdiccion": "nacional",
+    "tipo": "ley",
+    "acuerdo": false,
+    "numero": "24049",
+    "titulo": "Transferencia a las provincias de los servicios educativos nacionales",
+    "resumen": "Ley nacional que facultó al Poder Ejecutivo Nacional a transferir a las provincias y a la Ciudad de Buenos Aires los servicios educativos que administraban el Ministerio de Cultura y Educación y el CONET, junto con las facultades sobre los establecimientos privados reconocidos.",
+    "palabras_clave": [
+      "transferencia",
+      "servicios educativos nacionales",
+      "CONET",
+      "escuelas nacionales"
+    ],
+    "anio": 1991,
+    "fecha": "1991-12-06",
+    "digesto_paginas": "81 a 87",
+    "pdf_url": "/digesto/ley-24049.pdf",
+    "pdf_download_url": "/digesto/ley-24049.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 11,
+        "nombre": "Otros"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 7,
+    "slug": "ley-6516",
+    "jurisdiccion": "provincial",
+    "tipo": "ley",
+    "acuerdo": false,
+    "numero": "6516",
+    "titulo": "Transferencia a la Provincia de Tucumán de los servicios educativos nacionales",
+    "resumen": "Aprueba el convenio firmado el 12 de noviembre de 1992 entre la Nación y Tucumán para transferir a la Provincia los servicios educativos nacionales ubicados en su territorio y las facultades sobre la gestión privada, conforme a la Ley Nacional 24.049.",
+    "palabras_clave": [
+      "transferencia",
+      "convenio",
+      "servicios educativos nacionales",
+      "24049"
+    ],
+    "anio": 1993,
+    "fecha": "1993-12-30",
+    "digesto_paginas": "88 a 96",
+    "pdf_url": "/digesto/ley-6516.pdf",
+    "pdf_download_url": "/digesto/ley-6516.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 11,
+        "nombre": "Otros"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 8,
+    "slug": "ley-8391",
+    "jurisdiccion": "provincial",
+    "tipo": "ley",
+    "acuerdo": false,
+    "numero": "8391",
+    "titulo": "Ley Provincial de Educación",
+    "resumen": "Ley de Educación de la Provincia de Tucumán: regula el derecho de enseñar y aprender, organiza el sistema educativo provincial y fija sus principios, niveles, modalidades, actores, gobierno y financiamiento.",
+    "palabras_clave": [
+      "ley de educación",
+      "sistema educativo",
+      "niveles",
+      "modalidades",
+      "obligatoriedad"
+    ],
+    "anio": 2010,
+    "fecha": "2010-12-16",
+    "digesto_paginas": "97 a 131",
+    "pdf_url": "/digesto/ley-8391.pdf",
+    "pdf_download_url": "/digesto/ley-8391.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 9,
+    "slug": "ley-7857",
+    "jurisdiccion": "provincial",
+    "tipo": "ley",
+    "acuerdo": false,
+    "numero": "7857",
+    "titulo": "Integración al sistema educativo provincial de niños y adolescentes con necesidades educativas especiales",
+    "resumen": "Garantiza los derechos a la integración, la información y la equiparación de oportunidades de las personas con necesidades educativas especiales en el sistema educativo de Tucumán.",
+    "palabras_clave": [
+      "integración escolar",
+      "necesidades educativas especiales",
+      "inclusión",
+      "discapacidad",
+      "educación especial"
+    ],
+    "anio": 2006,
+    "fecha": "2006-11-23",
+    "digesto_paginas": "132 a 133",
+    "pdf_url": "/digesto/ley-7857.pdf",
+    "pdf_download_url": "/digesto/ley-7857.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 10,
+    "slug": "decreto-558-14-sse",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "558/14 (SSE)",
+    "titulo": "Provisión del cargo de Director del Gabinete Pedagógico Interdisciplinario",
+    "resumen": "Reglamenta el concurso de títulos, antecedentes y oposición para cubrir los cargos de Director del Gabinete Psicopedagógico y de Estudios Sociales y de Director del Museo Pedagógico de Ciencias Naturales: requisitos, inscripción, jurado, etapas de evaluación y plazos.",
+    "palabras_clave": [
+      "gabinete psicopedagógico",
+      "GPI",
+      "director",
+      "concurso",
+      "museo pedagógico"
+    ],
+    "anio": 1968,
+    "fecha": "1968-03-12",
+    "digesto_paginas": "136 a 140",
+    "pdf_url": "/digesto/decreto-558-14-sse.pdf",
+    "pdf_download_url": "/digesto/decreto-558-14-sse.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 11,
+    "slug": "decreto-4092-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "4092/14 (SE)",
+    "titulo": "Reglamento orgánico del Centro de Documentación e Información Educativa Tucumán",
+    "resumen": "Reglamento orgánico del Centro de Documentación e Información Educativa de Tucumán: define sus funciones con alcance provincial, regional y nacional, su dependencia, su estructura interna y las atribuciones de su dirección y divisiones.",
+    "palabras_clave": [
+      "centro de documentación",
+      "información educativa",
+      "reglamento orgánico"
+    ],
+    "anio": 1969,
+    "fecha": "1969-10-06",
+    "digesto_paginas": "141 a 148",
+    "pdf_url": "/digesto/decreto-4092-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-4092-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 12,
+    "slug": "decreto-5161-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "5161/14 (SE)",
+    "titulo": "Reglamentación del ingreso a la docencia en titularidad",
+    "resumen": "Reglamento del Capítulo VII del Estatuto del Docente sobre el ingreso a la docencia como titular: convocatorias, inscripciones, recusaciones, valoración de títulos, padrones, exámenes de oposición, elección de vacantes, cambio de especialidad y acrecentamiento de horas.",
+    "palabras_clave": [
+      "ingreso a la docencia",
+      "titularidad",
+      "padrones",
+      "inscripción",
+      "vacantes",
+      "acrecentamiento"
+    ],
+    "anio": 1969,
+    "fecha": "1969-12-03",
+    "digesto_paginas": "149 a 158",
+    "pdf_url": "/digesto/decreto-5161-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-5161-14-se.pdf",
     "pdf_thumb_url": null,
     "estado": "vigente",
     "derogada_por": null,
@@ -226,8 +467,162 @@
         "nombre": "Concursos"
       },
       {
+        "id": 6,
+        "nombre": "Titularizaciones"
+      }
+    ],
+    "niveles": [
+      {
         "id": 5,
-        "nombre": "Estatuto"
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 13,
+    "slug": "decreto-5340-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "5340/14 (SE)",
+    "titulo": "Reglamentación de las permutas y traslados",
+    "resumen": "Reglamento del Capítulo XI del Estatuto del Docente: regula en 41 artículos los requisitos, plazos, valoración de antecedentes y procedimientos para las permutas, los traslados anuales y los convenios interjurisdiccionales del personal titular.",
+    "palabras_clave": [
+      "permutas",
+      "traslados",
+      "traslado anual",
+      "titulares"
+    ],
+    "anio": 1969,
+    "fecha": "1969-12-15",
+    "digesto_paginas": "159 a 166",
+    "pdf_url": "/digesto/decreto-5340-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-5340-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 8,
+        "nombre": "Traslados"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 14,
+    "slug": "decreto-1381-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "1381/14 (SE)",
+    "titulo": "Designaciones en escuelas cabeceras",
+    "resumen": "Reglamento del Capítulo VIII del Estatuto del Docente sobre nombramientos de titulares, interinos y suplentes. Organiza las designaciones por circuitos a través de escuelas cabeceras y fija plazos, responsabilidades y reglas de cobertura de vacantes y licencias.",
+    "palabras_clave": [
+      "escuelas cabeceras",
+      "interinatos",
+      "suplencias",
+      "nombramientos",
+      "designaciones"
+    ],
+    "anio": 1970,
+    "fecha": "1970-05-20",
+    "digesto_paginas": "167 a 170",
+    "pdf_url": "/digesto/decreto-1381-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-1381-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 15,
+    "slug": "decreto-4680-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "4680/14 (SE)",
+    "titulo": "Gabinete Pedagógico Interdisciplinario: calificación",
+    "resumen": "Reglamenta la calificación del personal del Gabinete Psicopedagógico y de Estudios Sociales (GPI): régimen de evaluación y calificación profesional de ese personal docente.",
+    "palabras_clave": [
+      "GPI",
+      "gabinete psicopedagógico",
+      "calificación",
+      "concepto"
+    ],
+    "anio": 1971,
+    "fecha": "1971-11-11",
+    "digesto_paginas": "171 a 176",
+    "pdf_url": "/digesto/decreto-4680-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-4680-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 16,
+    "slug": "decreto-5223-1-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "5223/1 (SE)",
+    "titulo": "Modifica los artículos 1, 2, 8, 10, 23 y 25 del Decreto 5161/14 (SE)",
+    "resumen": "Modifica los decretos reglamentarios 5161/14 y 5340/14 del Estatuto del Docente para unificar las fechas y plazos de los concursos de ingreso, traslados y permutas.",
+    "palabras_clave": [
+      "plazos",
+      "concursos de ingreso",
+      "traslados",
+      "permutas",
+      "5161"
+    ],
+    "anio": 1971,
+    "fecha": "1971-12-16",
+    "digesto_paginas": "177 a 179",
+    "pdf_url": "/digesto/decreto-5223-1-se.pdf",
+    "pdf_download_url": "/digesto/decreto-5223-1-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
       },
       {
         "id": 8,
@@ -240,7 +635,3197 @@
         "nombre": "Todos los niveles"
       }
     ],
-    "creado_en": "2026-11-10T17:10:26.000Z",
-    "actualizado_en": "2026-11-10T17:10:26.000Z"
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 17,
+    "slug": "decreto-662-1-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "662/1 (SE)",
+    "titulo": "Ingreso a la docencia en los niveles postprimario y secundario",
+    "resumen": "Normas complementarias para el ingreso a la docencia en los niveles secundario y postprimario: reglamentación concursal, jurados de oposición, grupos de vacantes y prioridad de acrecentamiento de horas.",
+    "palabras_clave": [
+      "ingreso a la docencia",
+      "secundario",
+      "postprimario",
+      "jurado",
+      "horas cátedra"
+    ],
+    "anio": 1973,
+    "fecha": "1973-03-15",
+    "digesto_paginas": "180 a 182",
+    "pdf_url": "/digesto/decreto-662-1-se.pdf",
+    "pdf_download_url": "/digesto/decreto-662-1-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      },
+      {
+        "id": 6,
+        "nombre": "Titularizaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 18,
+    "slug": "decreto-4274-1-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "4274/1 (SE)",
+    "titulo": "Modifica los artículos 1 y 2 del Decreto 5340/14 (SE)",
+    "resumen": "Modifica los artículos 1 y 2 del reglamento de permutas y traslados (Decreto 5340/14) para que la permuta, entendida como un derecho para resolver emergencias como un cambio de residencia o la integración familiar, no exija la antigüedad mínima en el último destino que se pide para los traslados.",
+    "palabras_clave": [
+      "permutas",
+      "traslados",
+      "antigüedad en el destino",
+      "5340"
+    ],
+    "anio": 1973,
+    "fecha": "1973-09-28",
+    "digesto_paginas": "183 a 184",
+    "pdf_url": "/digesto/decreto-4274-1-se.pdf",
+    "pdf_download_url": "/digesto/decreto-4274-1-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 8,
+        "nombre": "Traslados"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 19,
+    "slug": "decreto-418-1-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "418/1 (SE)",
+    "titulo": "Servicio de Asistencia Social Escolar (SASE)",
+    "resumen": "Dispone el traspaso y la nueva dependencia del Servicio de Asistencia Social Escolar (SASE), que pasa a integrarse orgánicamente al ámbito del Consejo de Educación.",
+    "palabras_clave": [
+      "SASE",
+      "asistencia social escolar",
+      "consejo de educación"
+    ],
+    "anio": 1974,
+    "fecha": "1974-02-08",
+    "digesto_paginas": "185",
+    "pdf_url": "/digesto/decreto-418-1-se.pdf",
+    "pdf_download_url": "/digesto/decreto-418-1-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 20,
+    "slug": "decreto-217-1-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "217/1 (SE)",
+    "titulo": "Reglamento del Instituto de Perfeccionamiento Docente",
+    "resumen": "Aprueba el estatuto y la reglamentación del Instituto de Perfeccionamiento Docente (IPD): su creación, estructura orgánico-funcional y el régimen de capacitación docente continua.",
+    "palabras_clave": [
+      "instituto de perfeccionamiento docente",
+      "IPD",
+      "capacitación",
+      "perfeccionamiento"
+    ],
+    "anio": 1975,
+    "fecha": "1975-01-23",
+    "digesto_paginas": "186 a 194",
+    "pdf_url": "/digesto/decreto-217-1-se.pdf",
+    "pdf_download_url": "/digesto/decreto-217-1-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 21,
+    "slug": "decreto-2589-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2589/5 (MEd)",
+    "titulo": "Modifica el Decreto 2925/5 (MEd)",
+    "resumen": "Modifica la escala de valoración de títulos (Decreto 2925/5) para la Educación Técnico Profesional: adecua titulaciones y requisitos para cubrir horas cátedra, cargos directivos y ascensos en la modalidad técnica.",
+    "palabras_clave": [
+      "escala de valoración",
+      "títulos",
+      "incumbencias",
+      "educación técnica",
+      "2925"
+    ],
+    "anio": 2014,
+    "fecha": "2014-09-04",
+    "digesto_paginas": "195 a 200",
+    "pdf_url": "/digesto/decreto-2589-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-2589-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 22,
+    "slug": "decreto-119-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "119/14 (SE)",
+    "titulo": "Reglamento de Escuelas Primarias de la Provincia",
+    "resumen": "Reglamento General de las Escuelas Primarias de la Provincia: régimen orgánico-funcional, estructura pedagógica, deberes del personal y gobierno de los establecimientos primarios.",
+    "palabras_clave": [
+      "reglamento escuelas primarias",
+      "directores",
+      "deberes",
+      "primaria"
+    ],
+    "anio": 1982,
+    "fecha": "1982-01-28",
+    "digesto_paginas": "201 a 242",
+    "pdf_url": "/digesto/decreto-119-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-119-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 23,
+    "slug": "decreto-646-1",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "646/1",
+    "titulo": "Reglamentario de la Ley 5473 (Estatuto del Empleado Público)",
+    "resumen": "Reglamenta el Estatuto del Empleado Público (Ley 5.473): ingreso y concursos, reemplazos y adscripciones, salario y adicionales, asignaciones familiares, calificación anual, vacaciones y licencias especiales, régimen disciplinario y legajo personal.",
+    "palabras_clave": [
+      "empleado público",
+      "5473",
+      "asignaciones familiares",
+      "adscripción",
+      "legajo"
+    ],
+    "anio": 1983,
+    "fecha": "1983-04-20",
+    "digesto_paginas": "243 a 263",
+    "pdf_url": "/digesto/decreto-646-1.pdf",
+    "pdf_download_url": "/digesto/decreto-646-1.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 5,
+        "nombre": "Estatuto"
+      },
+      {
+        "id": 1,
+        "nombre": "Licencias"
+      },
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 24,
+    "slug": "decreto-1315-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "1315/14 (SE)",
+    "titulo": "Procedimiento para la elección de vocales representantes de los docentes en la Junta",
+    "resumen": "Reglamenta el acto electoral para elegir a los representantes de los docentes ante la Junta de Clasificación, en el marco del Estatuto del Docente, y deroga la normativa anterior (Decretos 4110/14 y 2090/14).",
+    "palabras_clave": [
+      "junta de clasificación",
+      "elecciones",
+      "vocales",
+      "representantes docentes"
+    ],
+    "anio": 1984,
+    "fecha": "1984-04-06",
+    "digesto_paginas": "264 a 272",
+    "pdf_url": "/digesto/decreto-1315-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-1315-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 25,
+    "slug": "decreto-3131-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "3131/14 (SE)",
+    "titulo": "Título docente de Religión Católica",
+    "resumen": "Regula la validez de los títulos habilitantes para la enseñanza de Religión en las escuelas provinciales, a los efectos de la inscripción o reinscripción de postulantes ante la Junta de Clasificación.",
+    "palabras_clave": [
+      "religión",
+      "título docente",
+      "junta de clasificación",
+      "inscripción"
+    ],
+    "anio": 1985,
+    "fecha": "1985-09-16",
+    "digesto_paginas": "273 a 274",
+    "pdf_url": "/digesto/decreto-3131-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-3131-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 26,
+    "slug": "decreto-464-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "464/14 (SE)",
+    "titulo": "Prioridad para el ingreso de aspirantes sin cargo",
+    "resumen": "Da prioridad a los aspirantes que no tienen cargos titulares (en jurisdicción nacional, provincial, municipal o privada) en la cobertura de vacantes de ingreso a la docencia.",
+    "palabras_clave": [
+      "prioridad",
+      "aspirantes sin cargo",
+      "ingreso a la docencia",
+      "vacantes"
+    ],
+    "anio": 1987,
+    "fecha": "1987-03-10",
+    "digesto_paginas": "275",
+    "pdf_url": "/digesto/decreto-464-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-464-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      },
+      {
+        "id": 6,
+        "nombre": "Titularizaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 27,
+    "slug": "decreto-888-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "888/14 (SE)",
+    "titulo": "Ingreso a la docencia",
+    "resumen": "Modifica la forma de difundir las convocatorias a concursos docentes para reducir el gasto de publicarlas íntegras en la prensa, manteniendo una difusión amplia, en el marco de la emergencia económica provincial.",
+    "palabras_clave": [
+      "convocatoria",
+      "concursos",
+      "publicación",
+      "difusión"
+    ],
+    "anio": 1991,
+    "fecha": "1991-06-03",
+    "digesto_paginas": "276 a 277",
+    "pdf_url": "/digesto/decreto-888-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-888-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 28,
+    "slug": "decreto-2601-91",
+    "jurisdiccion": "nacional",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2601/91",
+    "titulo": "Veto parcial de la Ley 24016",
+    "resumen": "Decreto nacional que observa (veta) parcialmente y promulga la Ley 24.016 de jubilación docente, respecto del cómputo de remuneraciones del artículo 4° (cargo de mayor jerarquía y plazos) y de los artículos 5° y 7°.",
+    "palabras_clave": [
+      "jubilación docente",
+      "ley 24016",
+      "veto",
+      "régimen previsional"
+    ],
+    "anio": 1991,
+    "fecha": "1991-12-17",
+    "digesto_paginas": "278",
+    "pdf_url": "/digesto/decreto-2601-91.pdf",
+    "pdf_download_url": "/digesto/decreto-2601-91.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 3,
+        "nombre": "Jubilación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 29,
+    "slug": "decreto-2622-14-mgeyj",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2622/14 (MGEyJ)",
+    "titulo": "Reglamenta la Ley 5806",
+    "resumen": "Reglamenta la Ley 5.806 sobre licencia por hijo o cónyuge con discapacidad: requisitos médicos para acreditarla, plazos de espera para nuevas solicitudes y forma de pago de la asignación especial.",
+    "palabras_clave": [
+      "discapacidad",
+      "licencia",
+      "asignación especial",
+      "5806"
+    ],
+    "anio": 1995,
+    "fecha": "1995-10-26",
+    "digesto_paginas": "279 a 280",
+    "pdf_url": "/digesto/decreto-2622-14-mgeyj.pdf",
+    "pdf_download_url": "/digesto/decreto-2622-14-mgeyj.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 1,
+        "nombre": "Licencias"
+      },
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 30,
+    "slug": "decreto-2191",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2191",
+    "titulo": "Reglamentación para los establecimientos privados de enseñanza de la Provincia",
+    "resumen": "Aprueba la Reglamentación para los Establecimientos Privados de Enseñanza de la Provincia, incorporados a la enseñanza oficial, con intervención de la Dirección de Enseñanza Privada.",
+    "palabras_clave": [
+      "enseñanza privada",
+      "colegios privados",
+      "establecimientos incorporados",
+      "gestión privada"
+    ],
+    "anio": 1993,
+    "fecha": "1993-09-23",
+    "digesto_paginas": "281 a 339",
+    "pdf_url": "/digesto/decreto-2191.pdf",
+    "pdf_download_url": "/digesto/decreto-2191.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 31,
+    "slug": "decreto-505-14-mgeyj",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "505/14 (MGEyJ)",
+    "titulo": "Régimen de licencias, justificaciones y franquicias del personal docente",
+    "resumen": "Régimen de Licencias, Justificaciones y Franquicias del personal docente de la Provincia, incluido el transferido por la Ley 24.049: alcances según la situación de revista, requisitos, plazos, remuneración, trámites y normas de puntualidad y asistencia. Modificado por los Decretos 200/5 y 500/5.",
+    "palabras_clave": [
+      "licencias",
+      "justificaciones",
+      "franquicias",
+      "enfermedad",
+      "maternidad",
+      "inasistencias",
+      "asistencia"
+    ],
+    "anio": 1996,
+    "fecha": "1996-03-26",
+    "digesto_paginas": "340 a 356",
+    "pdf_url": "/digesto/decreto-505-14-mgeyj.pdf",
+    "pdf_download_url": "/digesto/decreto-505-14-mgeyj.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 1,
+        "nombre": "Licencias"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 32,
+    "slug": "decreto-785-14-mgeyj",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "785/14 (MGEyJ)",
+    "titulo": "Régimen de incompatibilidad para el personal docente de la Provincia",
+    "resumen": "Régimen de acumulación de cargos e incompatibilidades del personal docente: busca un sistema equitativo que favorezca el crecimiento profesional sin incompatibilidad horaria ni exceso de cargos u horas.",
+    "palabras_clave": [
+      "incompatibilidad",
+      "acumulación de cargos",
+      "horas cátedra",
+      "compatibilidad horaria"
+    ],
+    "anio": 1996,
+    "fecha": "1996-05-13",
+    "digesto_paginas": "357 a 361",
+    "pdf_url": "/digesto/decreto-785-14-mgeyj.pdf",
+    "pdf_download_url": "/digesto/decreto-785-14-mgeyj.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 5,
+        "nombre": "Estatuto"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 33,
+    "slug": "decreto-1743-5-meyc",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "1743/5 (MEyC)",
+    "titulo": "Organización de las plantas orgánicas funcionales de las unidades escolares",
+    "resumen": "Aprueba las normas para organizar las Plantas Orgánico Funcionales (POF) de las escuelas y ordenar la asignación de cargos docentes, técnico-docentes y administrativos con equidad y eficiencia.",
+    "palabras_clave": [
+      "POF",
+      "planta orgánico funcional",
+      "cargos",
+      "creación de cargos"
+    ],
+    "anio": 1998,
+    "fecha": "1998-10-23",
+    "digesto_paginas": "362 a 370",
+    "pdf_url": "/digesto/decreto-1743-5-meyc.pdf",
+    "pdf_download_url": "/digesto/decreto-1743-5-meyc.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 34,
+    "slug": "decreto-200-5-meyc",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "200/5 (MEyC)",
+    "titulo": "Modifica el artículo 33 del Decreto 505/14 (MGEyJ)",
+    "resumen": "Modifica el artículo 33 del Régimen de Licencias docente (Decreto 505/14) para corregir un error material de transcripción y responder a reclamos surgidos tras la transferencia de los servicios nacionales.",
+    "palabras_clave": [
+      "licencias",
+      "505",
+      "artículo 33"
+    ],
+    "anio": 1999,
+    "fecha": "1999-02-17",
+    "digesto_paginas": "371 a 372",
+    "pdf_url": "/digesto/decreto-200-5-meyc.pdf",
+    "pdf_download_url": "/digesto/decreto-200-5-meyc.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 1,
+        "nombre": "Licencias"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 35,
+    "slug": "decreto-500-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "500/5 (MEd)",
+    "titulo": "Modifica el Decreto 505/14 (MGEyJ): art. 10 inc. c, art. 38 inc. b y agrega inc. i",
+    "resumen": "Modifica el Régimen de Licencias docente (Decreto 505/14) para ampliar la protección de quienes padecen enfermedades críticas, irreversibles o de largo tratamiento, garantizando cobertura médica y económica mientras tramitan la jubilación por invalidez.",
+    "palabras_clave": [
+      "largo tratamiento",
+      "enfermedad",
+      "licencia",
+      "invalidez",
+      "505"
+    ],
+    "anio": 2009,
+    "fecha": "2009-03-11",
+    "digesto_paginas": "373 a 375",
+    "pdf_url": "/digesto/decreto-500-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-500-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 1,
+        "nombre": "Licencias"
+      },
+      {
+        "id": 3,
+        "nombre": "Jubilación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 36,
+    "slug": "decreto-1543-1",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "1543/1",
+    "titulo": "Justificación de hasta cinco días de inasistencias por salud con certificados del SIPROSA",
+    "resumen": "Permite justificar hasta cinco días de inasistencias por razones de salud con certificados expedidos por establecimientos del SIPROSA.",
+    "palabras_clave": [
+      "inasistencias",
+      "certificado médico",
+      "SIPROSA",
+      "justificación",
+      "salud"
+    ],
+    "anio": 2000,
+    "fecha": "2000-08-14",
+    "digesto_paginas": "376 a 377",
+    "pdf_url": "/digesto/decreto-1543-1.pdf",
+    "pdf_download_url": "/digesto/decreto-1543-1.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 1,
+        "nombre": "Licencias"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 37,
+    "slug": "decreto-85-3-me",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "85/3 (ME)",
+    "titulo": "Requisitos para la percepción de las asignaciones familiares",
+    "resumen": "Establece los requisitos y la documentación para percibir las asignaciones familiares (matrimonio, nacimiento, escolaridad y demás) del personal de la Administración Pública provincial, en complemento del Decreto 646/1.",
+    "palabras_clave": [
+      "asignaciones familiares",
+      "salario familiar",
+      "matrimonio",
+      "nacimiento",
+      "escolaridad"
+    ],
+    "anio": 2001,
+    "fecha": "2001-01-16",
+    "digesto_paginas": "378 a 382",
+    "pdf_url": "/digesto/decreto-85-3-me.pdf",
+    "pdf_download_url": "/digesto/decreto-85-3-me.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 38,
+    "slug": "decreto-1445-5-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "1445/5 (SE)",
+    "titulo": "Denuncia del convenio de traslados interjurisdiccionales",
+    "resumen": "Denuncia, a partir del 1 de enero de 2005, el Convenio de Traslados Interjurisdiccionales del personal docente (Córdoba, 1984) y fija un régimen transitorio para traslados provisorios y permutas entre jurisdicciones.",
+    "palabras_clave": [
+      "traslados interjurisdiccionales",
+      "convenio",
+      "permutas",
+      "otras provincias"
+    ],
+    "anio": 2004,
+    "fecha": "2004-05-14",
+    "digesto_paginas": "383 a 384",
+    "pdf_url": "/digesto/decreto-1445-5-se.pdf",
+    "pdf_download_url": "/digesto/decreto-1445-5-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 8,
+        "nombre": "Traslados"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 39,
+    "slug": "decreto-3346-3-me",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "3346/3 (ME)",
+    "titulo": "Modifica el Decreto 85/3 (ME)",
+    "resumen": "Modifica los puntos 7, 8 y 10 y deroga el punto 9 del Anexo 1 del Decreto 85/3 sobre los requisitos para percibir las asignaciones familiares.",
+    "palabras_clave": [
+      "asignaciones familiares",
+      "85/3",
+      "requisitos"
+    ],
+    "anio": 2004,
+    "fecha": "2004-10-04",
+    "digesto_paginas": "385 a 386",
+    "pdf_url": "/digesto/decreto-3346-3-me.pdf",
+    "pdf_download_url": "/digesto/decreto-3346-3-me.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 40,
+    "slug": "decreto-137-2005",
+    "jurisdiccion": "nacional",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "137/2005",
+    "titulo": "Alícuota diferenciada del 2% para docentes en el Sistema Integrado de Jubilaciones y Pensiones",
+    "resumen": "Decreto nacional que reglamenta la aplicación del Régimen Previsional Especial para docentes (Ley 24.016) de nivel inicial, primario, medio, técnico y superior no universitario: fija un aporte diferencial del 2% y crea el suplemento \"Régimen Especial para Docentes\".",
+    "palabras_clave": [
+      "jubilación docente",
+      "régimen previsional especial",
+      "24016",
+      "aporte diferencial"
+    ],
+    "anio": 2005,
+    "fecha": "2005-02-21",
+    "digesto_paginas": "387 a 388",
+    "pdf_url": "/digesto/decreto-137-2005.pdf",
+    "pdf_download_url": "/digesto/decreto-137-2005.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 3,
+        "nombre": "Jubilación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 41,
+    "slug": "decreto-2091-5-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2091/5 (SE)",
+    "titulo": "Renuncia condicionada",
+    "resumen": "Dispone que el docente que reúna la edad y antigüedad del Régimen Previsional Especial (Ley 24.016) deberá presentar su renuncia condicionada para obtener la jubilación, y regula los plazos de cese efectivo en el cargo.",
+    "palabras_clave": [
+      "renuncia condicionada",
+      "jubilación",
+      "cese",
+      "24016"
+    ],
+    "anio": 2006,
+    "fecha": "2006-07-07",
+    "digesto_paginas": "389 a 390",
+    "pdf_url": "/digesto/decreto-2091-5-se.pdf",
+    "pdf_download_url": "/digesto/decreto-2091-5-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 3,
+        "nombre": "Jubilación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 42,
+    "slug": "decreto-2525-1",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2525/1",
+    "titulo": "Investigación administrativa",
+    "resumen": "Reglamento de Investigaciones Administrativas para el personal de la Ley 5.473: procedimiento para esclarecer irregularidades, determinar responsabilidades disciplinarias y garantizar el debido proceso.",
+    "palabras_clave": [
+      "sumario",
+      "investigación administrativa",
+      "disciplina",
+      "debido proceso"
+    ],
+    "anio": 2006,
+    "fecha": "2006-08-07",
+    "digesto_paginas": "391 a 402",
+    "pdf_url": "/digesto/decreto-2525-1.pdf",
+    "pdf_download_url": "/digesto/decreto-2525-1.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 5,
+        "nombre": "Estatuto"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 43,
+    "slug": "decreto-888-3-me",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "888/3 (ME)",
+    "titulo": "Suplemento mensual remunerativo no bonificable para el personal docente superior",
+    "resumen": "Otorga desde el 1 de marzo de 2007 un suplemento mensual remunerativo no bonificable para el personal docente superior (rectores, directores, vicedirectores, regentes y secretarios), según el Acta Acuerdo salarial de marzo de 2007.",
+    "palabras_clave": [
+      "suplemento",
+      "directivos",
+      "personal superior",
+      "acta acuerdo"
+    ],
+    "anio": 2007,
+    "fecha": "2007-03-23",
+    "digesto_paginas": "403 a 404",
+    "pdf_url": "/digesto/decreto-888-3-me.pdf",
+    "pdf_download_url": "/digesto/decreto-888-3-me.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 44,
+    "slug": "decreto-2680-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2680/5 (MEd)",
+    "titulo": "Convocatoria a concursos docentes",
+    "resumen": "Fija excepcionalmente para 2007 el cronograma de convocatoria e inscripción a concursos docentes (titularidad, interinatos y suplencias) ante las Juntas de Clasificación, regula padrones especiales y dispone la inscripción por internet en EGB 3 y Polimodal.",
+    "palabras_clave": [
+      "convocatoria",
+      "inscripción",
+      "padrones",
+      "junta de clasificación"
+    ],
+    "anio": 2007,
+    "fecha": "2007-07-16",
+    "digesto_paginas": "405 a 408",
+    "pdf_url": "/digesto/decreto-2680-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-2680-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 45,
+    "slug": "decreto-3505-1",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "3505/1",
+    "titulo": "Modifica el Decreto 85/3 (ME)",
+    "resumen": "Modifica el Anexo 1 del Decreto 85/3: amplía los plazos y precisa la documentación para cobrar la Asignación por Escolaridad, y las consecuencias de no presentarla.",
+    "palabras_clave": [
+      "asignación por escolaridad",
+      "asignaciones familiares",
+      "certificado de alumno regular"
+    ],
+    "anio": 2007,
+    "fecha": "2007-09-10",
+    "digesto_paginas": "409 a 410",
+    "pdf_url": "/digesto/decreto-3505-1.pdf",
+    "pdf_download_url": "/digesto/decreto-3505-1.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 46,
+    "slug": "decreto-133-3-me",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "133/3 (ME)",
+    "titulo": "Asignación Estado Docente: cancelación de deuda y ayuda social extraordinaria",
+    "resumen": "Implementa el Acta Acuerdo salarial del 18 de octubre de 2007: cancela la deuda por Estado Docente de marzo y abril de 2006, adelanta al 1 de octubre de 2007 su aumento al 30% y otorga una ayuda social extraordinaria de $150.",
+    "palabras_clave": [
+      "estado docente",
+      "acta acuerdo",
+      "ayuda social",
+      "aumento"
+    ],
+    "anio": 2007,
+    "fecha": "2007-10-30",
+    "digesto_paginas": "411 a 412",
+    "pdf_url": "/digesto/decreto-133-3-me.pdf",
+    "pdf_download_url": "/digesto/decreto-133-3-me.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 47,
+    "slug": "decreto-524-3-me",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "524/3 (ME)",
+    "titulo": "Estado Docente: remuneración en establecimientos de gestión pública y privada",
+    "resumen": "Reconoce un 15% adicional por Estado Docente, complementario del Decreto 133/3, e incorpora el Acta Acuerdo del 18 de octubre de 2007 firmada con el Frente Gremial Docente (ATEP, AMET y APEM).",
+    "palabras_clave": [
+      "estado docente",
+      "acta acuerdo",
+      "ATEP",
+      "aumento"
+    ],
+    "anio": 2007,
+    "fecha": "2007-11-19",
+    "digesto_paginas": "413 a 415",
+    "pdf_url": "/digesto/decreto-524-3-me.pdf",
+    "pdf_download_url": "/digesto/decreto-524-3-me.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 48,
+    "slug": "decreto-540-3-me",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "540/3 (ME)",
+    "titulo": "Amplía las asignaciones del Decreto 888/3 (ME)",
+    "resumen": "Amplía el Decreto 888/3 para extender el suplemento del personal docente superior a cargos directivos y jerárquicos omitidos: Educación de Adultos, Escuelas Especiales, Centros Deportivos y Recreativos y Escuelas Agrotécnicas.",
+    "palabras_clave": [
+      "suplemento",
+      "directivos",
+      "adultos",
+      "educación especial",
+      "agrotécnicas"
+    ],
+    "anio": 2008,
+    "fecha": "2008-02-29",
+    "digesto_paginas": "416 a 418",
+    "pdf_url": "/digesto/decreto-540-3-me.pdf",
+    "pdf_download_url": "/digesto/decreto-540-3-me.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 49,
+    "slug": "decreto-2926-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2926/5 (MEd)",
+    "titulo": "Reglamentación de los ascensos",
+    "resumen": "Reglamentación integral de los ascensos a cargos de jerarquía (directivos y de supervisión) por concurso de antecedentes y oposición, para titularidades, interinatos y suplencias, con mérito, transparencia e igualdad de oportunidades.",
+    "palabras_clave": [
+      "ascensos",
+      "cargos directivos",
+      "supervisión",
+      "concurso",
+      "jerarquía"
+    ],
+    "anio": 2009,
+    "fecha": "2009-09-18",
+    "digesto_paginas": "419 a 438",
+    "pdf_url": "/digesto/decreto-2926-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-2926-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 50,
+    "slug": "decreto-2928-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2928/5 (MEd)",
+    "titulo": "Modifica el Decreto 5161/14 (SE)",
+    "resumen": "Fija la convocatoria a concursos 2009 para titularidades, interinatos y suplencias y adecua los procedimientos a las nuevas Juntas de Clasificación (Ley 7.584), la escala de valoración, los circuitos territoriales y la inscripción digital.",
+    "palabras_clave": [
+      "convocatoria",
+      "inscripción digital",
+      "juntas de clasificación",
+      "circuitos territoriales"
+    ],
+    "anio": 2009,
+    "fecha": "2009-09-18",
+    "digesto_paginas": "439 a 441",
+    "pdf_url": "/digesto/decreto-2928-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-2928-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 51,
+    "slug": "decreto-2925-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2925/5 (MEd)",
+    "titulo": "Escala de valoración de títulos y antecedentes",
+    "resumen": "Escala única de valoración de títulos y antecedentes de desarrollo profesional docente para todos los niveles y modalidades, que usan las Juntas de Clasificación. Se basa en títulos, desempeño profesional y antecedentes académicos.",
+    "palabras_clave": [
+      "escala de valoración",
+      "puntaje",
+      "títulos",
+      "antecedentes",
+      "cursos"
+    ],
+    "anio": 2009,
+    "fecha": "2009-09-18",
+    "digesto_paginas": "442 a 487",
+    "pdf_url": "/digesto/decreto-2925-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-2925-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      },
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 52,
+    "slug": "decreto-3250-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "3250/5 (MEd)",
+    "titulo": "Confección de padrones y provisión de interinatos y suplencias",
+    "resumen": "Fija la convocatoria extraordinaria a concursos 2010, establece la inscripción digital obligatoria y unifica la cobertura de interinatos y suplencias bajo las reglas del Decreto 2926/5, dejando sin efecto el régimen de escuelas cabeceras.",
+    "palabras_clave": [
+      "interinatos",
+      "suplencias",
+      "padrones",
+      "convocatoria",
+      "escuelas cabeceras"
+    ],
+    "anio": 2010,
+    "fecha": "2010-10-05",
+    "digesto_paginas": "488 a 490",
+    "pdf_url": "/digesto/decreto-3250-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-3250-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 53,
+    "slug": "decreto-2368-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2368/5 (MEd)",
+    "titulo": "Faculta a la Ministra de Educación a convocar los concursos de la Ley 3470",
+    "resumen": "Delega en el Ministerio de Educación fijar cada año el cronograma de convocatorias e inscripciones a concursos, consolida la inscripción digital y separa la recepción de documentación para los legajos en las Juntas de Clasificación.",
+    "palabras_clave": [
+      "cronograma",
+      "convocatoria",
+      "inscripción digital",
+      "legajo",
+      "junta de clasificación"
+    ],
+    "anio": 2013,
+    "fecha": "2013-08-05",
+    "digesto_paginas": "491 a 492",
+    "pdf_url": "/digesto/decreto-2368-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-2368-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 54,
+    "slug": "decreto-2588-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": false,
+    "numero": "2588/5 (MEd)",
+    "titulo": "Amplía el Decreto 2926/5 (MEd)",
+    "resumen": "Exige a quienes aspiren a cubrir cargos directivos o de supervisión como interinos o suplentes un puntaje igual o superior a la media del padrón en el que concursan.",
+    "palabras_clave": [
+      "cargos directivos",
+      "puntaje mínimo",
+      "ascensos",
+      "interinatos",
+      "suplencias"
+    ],
+    "anio": 2014,
+    "fecha": "2014-09-04",
+    "digesto_paginas": "493",
+    "pdf_url": "/digesto/decreto-2588-5-med.pdf",
+    "pdf_download_url": "/digesto/decreto-2588-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 55,
+    "slug": "decreto-acuerdo-83-1",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": true,
+    "numero": "83/1",
+    "titulo": "Delegación de facultades en los ministros y en el Fiscal de Estado",
+    "resumen": "Delega facultades administrativas del Poder Ejecutivo en los ministros, secretarías de Estado y el Fiscal de Estado para desconcentrar y agilizar trámites.",
+    "palabras_clave": [
+      "delegación de facultades",
+      "ministros",
+      "trámites"
+    ],
+    "anio": 1992,
+    "fecha": "1992-06-30",
+    "digesto_paginas": "497 a 499",
+    "pdf_url": "/digesto/decreto-acuerdo-83-1.pdf",
+    "pdf_download_url": "/digesto/decreto-acuerdo-83-1.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 11,
+        "nombre": "Otros"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 56,
+    "slug": "decreto-acuerdo-81-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": true,
+    "numero": "81/14 (SE)",
+    "titulo": "Incluye el inciso g en el artículo 2 del Decreto Acuerdo 83/1",
+    "resumen": "Incorpora el inciso g) al artículo 2 del Decreto Acuerdo 83/1 para ampliar las facultades delegadas en Educación sobre reorganización y reubicación del personal docente.",
+    "palabras_clave": [
+      "delegación de facultades",
+      "reubicación docente",
+      "83/1"
+    ],
+    "anio": 1995,
+    "fecha": "1995-07-10",
+    "digesto_paginas": "500",
+    "pdf_url": "/digesto/decreto-acuerdo-81-14-se.pdf",
+    "pdf_download_url": "/digesto/decreto-acuerdo-81-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 11,
+        "nombre": "Otros"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 57,
+    "slug": "decreto-acuerdo-31-1",
+    "jurisdiccion": "provincial",
+    "tipo": "decreto",
+    "acuerdo": true,
+    "numero": "31/1",
+    "titulo": "Manual de organización del Ministerio de Educación y sus organismos dependientes",
+    "resumen": "Aprueba el Manual de Organización del Ministerio de Educación: organigrama, misión y funciones del Ministerio y de sus reparticiones.",
+    "palabras_clave": [
+      "organigrama",
+      "ministerio de educación",
+      "misiones y funciones",
+      "direcciones"
+    ],
+    "anio": 2006,
+    "fecha": "2006-09-21",
+    "digesto_paginas": "501 a 534",
+    "pdf_url": "/digesto/decreto-acuerdo-31-1.pdf",
+    "pdf_download_url": "/digesto/decreto-acuerdo-31-1.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 58,
+    "slug": "resolucion-4-c-acta-58",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "4/C (Acta 58)",
+    "titulo": "Concepto docente",
+    "resumen": "Régimen para la calificación (concepto) del personal docente y la constitución y custodia del legajo profesional.",
+    "palabras_clave": [
+      "concepto docente",
+      "legajo",
+      "calificación"
+    ],
+    "anio": 1965,
+    "fecha": "1965-07-07",
+    "digesto_paginas": "537 a 540",
+    "pdf_url": "/digesto/resolucion-4-c-acta-58.pdf",
+    "pdf_download_url": "/digesto/resolucion-4-c-acta-58.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 59,
+    "slug": "resolucion-1793-21-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1793/21 (SE)",
+    "titulo": "Concepto docente",
+    "resumen": "Régimen y hojas de concepto profesional docente: normas y guías para calificar a supervisores, directores, vicedirectores, secretarios y maestros especiales. Modificada por la Resolución 1287/14.",
+    "palabras_clave": [
+      "concepto profesional",
+      "hoja de concepto",
+      "calificación",
+      "directores"
+    ],
+    "anio": 1979,
+    "fecha": "1979-12-12",
+    "digesto_paginas": "541 a 562",
+    "pdf_url": "/digesto/resolucion-1793-21-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-1793-21-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 60,
+    "slug": "resolucion-490-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "490/14 (SE)",
+    "titulo": "Cobertura en interinato y suplencia de cargos de secretario y auxiliar de secretaría (medio, especial y superior)",
+    "resumen": "Procedimiento para cubrir en interinato y suplencia los cargos de secretario y auxiliar de secretaría en los niveles medio, especial, postprimario y superior.",
+    "palabras_clave": [
+      "secretario",
+      "auxiliar de secretaría",
+      "interinato",
+      "suplencia"
+    ],
+    "anio": 1985,
+    "fecha": "1985-06-17",
+    "digesto_paginas": "563 a 564",
+    "pdf_url": "/digesto/resolucion-490-14-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-490-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      },
+      {
+        "id": 4,
+        "nombre": "Superior"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 61,
+    "slug": "resolucion-1557",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1557",
+    "titulo": "Concentración horaria en Primaria",
+    "resumen": "Autoriza a la Junta de Clasificación a concentrar las horas del personal docente del nivel primario.",
+    "palabras_clave": [
+      "concentración horaria",
+      "primaria",
+      "junta de clasificación"
+    ],
+    "anio": 1968,
+    "fecha": "1968-12-01",
+    "digesto_paginas": "565",
+    "pdf_url": "/digesto/resolucion-1557.pdf",
+    "pdf_download_url": "/digesto/resolucion-1557.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 62,
+    "slug": "resolucion-1345-acta-47",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1345 (Acta 47)",
+    "titulo": "Pautas de calificación del SASE",
+    "resumen": "Pautas de calificación para el ingreso y el ascenso en el Servicio de Asistencia Social Escolar (SASE): carrera técnico-docente de los asistentes sociales, escalafón y requisitos de promoción.",
+    "palabras_clave": [
+      "SASE",
+      "asistente social",
+      "ascenso",
+      "calificación"
+    ],
+    "anio": 1988,
+    "fecha": "1988-10-13",
+    "digesto_paginas": "566 a 568",
+    "pdf_url": "/digesto/resolucion-1345-acta-47.pdf",
+    "pdf_download_url": "/digesto/resolucion-1345-acta-47.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      },
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 63,
+    "slug": "resolucion-1793-ce",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1793/CE",
+    "titulo": "Concepto docente",
+    "resumen": "Régimen de concepto profesional para el nivel medio: reglamentación, fichas y guías para calificar a supervisores, directores, docentes y administrativos.",
+    "palabras_clave": [
+      "concepto profesional",
+      "nivel medio",
+      "calificación",
+      "fichas"
+    ],
+    "anio": 1990,
+    "fecha": "1990-11-27",
+    "digesto_paginas": "569 a 576",
+    "pdf_url": "/digesto/resolucion-1793-ce.pdf",
+    "pdf_download_url": "/digesto/resolucion-1793-ce.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 64,
+    "slug": "resolucion-238-ce",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "238/CE",
+    "titulo": "Fija la zona de las escuelas primarias",
+    "resumen": "Redistribuye las escuelas primarias en zonas de supervisión y fija la clasificación por zona de cada establecimiento (comunes, nocturnos, diferenciales y del proyecto EMER), con su efecto en la liquidación de haberes.",
+    "palabras_clave": [
+      "zona",
+      "bonificación por zona",
+      "escuelas primarias",
+      "zona desfavorable"
+    ],
+    "anio": 1991,
+    "fecha": "1991-03-15",
+    "digesto_paginas": "577 a 625",
+    "pdf_url": "/digesto/resolucion-238-ce.pdf",
+    "pdf_download_url": "/digesto/resolucion-238-ce.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      },
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 65,
+    "slug": "resolucion-1235-ce",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1235/CE",
+    "titulo": "Amplía la Resolución 238/CE",
+    "resumen": "Amplía la Resolución 238 para incorporar la clasificación por zona de los establecimientos nocturnos y especiales, que habían quedado omitidos.",
+    "palabras_clave": [
+      "zona",
+      "escuelas nocturnas",
+      "educación especial",
+      "238"
+    ],
+    "anio": 1991,
+    "fecha": "1991-07-05",
+    "digesto_paginas": "626 a 643",
+    "pdf_url": "/digesto/resolucion-1235-ce.pdf",
+    "pdf_download_url": "/digesto/resolucion-1235-ce.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      },
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 66,
+    "slug": "resolucion-2323-ce",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "2323/CE",
+    "titulo": "Amplía los anexos de las Resoluciones 238/CE y 1235/CE",
+    "resumen": "Amplía los anexos de las Resoluciones 238 y 1235 sobre la clasificación por zona de las escuelas.",
+    "palabras_clave": [
+      "zona",
+      "anexos",
+      "238",
+      "1235"
+    ],
+    "anio": 1991,
+    "fecha": "1991-10-28",
+    "digesto_paginas": "644 a 648",
+    "pdf_url": "/digesto/resolucion-2323-ce.pdf",
+    "pdf_download_url": "/digesto/resolucion-2323-ce.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      },
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 67,
+    "slug": "resolucion-834-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "834/14 (SE)",
+    "titulo": "Concepto docente",
+    "resumen": "Reglamenta el concepto profesional del personal docente adscripto y los requisitos de asistencia para ratificar conceptos de períodos anteriores.",
+    "palabras_clave": [
+      "concepto",
+      "adscripción",
+      "asistencia",
+      "calificación"
+    ],
+    "anio": 1992,
+    "fecha": "1992-09-30",
+    "digesto_paginas": "649 a 655",
+    "pdf_url": "/digesto/resolucion-834-14-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-834-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 68,
+    "slug": "resolucion-1016-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1016/14 (SE)",
+    "titulo": "Zona de los centros de nivel primario y de capacitación laboral de adultos",
+    "resumen": "Flexibiliza la clasificación por zona y regula la movilidad y la bonificación por zona desfavorable de los Centros de Nivel Primario y de Capacitación Laboral de Adultos.",
+    "palabras_clave": [
+      "zona desfavorable",
+      "adultos",
+      "capacitación laboral",
+      "bonificación"
+    ],
+    "anio": 1992,
+    "fecha": "1992-10-21",
+    "digesto_paginas": "656 a 658",
+    "pdf_url": "/digesto/resolucion-1016-14-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-1016-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 2,
+        "nombre": "Salario"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 69,
+    "slug": "resolucion-1287-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1287/14 (SE)",
+    "titulo": "Modifica la Resolución 1793/21 (SE): concepto profesional",
+    "resumen": "Reglamenta el cálculo de la asistencia real, el porcentaje de asistencia y la escala de puntaje en la hoja de concepto profesional docente (modifica la Resolución 1793/21).",
+    "palabras_clave": [
+      "concepto profesional",
+      "asistencia",
+      "puntaje",
+      "1793"
+    ],
+    "anio": 1992,
+    "fecha": "1992-12-03",
+    "digesto_paginas": "659",
+    "pdf_url": "/digesto/resolucion-1287-14-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-1287-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 70,
+    "slug": "resolucion-477-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "477/14 (SE)",
+    "titulo": "Criterio para la designación de docentes en los centros recreativos",
+    "resumen": "Criterio para designar profesores de Educación Física en los Centros Recreativos: autoriza a la Junta de Clasificación a respetar los pedidos de los directores según el orden de mérito.",
+    "palabras_clave": [
+      "educación física",
+      "centros recreativos",
+      "designación"
+    ],
+    "anio": 1993,
+    "fecha": "1993-03-07",
+    "digesto_paginas": "660",
+    "pdf_url": "/digesto/resolucion-477-14-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-477-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 71,
+    "slug": "resolucion-855-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "855/14 (SE)",
+    "titulo": "Nomenclador docente",
+    "resumen": "Oficializa el Nomenclador Docente provincial vigente (en cumplimiento del Decreto 785/96) y fija un plazo para aplicar las disposiciones vinculadas a ese decreto.",
+    "palabras_clave": [
+      "nomenclador docente",
+      "cargos",
+      "códigos",
+      "incompatibilidad"
+    ],
+    "anio": 1996,
+    "fecha": "1996-06-04",
+    "digesto_paginas": "661 a 668",
+    "pdf_url": "/digesto/resolucion-855-14-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-855-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 72,
+    "slug": "resolucion-183-14-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "183/14 (SE)",
+    "titulo": "Funciones del maestro secretario por movimiento interno",
+    "resumen": "Reglamenta la cobertura de cargos de Maestro Secretario por movimiento interno: funciones, requisitos, procedimiento de designación y normas generales en Inicial, EGB, Postprimario, Adultos y Especial.",
+    "palabras_clave": [
+      "maestro secretario",
+      "movimiento interno",
+      "designación"
+    ],
+    "anio": 1997,
+    "fecha": "1997-02-03",
+    "digesto_paginas": "669 a 671",
+    "pdf_url": "/digesto/resolucion-183-14-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-183-14-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 1,
+        "nombre": "Inicial"
+      },
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 73,
+    "slug": "resolucion-43-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "43/5 (MEd)",
+    "titulo": "Publicación de padrones provisorios y definitivos, períodos de tacha y publicidad de los llamados",
+    "resumen": "Unifica los criterios, plazos y medios oficiales que deben usar las Juntas de Clasificación y escuelas cabeceras para publicar padrones provisorios y definitivos y ofrecer horas cátedra y cargos vacantes.",
+    "palabras_clave": [
+      "padrones",
+      "tacha",
+      "publicación",
+      "vacantes",
+      "junta de clasificación"
+    ],
+    "anio": 2009,
+    "fecha": "2009-02-10",
+    "digesto_paginas": "672 a 674",
+    "pdf_url": "/digesto/resolucion-43-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-43-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 74,
+    "slug": "resolucion-754-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "754/5 (MEd)",
+    "titulo": "Área de registro, evaluación y certificación de acciones de desarrollo profesional docente",
+    "resumen": "Reglamento para la recepción, evaluación, monitoreo y certificación de las acciones de desarrollo profesional docente (cursos con puntaje, auspicio o declaración de interés educativo).",
+    "palabras_clave": [
+      "cursos",
+      "capacitación",
+      "puntaje",
+      "desarrollo profesional",
+      "interés educativo"
+    ],
+    "anio": 2009,
+    "fecha": "2009-09-17",
+    "digesto_paginas": "675 a 708",
+    "pdf_url": "/digesto/resolucion-754-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-754-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 75,
+    "slug": "resolucion-753-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "753/5 (MEd)",
+    "titulo": "Circuitos territoriales para la cobertura de horas cátedra, cargos y ascensos",
+    "resumen": "Organiza la gestión en circuitos territoriales para cubrir de manera descentralizada horas cátedra, cargos docentes y ascensos de jerarquía. Ratificada por el Decreto 2928/5.",
+    "palabras_clave": [
+      "circuitos territoriales",
+      "cobertura",
+      "horas cátedra",
+      "ascensos"
+    ],
+    "anio": 2009,
+    "fecha": "2009-09-17",
+    "digesto_paginas": "709 a 735",
+    "pdf_url": "/digesto/resolucion-753-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-753-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 76,
+    "slug": "resolucion-400-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "400/5 (MEd)",
+    "titulo": "Modifica artículos del Decreto 2926/5 (MEd) de ascensos",
+    "resumen": "Modifica artículos del Decreto 2926/5 de ascensos: requisitos para jefaturas, órdenes de prelación para cargos directivos y la antigüedad y título exigidos en conducción y supervisión.",
+    "palabras_clave": [
+      "ascensos",
+      "jefaturas",
+      "prelación",
+      "cargos directivos",
+      "2926"
+    ],
+    "anio": 2010,
+    "fecha": "2010-05-14",
+    "digesto_paginas": "736 a 740",
+    "pdf_url": "/digesto/resolucion-400-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-400-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 77,
+    "slug": "resolucion-584-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "584/5 (MEd)",
+    "titulo": "Designación de docentes en establecimientos de Educación Técnica",
+    "resumen": "Procedimiento de designación de docentes en horas cátedra y cargos interinos o suplentes mediante el Formulario 501 en los establecimientos de Educación Técnica y Formación Profesional.",
+    "palabras_clave": [
+      "educación técnica",
+      "formulario 501",
+      "designación",
+      "interinos"
+    ],
+    "anio": 2010,
+    "fecha": "2010-07-07",
+    "digesto_paginas": "741 a 744",
+    "pdf_url": "/digesto/resolucion-584-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-584-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 78,
+    "slug": "resolucion-738-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "738/5 (MEd)",
+    "titulo": "Reglamento de concentración de horas cátedra en Juntas de Clasificación Secundaria y Técnica",
+    "resumen": "Reglamenta los padrones de concentración horaria y la cobertura de horas cátedra en interinatos y suplencias en las Juntas de Clasificación de Secundaria y Técnica.",
+    "palabras_clave": [
+      "concentración horaria",
+      "horas cátedra",
+      "padrones",
+      "secundaria"
+    ],
+    "anio": 2010,
+    "fecha": "2010-08-03",
+    "digesto_paginas": "745 a 746",
+    "pdf_url": "/digesto/resolucion-738-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-738-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 79,
+    "slug": "resolucion-739-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "739/5 (MEd)",
+    "titulo": "Propuesta para la cobertura de horas cátedra y cargos en interinatos y suplencias",
+    "resumen": "Reglamenta el procedimiento de propuesta para cubrir horas cátedra y cargos en interinatos y suplencias, con criterios uniformes para todas las Juntas de Clasificación.",
+    "palabras_clave": [
+      "interinatos",
+      "suplencias",
+      "cobertura",
+      "junta de clasificación"
+    ],
+    "anio": 2010,
+    "fecha": "2010-08-03",
+    "digesto_paginas": "747 a 748",
+    "pdf_url": "/digesto/resolucion-739-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-739-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 80,
+    "slug": "resolucion-897-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "897/5 (MEd)",
+    "titulo": "Modifica los anexos I, II, III y X del Decreto 2925/5 (MEd)",
+    "resumen": "Modifica los Anexos I, II, III y X de la Escala de Valoración de Títulos y Antecedentes (Decreto 2925/5).",
+    "palabras_clave": [
+      "escala de valoración",
+      "puntaje",
+      "títulos",
+      "2925"
+    ],
+    "anio": 2010,
+    "fecha": "2010-09-28",
+    "digesto_paginas": "749 a 752",
+    "pdf_url": "/digesto/resolucion-897-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-897-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      },
+      {
+        "id": 7,
+        "nombre": "Calificaciones"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 81,
+    "slug": "resolucion-206-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "206/5 (MEd)",
+    "titulo": "Concentración horaria en Educación Técnica",
+    "resumen": "Incorpora la modalidad Técnico Profesional al procedimiento de concentración de horas cátedra de la Resolución 738/5.",
+    "palabras_clave": [
+      "concentración horaria",
+      "educación técnica",
+      "738"
+    ],
+    "anio": 2012,
+    "fecha": "2012-03-19",
+    "digesto_paginas": "753",
+    "pdf_url": "/digesto/resolucion-206-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-206-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 82,
+    "slug": "resolucion-510-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "510/5 (MEd)",
+    "titulo": "Mediadores",
+    "resumen": "Autoriza mediaciones piloto en el Ministerio de Educación con mediadores pares formados, para resolver conflictos de forma amistosa bajo la supervisión de la Junta de Disciplina.",
+    "palabras_clave": [
+      "mediación",
+      "mediadores",
+      "conflictos"
+    ],
+    "anio": 2012,
+    "fecha": "2012-05-31",
+    "digesto_paginas": "754 a 756",
+    "pdf_url": "/digesto/resolucion-510-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-510-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 83,
+    "slug": "resolucion-25-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "25/5 (MEd)",
+    "titulo": "Período de recepción de antecedentes para concursos de interinatos y suplencias",
+    "resumen": "Amplía el período para presentar antecedentes docentes ante las Juntas de Clasificación —desde el cierre de cada convocatoria anual hasta el inicio de la siguiente— y fija el procedimiento de presentación.",
+    "palabras_clave": [
+      "antecedentes",
+      "legajo",
+      "junta de clasificación",
+      "presentación"
+    ],
+    "anio": 2014,
+    "fecha": "2014-01-31",
+    "digesto_paginas": "757 a 759",
+    "pdf_url": "/digesto/resolucion-25-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-25-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 84,
+    "slug": "resolucion-955-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "955/5 (MEd)",
+    "titulo": "Concentración horaria en Nivel Superior",
+    "resumen": "Incorpora a la Junta de Clasificación de Educación Superior, Especial y Artística al régimen de padrones de concentración de la Resolución 738/5.",
+    "palabras_clave": [
+      "concentración horaria",
+      "nivel superior",
+      "educación especial",
+      "artística"
+    ],
+    "anio": 2015,
+    "fecha": "2015-06-15",
+    "digesto_paginas": "760",
+    "pdf_url": "/digesto/resolucion-955-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-955-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 4,
+        "nombre": "Superior"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 85,
+    "slug": "resolucion-15-acta-40",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "15 (Acta 40)",
+    "titulo": "Elección de abanderados del nivel primario",
+    "resumen": "Reglamento para elegir abanderado, escoltas y guardia de honor entre los alumnos de 7.° grado, combinando méritos académicos, conducta y sorteos públicos.",
+    "palabras_clave": [
+      "abanderados",
+      "escoltas",
+      "bandera",
+      "primaria"
+    ],
+    "anio": 1974,
+    "fecha": "1974-10-25",
+    "digesto_paginas": "761 a 762",
+    "pdf_url": "/digesto/resolucion-15-acta-40.pdf",
+    "pdf_download_url": "/digesto/resolucion-15-acta-40.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 86,
+    "slug": "resolucion-720-5-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "720/5 (SE)",
+    "titulo": "Cobertura de cargos de director/a de Jardín de Infantes (experiencia piloto)",
+    "resumen": "Crea, como experiencia piloto, veinte cargos de Director/a de Jardín de Infantes en dos etapas (2006 y 2007), en las modalidades de dirección libre y Jardín de Infantes Nucleado (JIN).",
+    "palabras_clave": [
+      "director de jardín",
+      "nivel inicial",
+      "JIN",
+      "creación de cargos"
+    ],
+    "anio": 2006,
+    "fecha": "2006-04-05",
+    "digesto_paginas": "763 a 766",
+    "pdf_url": "/digesto/resolucion-720-5-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-720-5-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      },
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 1,
+        "nombre": "Inicial"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 87,
+    "slug": "resolucion-1503-5-se",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1503/5 (SE)",
+    "titulo": "Amplía la Resolución 720/5 (SE): directores/as de Jardín de Infantes",
+    "resumen": "Amplía la Resolución 720/5: perfil profesional, requisitos de antigüedad y antecedentes y mecanismo de selección para los cargos de Director/a de Nivel Inicial.",
+    "palabras_clave": [
+      "director de jardín",
+      "nivel inicial",
+      "requisitos",
+      "selección"
+    ],
+    "anio": 2006,
+    "fecha": "2006-06-20",
+    "digesto_paginas": "767 a 768",
+    "pdf_url": "/digesto/resolucion-1503-5-se.pdf",
+    "pdf_download_url": "/digesto/resolucion-1503-5-se.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 4,
+        "nombre": "Concursos"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 1,
+        "nombre": "Inicial"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 88,
+    "slug": "resolucion-146-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "146/5 (MEd)",
+    "titulo": "Nuevos formatos de organización curricular para escuelas secundarias",
+    "resumen": "Implementa en cinco escuelas secundarias el proyecto de nuevos formatos de organización pedagógico-curricular, con cargos docentes indivisibles y un procedimiento especial de cobertura.",
+    "palabras_clave": [
+      "nuevos formatos",
+      "secundaria",
+      "cargos indivisibles",
+      "curricular"
+    ],
+    "anio": 2010,
+    "fecha": "2010-03-05",
+    "digesto_paginas": "769 a 772",
+    "pdf_url": "/digesto/resolucion-146-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-146-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 89,
+    "slug": "resolucion-1222-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1222/5 (MEd)",
+    "titulo": "Régimen académico de la Educación Secundaria",
+    "resumen": "Dispone la implementación del Régimen Académico de la Educación Secundaria en todas las escuelas públicas y privadas del nivel, para garantizar la inclusión y las trayectorias escolares.",
+    "palabras_clave": [
+      "régimen académico",
+      "secundaria",
+      "trayectorias",
+      "inclusión"
+    ],
+    "anio": 2011,
+    "fecha": "2011-12-13",
+    "digesto_paginas": "773 a 775",
+    "pdf_url": "/digesto/resolucion-1222-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-1222-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 90,
+    "slug": "resolucion-1223-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1223/5 (MEd)",
+    "titulo": "Régimen de convivencia escolar de la Educación Secundaria",
+    "resumen": "Marco normativo de convivencia para las escuelas secundarias: elaboración de los Acuerdos Escolares de Convivencia (AEC) y creación de comisiones escolares y evaluadoras.",
+    "palabras_clave": [
+      "convivencia",
+      "acuerdos escolares de convivencia",
+      "AEC",
+      "sanciones"
+    ],
+    "anio": 2011,
+    "fecha": "2011-12-13",
+    "digesto_paginas": "776 a 786",
+    "pdf_url": "/digesto/resolucion-1223-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-1223-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 91,
+    "slug": "resolucion-1224-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1224/5 (MEd)",
+    "titulo": "Evaluación, calificación, acreditación y promoción en la Educación Secundaria",
+    "resumen": "Marco conceptual y normativo de evaluación, calificación, acreditación y promoción de los estudiantes secundarios, que concibe la evaluación como un proceso formativo y continuo.",
+    "palabras_clave": [
+      "evaluación",
+      "promoción",
+      "acreditación",
+      "calificaciones",
+      "secundaria"
+    ],
+    "anio": 2011,
+    "fecha": "2011-12-13",
+    "digesto_paginas": "787 a 797",
+    "pdf_url": "/digesto/resolucion-1224-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-1224-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 92,
+    "slug": "resolucion-904-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "904/5 (MEd)",
+    "titulo": "Reglamentación de viajes de instituciones públicas y privadas",
+    "resumen": "Reglamento unificado de viajes de estudio y excursiones educativas para escuelas públicas y privadas: trámite de autorización según el destino y control de transporte, seguros y aptitud médica.",
+    "palabras_clave": [
+      "viajes de estudio",
+      "excursiones",
+      "autorización",
+      "seguro"
+    ],
+    "anio": 2014,
+    "fecha": "2014-08-05",
+    "digesto_paginas": "798 a 807",
+    "pdf_url": "/digesto/resolucion-904-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-904-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 93,
+    "slug": "resolucion-24-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "24/5 (MEd)",
+    "titulo": "Evaluación, calificación, acreditación y promoción en la Educación Primaria",
+    "resumen": "Régimen de evaluación, calificación, acreditación y promoción de la Educación Primaria: unidad pedagógica en 1.° y 2.° grado, promoción acompañada y comisión evaluadora para casos de sobreedad o rezago.",
+    "palabras_clave": [
+      "evaluación",
+      "promoción",
+      "unidad pedagógica",
+      "repitencia",
+      "primaria"
+    ],
+    "anio": 2015,
+    "fecha": "2015-02-01",
+    "digesto_paginas": "808 a 830",
+    "pdf_url": "/digesto/resolucion-24-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-24-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 94,
+    "slug": "resolucion-534-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "534/5 (MEd)",
+    "titulo": "Modifica la Resolución 1224/5 (MEd)",
+    "resumen": "Rectifica el régimen de acreditación secundaria (Resolución 1224/5): para aprobar una materia se exige promedio anual de 6 y nota de 6 o más en el último período; si no, se rinde ante comisión evaluadora.",
+    "palabras_clave": [
+      "acreditación",
+      "promedio",
+      "comisión evaluadora",
+      "secundaria",
+      "1224"
+    ],
+    "anio": 2015,
+    "fecha": "2015-04-20",
+    "digesto_paginas": "831 a 832",
+    "pdf_url": "/digesto/resolucion-534-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-534-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 95,
+    "slug": "resolucion-571-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "571/5 (MEd)",
+    "titulo": "Elección de abanderados y escoltas en la Educación Secundaria",
+    "resumen": "Régimen de elección de abanderados y escoltas en las escuelas secundarias: combina rendimiento académico y valores ciudadanos, e incorpora la elección del Mejor Compañero por votación de los pares para la Bandera Provincial.",
+    "palabras_clave": [
+      "abanderados",
+      "escoltas",
+      "mejor compañero",
+      "secundaria"
+    ],
+    "anio": 2015,
+    "fecha": "2015-04-23",
+    "digesto_paginas": "833 a 839",
+    "pdf_url": "/digesto/resolucion-571-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-571-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 3,
+        "nombre": "Secundario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 96,
+    "slug": "resolucion-1655-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1655/5 (MEd)",
+    "titulo": "Régimen de convivencia de los niveles Inicial y Primario",
+    "resumen": "Régimen de convivencia de las instituciones de Nivel Inicial y Primario: Acuerdos Escolares de Convivencia, consejos de participación y un enfoque formativo y reparador de las transgresiones.",
+    "palabras_clave": [
+      "convivencia",
+      "acuerdos escolares de convivencia",
+      "primaria",
+      "inicial"
+    ],
+    "anio": 2015,
+    "fecha": "2015-09-04",
+    "digesto_paginas": "840 a 848",
+    "pdf_url": "/digesto/resolucion-1655-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-1655-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 9,
+        "nombre": "Convivencia y evaluación"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 1,
+        "nombre": "Inicial"
+      },
+      {
+        "id": 2,
+        "nombre": "Primario"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 97,
+    "slug": "resolucion-1909-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1909/5 (MEd)",
+    "titulo": "Reorganización del SASE",
+    "resumen": "Reorganiza territorialmente el Servicio de Asistencia Social Escolar (SASE) con 14 escuelas sede en los circuitos territoriales, para atender de forma más cercana el ausentismo y la vulnerabilidad escolar.",
+    "palabras_clave": [
+      "SASE",
+      "asistencia social escolar",
+      "trabajadores sociales",
+      "circuitos"
+    ],
+    "anio": 2015,
+    "fecha": "2015-10-06",
+    "digesto_paginas": "849 a 850",
+    "pdf_url": "/digesto/resolucion-1909-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-1909-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 5,
+        "nombre": "Todos los niveles"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
+  },
+  {
+    "id": 98,
+    "slug": "resolucion-1959-5-med",
+    "jurisdiccion": "provincial",
+    "tipo": "resolucion",
+    "acuerdo": false,
+    "numero": "1959/5 (MEd)",
+    "titulo": "Reglamento Orgánico Marco (ROM) para institutos de Nivel Superior",
+    "resumen": "Reglamento Orgánico Marco (ROM) de los institutos de Educación Superior estatales y privados: gobierno institucional, consejo consultivo con participación de claustros y organización académica.",
+    "palabras_clave": [
+      "ROM",
+      "reglamento orgánico marco",
+      "institutos superiores",
+      "profesorados",
+      "nivel superior"
+    ],
+    "anio": 2015,
+    "fecha": "2015-10-13",
+    "digesto_paginas": "851 a 862",
+    "pdf_url": "/digesto/resolucion-1959-5-med.pdf",
+    "pdf_download_url": "/digesto/resolucion-1959-5-med.pdf",
+    "pdf_thumb_url": null,
+    "estado": "vigente",
+    "derogada_por": null,
+    "categorias": [
+      {
+        "id": 10,
+        "nombre": "Organización escolar"
+      }
+    ],
+    "niveles": [
+      {
+        "id": 4,
+        "nombre": "Superior"
+      }
+    ],
+    "creado_en": "2026-12-01T14:57:31.175Z",
+    "actualizado_en": "2026-12-01T14:57:31.175Z"
   }
 ]

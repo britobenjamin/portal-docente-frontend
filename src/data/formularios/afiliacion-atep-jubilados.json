@@ -1,0 +1,101 @@
+{
+  "slug": "afiliacion-atep-jubilados",
+  "orden": 18,
+  "layout": "planilla",
+  "titulo": "Solicitud de afiliación a ATEP — docentes jubilados",
+  "descripcion": "Ficha para que docentes jubilados se afilien (o ratifiquen su afiliación) a ATEP y autoricen el descuento de la cuota sobre sus haberes. Sale por duplicado en la misma hoja.",
+  "etiquetas": ["atep", "afiliacion", "jubilados", "jubilado", "gremio", "sindicato", "cuota", "credicoop"],
+  "aviso": "La hoja trae dos copias iguales (se corta por la línea punteada). La resolución de la Comisión Directiva queda en blanco: la completa ATEP.",
+  "campos": [
+    { "nombre": "lugar", "label": "Lugar", "tipo": "text", "obligatorio": true, "default": "San Miguel de Tucumán", "grupo": "Solicitud" },
+    { "nombre": "fecha", "label": "Fecha", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Solicitud" },
+
+    { "nombre": "solicitante", "label": "El/la que suscribe (apellido y nombre)", "tipo": "text", "obligatorio": true, "grupo": "Datos del jubilado/a" },
+    { "nombre": "beneficiario", "label": "Nº de beneficiario", "tipo": "text", "obligatorio": true, "grupo": "Datos del jubilado/a" },
+    { "nombre": "banco", "label": "Banco", "tipo": "text", "grupo": "Datos del jubilado/a" },
+    { "nombre": "cbu", "label": "CBU", "tipo": "text", "inputMode": "numeric", "grupo": "Datos del jubilado/a" },
+    { "nombre": "fecha_cobro", "label": "Fecha de cobro", "tipo": "text", "placeholder": "Ej: día 5 de cada mes", "grupo": "Datos del jubilado/a" },
+    { "nombre": "lugar_nacimiento", "label": "Lugar de nacimiento", "tipo": "text", "grupo": "Datos del jubilado/a" },
+    { "nombre": "fecha_nacimiento", "label": "Fecha de nacimiento", "tipo": "date", "misDatos": "fecha_nacimiento", "grupo": "Datos del jubilado/a" },
+    { "nombre": "nacionalidad", "label": "Nacionalidad", "tipo": "text", "default": "Argentina", "grupo": "Datos del jubilado/a" },
+    { "nombre": "estado_civil", "label": "Estado civil", "tipo": "select", "opciones": ["Soltero/a", "Casado/a", "Divorciado/a", "Viudo/a", "Unión convivencial"], "grupo": "Datos del jubilado/a" },
+    { "nombre": "dni", "label": "DNI / LC / LE", "tipo": "text", "obligatorio": true, "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Datos del jubilado/a" },
+    { "nombre": "domicilio", "label": "Domicilio", "tipo": "text", "obligatorio": true, "misDatos": "domicilio", "grupo": "Datos del jubilado/a" },
+    { "nombre": "localidad", "label": "Localidad", "tipo": "text", "obligatorio": true, "misDatos": "localidad", "grupo": "Datos del jubilado/a" },
+    { "nombre": "departamento", "label": "Departamento", "tipo": "select", "opciones": ["Burruyacú", "Capital", "Chicligasta", "Cruz Alta", "Famaillá", "Graneros", "Juan Bautista Alberdi", "La Cocha", "Leales", "Lules", "Monteros", "Río Chico", "Simoca", "Tafí del Valle", "Tafí Viejo", "Trancas", "Yerba Buena"], "grupo": "Datos del jubilado/a" },
+    { "nombre": "codigo_postal", "label": "Código postal", "tipo": "text", "inputMode": "numeric", "grupo": "Datos del jubilado/a" },
+    { "nombre": "telefono", "label": "Teléfono", "tipo": "text", "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "Datos del jubilado/a" },
+    { "nombre": "email", "label": "E-mail", "tipo": "text", "validacion": "email", "inputMode": "email", "misDatos": "email", "grupo": "Datos del jubilado/a" }
+  ],
+  "pdf": {
+    "membrete": "atep",
+    "membreteLineas": ["San Lorenzo 434 - Tel. 4213090 - 4227126 - (CP 4000) S.M. Tucumán", "Email: administracion@atep.ar"],
+    "margenes": [34, 22, 34, 16],
+    "bloques": [
+      { "tipo": "titulo", "texto": "SOLICITUD DE AFILIACIÓN DE DOCENTES JUBILADOS", "tam": 10, "margen": [0, 0, 0, 3] },
+      {
+        "tipo": "lineas",
+        "tam": 8,
+        "negrita": false,
+        "separacion": 2,
+        "filas": [
+          [{ "label": "Lugar y Fecha:", "valor": "{{lugar}}, {{fecha|larga}}" }],
+          [{ "label": "El/la que suscribe:", "valor": "{{solicitante}}" }],
+          [{ "label": "Jubilado/a Docente, N° Beneficiario:", "valor": "{{beneficiario}}" }],
+          [{ "label": "Banco:", "valor": "{{banco}}", "ancho": 200 }, { "label": "CBU N°:", "valor": "{{cbu}}" }]
+        ]
+      },
+      { "tipo": "texto", "tam": 7.5, "interlineado": 1.1, "margen": [0, 3, 0, 1], "texto": "Fecha de cobro: **{{fecha_cobro}}**. Solicito/ratifico mi afiliación a la **AGREMIACIÓN TUCUMANA DE EDUCADORES PROVINCIALES (ATEP), Personería Gremial N°518.** A ese efecto, **DECLARO** aceptar sus Estatutos, reglamentaciones, resoluciones internas vigentes y las que se dicten. Autorizo por la presente a ATEP a descontar de mis haberes mensuales el monto que corresponda por cuota de AFILIACIÓN y los montos que correspondan en cada caso por el uso de los servicios de la Entidad (Depto. Servicios y/o Turismo, etc.) siempre que no superen el 50% (cincuenta por ciento) de mis haberes, sin perjuicio de autorizar expresamente las sumas que correspondan en cada oportunidad dentro de los parámetros preestablecidos. Esta autorización la otorgo especialmente, para ser efectuadas por el Banco Credicoop u otros que la agremiación disponga previo aviso.---" },
+      { "tipo": "texto", "tam": 7.5, "margen": [0, 0, 0, 0], "texto": "---------Los datos que anteceden como los que detallo a continuación tienen el carácter de Declaración Jurada y corresponden a mi condición personal y como jubilado/a docente a los fines premencionados.-------" },
+      {
+        "tipo": "lineas",
+        "tam": 8,
+        "separacion": 2,
+        "filas": [
+          [{ "label": "Lugar y Fecha de Nacimiento:", "valor": "{{lugar_nacimiento}} {{fecha_nacimiento}}" }],
+          [{ "label": "Nacionalidad:", "valor": "{{nacionalidad}}" }, { "label": "Estado Civil:", "valor": "{{estado_civil}}" }, { "label": "DNI-LC-LE:", "valor": "{{dni}}" }],
+          [{ "label": "Domicilio:", "valor": "{{domicilio}}" }, { "label": "Localidad:", "valor": "{{localidad}}", "ancho": 180 }],
+          [{ "label": "Departamento:", "valor": "{{departamento}}" }, { "label": "Código Postal:", "valor": "{{codigo_postal}}", "ancho": 100 }, { "label": "Teléfono:", "valor": "{{telefono}}" }],
+          [{ "label": "E-Mail:", "valor": "{{email}}" }]
+        ]
+      },
+      { "tipo": "texto", "tam": 7.5, "margen": [0, 2, 0, 0], "texto": "----Para constancia y en prueba de conformidad firmo la presente.------" },
+      { "tipo": "firmas", "alto": 12, "alinear": "right", "firmas": ["Firma del Solicitante"] },
+      { "tipo": "texto", "tam": 7.5, "interlineado": 1.1, "margen": [0, 0, 0, 0], "texto": "///Tucumán, ...../...../.......- **RESOLUCIÓN DE ATEP:** Atento solicitud de afiliación suscrita por el/la Sr./a: .................................................. cuyos datos de afiliación, personales anteceden, la **COMISIÓN DIRECTIVA DE ATEP RESUELVE: ACEPTAR-RECHAZAR** dicha afiliación por aplicación del Art. .............. del Estatuto de la Entidad.- **Por Comisión Directiva de ATEP:** ................................ (Sello Aclaratorio)" },
+
+      { "tipo": "corte" },
+
+      { "tipo": "membrete" },
+      { "tipo": "titulo", "texto": "SOLICITUD DE AFILIACIÓN DE DOCENTES JUBILADOS", "tam": 10, "margen": [0, 0, 0, 3] },
+      {
+        "tipo": "lineas",
+        "tam": 8,
+        "negrita": false,
+        "separacion": 2,
+        "filas": [
+          [{ "label": "Lugar y Fecha:", "valor": "{{lugar}}, {{fecha|larga}}" }],
+          [{ "label": "El/la que suscribe:", "valor": "{{solicitante}}" }],
+          [{ "label": "Jubilado/a Docente, N° Beneficiario:", "valor": "{{beneficiario}}" }],
+          [{ "label": "Banco:", "valor": "{{banco}}", "ancho": 200 }, { "label": "CBU N°:", "valor": "{{cbu}}" }]
+        ]
+      },
+      { "tipo": "texto", "tam": 7.5, "interlineado": 1.1, "margen": [0, 3, 0, 1], "texto": "Fecha de cobro: **{{fecha_cobro}}**. Solicito/ratifico mi afiliación a la **AGREMIACIÓN TUCUMANA DE EDUCADORES PROVINCIALES (ATEP), Personería Gremial N°518.** A ese efecto, **DECLARO** aceptar sus Estatutos, reglamentaciones, resoluciones internas vigentes y las que se dicten. Autorizo por la presente a ATEP a descontar de mis haberes mensuales el monto que corresponda por cuota de AFILIACIÓN y los montos que correspondan en cada caso por el uso de los servicios de la Entidad (Depto. Servicios y/o Turismo, etc.) siempre que no superen el 50% (cincuenta por ciento) de mis haberes, sin perjuicio de autorizar expresamente las sumas que correspondan en cada oportunidad dentro de los parámetros preestablecidos. Esta autorización la otorgo especialmente, para ser efectuadas por el Banco Credicoop u otros que la agremiación disponga previo aviso.---" },
+      { "tipo": "texto", "tam": 7.5, "margen": [0, 0, 0, 0], "texto": "---------Los datos que anteceden como los que detallo a continuación tienen el carácter de Declaración Jurada y corresponden a mi condición personal y como jubilado/a docente a los fines premencionados.-------" },
+      {
+        "tipo": "lineas",
+        "tam": 8,
+        "separacion": 2,
+        "filas": [
+          [{ "label": "Lugar y Fecha de Nacimiento:", "valor": "{{lugar_nacimiento}} {{fecha_nacimiento}}" }],
+          [{ "label": "Nacionalidad:", "valor": "{{nacionalidad}}" }, { "label": "Estado Civil:", "valor": "{{estado_civil}}" }, { "label": "DNI-LC-LE:", "valor": "{{dni}}" }],
+          [{ "label": "Domicilio:", "valor": "{{domicilio}}" }, { "label": "Localidad:", "valor": "{{localidad}}", "ancho": 180 }],
+          [{ "label": "Departamento:", "valor": "{{departamento}}" }, { "label": "Código Postal:", "valor": "{{codigo_postal}}", "ancho": 100 }, { "label": "Teléfono:", "valor": "{{telefono}}" }],
+          [{ "label": "E-Mail:", "valor": "{{email}}" }]
+        ]
+      },
+      { "tipo": "texto", "tam": 7.5, "margen": [0, 2, 0, 0], "texto": "----Para constancia y en prueba de conformidad firmo la presente.------" },
+      { "tipo": "firmas", "alto": 12, "alinear": "right", "firmas": ["Firma del Solicitante"] },
+      { "tipo": "texto", "tam": 7.5, "interlineado": 1.1, "margen": [0, 0, 0, 0], "texto": "///Tucumán, ...../...../.......- **RESOLUCIÓN DE ATEP:** Atento solicitud de afiliación suscrita por el/la Sr./a: .................................................. cuyos datos de afiliación, personales anteceden, la **COMISIÓN DIRECTIVA DE ATEP RESUELVE: ACEPTAR-RECHAZAR** dicha afiliación por aplicación del Art. .............. del Estatuto de la Entidad.- **Por Comisión Directiva de ATEP:** ................................ (Sello Aclaratorio)" }
+    ]
+  }
+}

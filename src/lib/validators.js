@@ -50,8 +50,9 @@ const POR_TIPO = { dni: validarDni, cuil: validarCuil, email: validarEmail, tele
 
 /** Valida un campo según su definición JSON. `valores` sirve para reglas entre campos (despuesDe). */
 export function validarCampo(campo, valor, valores = {}, campos = []) {
-  const vacio = valor === undefined || valor === null || valor === '' || valor === false;
-  if (vacio) return campo.obligatorio ? 'Este campo es obligatorio.' : null;
+  const vacio = valor === undefined || valor === null || valor === '' || valor === false || (Array.isArray(valor) && valor.length === 0);
+  if (vacio) return campo.obligatorio ? (campo.tipo === 'checks' ? 'Marcá al menos una opción.' : 'Este campo es obligatorio.') : null;
+  if (campo.tipo === 'checks') return null;
   if (campo.tipo === 'date') {
     const err = validarFecha(valor);
     if (err) return err;

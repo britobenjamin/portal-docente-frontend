@@ -1,0 +1,67 @@
+{
+  "slug": "licencia-goce-haberes-100",
+  "orden": 6,
+  "titulo": "Licencia con goce de haberes al 100% — enfermedad crítica",
+  "descripcion": "Nota al SeSOP para que califique tu patología como enfermedad crítica y/o irreversible y se mantenga la licencia con goce íntegro de haberes hasta la jubilación por invalidez (Decreto 380/1, art. 35 inc. c).",
+  "etiquetas": ["licencia", "goce de haberes", "100%", "enfermedad critica", "irreversible", "sesop", "jubilacion por invalidez", "largo tratamiento", "decreto 380"],
+  "aviso": "Adjuntá certificado médico detallado con el diagnóstico, estudios complementarios, constancia de inicio del trámite de jubilación por invalidez y copia del DNI.",
+  "campos": [
+    { "nombre": "apellido", "label": "Apellido/s", "tipo": "text", "obligatorio": true, "misDatos": "apellido", "grupo": "Tus datos" },
+    { "nombre": "nombre", "label": "Nombre/s", "tipo": "text", "obligatorio": true, "misDatos": "nombre", "grupo": "Tus datos" },
+    { "nombre": "dni", "label": "DNI", "tipo": "text", "obligatorio": true, "validacion": "dni", "inputMode": "numeric", "placeholder": "Sin puntos", "misDatos": "dni", "grupo": "Tus datos" },
+    { "nombre": "telefono", "label": "Teléfono", "tipo": "text", "validacion": "telefono", "inputMode": "tel", "misDatos": "telefono", "grupo": "Tus datos" },
+    { "nombre": "cargo", "label": "Cargo", "tipo": "text", "obligatorio": true, "misDatos": "cargo", "grupo": "Tus datos" },
+    { "nombre": "escuela", "label": "Escuela", "tipo": "text", "obligatorio": true, "misDatos": "escuela", "grupo": "Tus datos" },
+
+    { "nombre": "enfermedad", "label": "Diagnóstico (enfermedad que padecés)", "tipo": "text", "obligatorio": true, "placeholder": "Ej: Lupus Eritematoso Sistémico", "grupo": "Tu situación" },
+    { "nombre": "descripcion", "label": "Cómo es la enfermedad y cómo te afecta en el trabajo", "tipo": "textarea", "obligatorio": true, "placeholder": "Ej: Es una enfermedad crónica, autoinmune, evolutiva e irreversible, con afectación articular grave que me produce deformidad, dolor constante y me impide físicamente cumplir con mis tareas en el aula.", "grupo": "Tu situación" },
+    { "nombre": "fecha_nota", "label": "Fecha de la nota", "tipo": "date", "obligatorio": true, "default": "hoy", "grupo": "Tu situación" }
+  ],
+  "plantilla": {
+    "compacta": true,
+    "destinatario": ["Señor Director del Servicio de Salud Ocupacional Provincial (SeSOP)", "Crisóstomo Álvarez 981 — San Miguel de Tucumán", "Provincia de Tucumán"],
+    "titulo": "SOLICITA LICENCIA CON GOCE DE HABERES 100%",
+    "parrafos": [
+      { "texto": "**Ref:** Solicitud de calificación de patología como ENFERMEDAD CRÍTICA Y/O IRREVERSIBLE — Licencia con goce íntegro de haberes — Decreto N° 380/1 del 02 de marzo de 2009, Artículo 35, inciso c).", "estilo": "plano" },
+      { "texto": "**Docente:** {{apellido}}, {{nombre}} — **DNI:** {{dni}} — **Cargo y escuela:** {{cargo}}, {{escuela}}", "estilo": "plano" },
+      { "texto": "De mi mayor consideración:", "estilo": "plano" },
+      "Quien suscribe, {{nombre}} {{apellido}}, me dirijo a usted en su carácter de autoridad competente del Servicio de Salud Ocupacional Provincial, a fin de solicitar formalmente lo siguiente:",
+
+      { "texto": "I. ANTECEDENTES", "estilo": "titulo" },
+      { "texto": "• Padezco {{enfermedad}}. {{descripcion}}", "estilo": "item" },
+      { "texto": "• He agotado los plazos ordinarios de licencia previstos en el régimen docente. Sin embargo, mi enfermedad no ha desaparecido, no tiene curación y mi estado de salud permanece invariable.", "estilo": "item" },
+
+      { "texto": "II. FUNDAMENTO DE DERECHO — Decreto N° 380/1 del 02 de marzo de 2009", "estilo": "titulo" },
+      "El Artículo 35, inciso c) del Decreto N° 380/1 — Régimen General de Licencias de la Administración Pública Provincial — establece textualmente:",
+      { "texto": "“ENFERMEDADES CRÍTICAS Y/O IRREVERSIBLES: En los casos de enfermedades críticas y/o irreversibles, la licencia prevista en este acápite será con goce íntegro de haberes hasta tanto el agente obtenga su jubilación por invalidez. El SeSOP determinará en cada caso, con pautas objetivas de valoración, el carácter de la enfermedad crítica y/o irreversible, notificando inmediatamente tal situación al agente y a la repartición a la que éste pertenece.”", "estilo": "cita" },
+      { "texto": "**Lo que esto significa en mi caso:**", "estilo": "plano" },
+      { "texto": "1. Mi patología —{{enfermedad}}— es, por definición médica, crítica e irreversible. No tiene plazo de curación.", "estilo": "item" },
+      { "texto": "2. La norma expresamente dispone que en estos casos la licencia se concede con GOCE ÍNTEGRO DE HABERES —el 100%— HASTA QUE SE OBTENGA LA JUBILACIÓN POR INVALIDEZ.", "estilo": "item" },
+      { "texto": "3. Corresponde al SeSOP, y no a decisión administrativa del Ministerio, determinar esa condición médica con pautas objetivas.", "estilo": "item" },
+      { "texto": "4. No corresponde aplicar reducción al 50% ni corte total de haberes, porque esa medida está expresamente exceptuada para las enfermedades de esta naturaleza.", "estilo": "item" },
+
+      { "texto": "III. FUNDAMENTOS CONSTITUCIONALES Y DE DERECHOS HUMANOS", "estilo": "titulo" },
+      { "texto": "• **Convención Americana sobre Derechos Humanos — Arts. 4 y 5:** Derecho a la vida y a la integridad personal. Privar del sustento a una persona con enfermedad irreversible vulnera estos derechos.", "estilo": "item" },
+      { "texto": "• **Convención sobre los Derechos de las Personas con Discapacidad — ONU:** Mi afectación funcional genera discapacidad, y el Estado debe garantizar condiciones dignas mientras se resuelve mi situación previsional.", "estilo": "item" },
+      { "texto": "• **Declaración Universal de Derechos Humanos — Art. 25:** Derecho a un nivel de vida adecuado que asegure salud, alimentación y asistencia médica.", "estilo": "item" },
+      { "texto": "• **Constitución Nacional — Art. 28:** Los principios, garantías y derechos reconocidos en los anteriores artículos no podrán ser alterados por las leyes que reglamenten su ejercicio.", "estilo": "item" },
+
+      { "texto": "IV. PETITORIO", "estilo": "titulo" },
+      "Por todo lo expuesto, solicito respetuosamente:",
+      { "texto": "1. Que el SeSOP proceda a calificar mi patología como ENFERMEDAD CRÍTICA Y/O IRREVERSIBLE, conforme al Artículo 35 inciso c) del Decreto N° 380/1 del 2 de marzo de 2009, con citación a Junta Médica si así corresponde.", "estilo": "item" },
+      { "texto": "2. Que se mantenga mi licencia con GOCE ÍNTEGRO DE HABERES (100%), sin reducción alguna, hasta tanto se dicte la resolución que me otorgue la jubilación por invalidez.", "estilo": "item" },
+      { "texto": "3. Que se continúe justificando mi inasistencia por causa médica justificada, sin que se computen inasistencias ni se apliquen sanciones.", "estilo": "item" },
+      { "texto": "4. Que se notifique la resolución fundada en derecho dentro de los plazos legales.", "estilo": "item" },
+
+      { "texto": "**Adjunto a la presente:**", "estilo": "plano" },
+      { "texto": "• Certificado médico detallado con diagnóstico de {{enfermedad}}.", "estilo": "item" },
+      { "texto": "• Estudios complementarios que acreditan la patología.", "estilo": "item" },
+      { "texto": "• Constancia de inicio del trámite de jubilación por invalidez.", "estilo": "item" },
+      { "texto": "• Copia de DNI.", "estilo": "item" },
+
+      "Saludo a usted atentamente.",
+      { "texto": "En San Miguel de Tucumán, {{fecha_nota|larga}}.", "estilo": "plano" }
+    ],
+    "firma": ["{{nombre}} {{apellido}}", "DNI {{dni}}", "Tel. {{telefono}}"]
+  }
+}
