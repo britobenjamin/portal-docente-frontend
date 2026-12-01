@@ -1,15 +1,16 @@
 import { seccionPorTipo } from '../../lib/format.js';
 
 // Secciones principales: las usan la barra inferior (celular) y el menú superior (compu).
-// "activa" decide cuándo se marca la pestaña (Info abarca la normativa y los formularios).
+// "activa" decide cuándo se marca la pestaña (Trámites abarca la normativa y los formularios).
 export const SECCIONES = [
   { to: '/', label: 'Inicio', icon: 'home', activa: (p) => p === '/' },
   {
-    to: '/info',
-    label: 'Info',
+    to: '/tramites',
+    label: 'Trámites',
     icon: 'grid',
-    activa: (p) => ['/info', '/leyes', '/formularios'].some((r) => p === r || p.startsWith(`${r}/`)),
+    activa: (p) => ['/tramites', '/leyes', '/formularios'].some((r) => p === r || p.startsWith(`${r}/`)),
   },
+  { to: '/beneficios', label: 'Beneficios', icon: 'gift', activa: (p) => p.startsWith('/beneficios') },
   { to: '/mis-datos', label: 'Mis datos', icon: 'user', activa: (p) => p.startsWith('/mis-datos') },
 ];
 
@@ -26,7 +27,7 @@ const PREFIJOS = [
  * Devuelve { volverA, titulo } o null si es una pantalla principal.
  */
 export function pantallaInterna(pathname, search) {
-  if (pathname === '/leyes' || pathname === '/formularios') return { volverA: '/info', titulo: 'Info' };
+  if (pathname === '/leyes' || pathname === '/formularios') return { volverA: '/tramites', titulo: 'Trámites' };
 
   if (pathname.startsWith('/leyes/')) {
     const slug = decodeURIComponent(pathname.slice('/leyes/'.length));
@@ -34,8 +35,9 @@ export function pantallaInterna(pathname, search) {
     const seccion = seccionPorTipo(tipo);
     return seccion
       ? { volverA: `/leyes?tipo=${seccion.tipo}`, titulo: seccion.titulo }
-      : { volverA: '/info', titulo: 'Info' };
+      : { volverA: '/tramites', titulo: 'Trámites' };
   }
+  if (pathname.startsWith('/beneficios/')) return { volverA: '/beneficios', titulo: 'Beneficios' };
   if (pathname.startsWith('/formularios/')) return { volverA: '/formularios', titulo: 'Formularios' };
   return null;
 }

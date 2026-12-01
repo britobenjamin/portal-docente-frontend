@@ -11,8 +11,8 @@ function Marca({ compacta = false }) {
     <Link to="/" className="flex items-center gap-3" aria-label="Portal Docente ATEP Tucumán - Inicio">
       <Logo size={compacta ? 'h-9 w-9' : 'h-12 w-12'} />
       <span className="leading-tight">
-        <span className={`block font-bold ${compacta ? 'text-base' : 'text-lg'}`}>Portal Docente</span>
-        <span className="block text-[11px] font-semibold uppercase tracking-wider text-primary-dark">ATEP Tucumán</span>
+        <span className={`block font-extrabold tracking-wide ${compacta ? 'text-xl' : 'text-2xl'}`}>ATEP</span>
+        <span className="block text-xs font-semibold uppercase tracking-wider text-primary-dark">Portal Docente</span>
       </span>
     </Link>
   );

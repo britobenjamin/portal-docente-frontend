@@ -8,8 +8,9 @@ export default function Footer() {
           <span className="font-semibold text-ink">Portal Docente</span> · ATEP Tucumán
         </p>
         <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label="Pie de página">
-          <Link to="/info" className="hover:text-ink">Info</Link>
+          <Link to="/tramites" className="hover:text-ink">Trámites</Link>
           <Link to="/formularios" className="hover:text-ink">Formularios</Link>
+          <Link to="/beneficios" className="hover:text-ink">Beneficios</Link>
           <Link to="/mis-datos" className="hover:text-ink">Mis datos</Link>
         </nav>
       </div>

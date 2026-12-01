@@ -11,7 +11,7 @@ export const TIPOS = [
 ];
 
 /**
- * Las 4 secciones de normativa del digesto (pantalla Info y filtro "Tipo").
+ * Las 4 secciones de normativa del digesto (pantalla Trámites y filtro "Tipo").
  * El Estatuto del Docente va dentro de Leyes y los decretos acuerdo tienen sección propia.
  */
 export const SECCIONES_NORMAS = [
